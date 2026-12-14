@@ -158,6 +158,8 @@ class OwnershipRow:
     direct: bool
     nature: str             # nature of indirect ownership ("" for direct)
     order: int              # position within the document
+    tx_shares: float = 0.0  # shares acquired (+) or disposed (-) by this transaction; 0 for holdings
+    tx_code: str = ""       # SEC transaction code, e.g. S (sale), G (gift), M (option exercise)
 
 
 @dataclass
@@ -211,7 +213,17 @@ def parse_ownership_xml(xml_bytes: bytes, filing: Filing) -> OwnershipDoc:
                 # "See footnote" says nothing; the footnote names the holder.
                 notes = [footnotes.get(f.get("id"), "") for f in nature_el.iter("footnoteId")]
                 nature = (nature + ": " + " ".join(notes)).strip(": ")
+            tx_shares = 0.0
+            if row.tag.endswith("Transaction"):
+                try:
+                    amount = float(_val(row, "transactionAmounts/transactionShares") or 0)
+                except ValueError:
+                    amount = 0.0
+                sign = -1 if _val(row, "transactionAmounts/transactionAcquiredDisposedCode") == "D" else 1
+                tx_shares = sign * amount
             rows.append(OwnershipRow(
+                tx_shares=tx_shares,
+                tx_code=(row.findtext("transactionCoding/transactionCode") or "").strip(),
                 title=title,
                 date=_val(row, "transactionDate") or period,
                 shares_after=shares_f,

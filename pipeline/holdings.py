@@ -9,10 +9,19 @@ Two sources, the newer wins per founder and share class:
 """
 from __future__ import annotations
 
+import datetime as dt
 import re
 from dataclasses import dataclass, field
 
+from . import config
 from .providers import sec
+
+
+def _days_between(a: str, b: str) -> int:
+    try:
+        return abs((dt.date.fromisoformat(b[:10]) - dt.date.fromisoformat(a[:10])).days)
+    except ValueError:
+        return 10**6
 
 
 @dataclass
@@ -61,25 +70,35 @@ def positions_from_docs(founder: str, docs: list[sec.OwnershipDoc], classes: lis
     for doc in docs:
         seen_accessions.add(doc.filing.accession)
 
+    newest_by_class: dict[str, str] = {}
+    for (cls, _, _), (rank, row, doc) in latest.items():
+        newest_by_class[cls] = max(newest_by_class.get(cls, ""), row.date)
+
     by_class: dict[str, Position] = {}
-    for (cls, direct, nature), (rank, row, doc) in latest.items():
+    for (cls, direct, nature), (rank, row, doc) in sorted(latest.items(), key=lambda kv: kv[1][0], reverse=True):
         pos = by_class.get(cls)
         if pos is None:
             pos = by_class[cls] = Position(founder=founder, share_class=cls, shares=0, as_of="",
                                            method="form4", source={})
         given_away = (not direct) and bool(charitable.search(row.nature or ""))
-        if not given_away:
+        stale = _days_between(row.date, newest_by_class[cls]) > config.HOLDING_WINDOW_DAYS
+        excluded = "charitable entity" if given_away else (
+            f"not re-reported within {config.HOLDING_WINDOW_DAYS} days of the newest filing" if stale else None)
+        if not excluded:
             pos.shares += row.shares_after
-        if row.shares_after or not given_away:
+        if row.shares_after:
             pos.detail.append({
                 "holding": "Direct" if direct else (row.nature or "Indirect"),
                 "shares": row.shares_after,
                 "reported": row.date,
                 "filing": doc.filing.index_url,
-                "excluded": "charitable entity" if given_away else None,
+                "excluded": excluded,
             })
     for pos in by_class.values():
-        pos.detail = [d for d in pos.detail if d["shares"]] or pos.detail
+        dropped = sum(d["shares"] for d in pos.detail if d["excluded"] and d["excluded"].startswith("not re-reported"))
+        if dropped and dropped > 0.05 * max(pos.shares, 1):
+            pos.note = (f"{dropped:,.0f} shares in older holdings were not re-reported recently and are not counted; "
+                        "check the latest proxy statement.")
         newest = max(docs, key=lambda d: (d.period, d.filing.filing_date))
         pos.as_of = newest.period
         pos.source = {
@@ -87,6 +106,45 @@ def positions_from_docs(founder: str, docs: list[sec.OwnershipDoc], classes: lis
             "url": newest.filing.index_url,
         }
     return list(by_class.values())
+
+
+def charitable_for(entry: dict) -> re.Pattern:
+    if entry.get("charitable_natures"):
+        return re.compile(CHARITABLE.pattern + "|" + "|".join(entry["charitable_natures"]), re.I)
+    return CHARITABLE
+
+
+def roll_forward(base: Position, docs: list[sec.OwnershipDoc], classes: list[dict],
+                 charitable: re.Pattern) -> Position:
+    """Baseline shares + every acquisition/disposition reported after the baseline date."""
+    delta, applied, newest, seen = 0.0, [], base.as_of, set()
+    for doc in docs:
+        if doc.filing.accession in seen:
+            continue
+        seen.add(doc.filing.accession)
+        for row in doc.rows:
+            if not row.tx_shares or row.date <= base.as_of:
+                continue
+            if class_for_title(row.title, classes) != base.share_class:
+                continue
+            if not row.direct and charitable.search(row.nature or ""):
+                continue  # movements inside a charity's account are not the founder's
+            delta += row.tx_shares
+            newest = max(newest, row.date)
+            applied.append({"holding": f"{'Acquired' if row.tx_shares > 0 else 'Disposed'} ({row.tx_code or '?'}): "
+                                       f"{'Direct' if row.direct else row.nature}",
+                            "shares": row.tx_shares, "reported": row.date,
+                            "filing": doc.filing.index_url, "excluded": None})
+    if not applied:
+        return base
+    rolled = Position(founder=base.founder, share_class=base.share_class, shares=max(base.shares + delta, 0),
+                      as_of=newest, method="baseline+form4", source=base.source,
+                      note=(base.note + " " if base.note else "") +
+                      f"Rolled forward from {base.as_of} with {len(applied)} later Form 4 transactions "
+                      f"({delta:+,.0f} shares).", estimate=base.estimate)
+    rolled.detail = [{"holding": f"Baseline ({base.as_of})", "shares": base.shares, "reported": base.as_of,
+                      "filing": base.source["url"], "excluded": None}] + sorted(applied, key=lambda d: d["reported"])
+    return rolled
 
 
 def resolve(entry: dict, fetch_docs=sec.ownership_docs) -> tuple[list[Position], list[str]]:
@@ -108,10 +166,7 @@ def resolve(entry: dict, fetch_docs=sec.ownership_docs) -> tuple[list[Position],
             except Exception as exc:  # network or parse failure: fall back to baseline
                 warnings.append(f"{name}: could not read ownership filings for CIK {owner_cik} ({exc})")
         if docs:
-            charitable = CHARITABLE
-            if entry.get("charitable_natures"):
-                charitable = re.compile(CHARITABLE.pattern + "|" + "|".join(entry["charitable_natures"]), re.I)
-            for pos in positions_from_docs(name, docs, classes, seen, unmatched, charitable):
+            for pos in positions_from_docs(name, docs, classes, seen, unmatched, charitable_for(entry)):
                 auto[pos.share_class] = pos
 
         baseline: dict[str, Position] = {}
@@ -125,17 +180,22 @@ def resolve(entry: dict, fetch_docs=sec.ownership_docs) -> tuple[list[Position],
 
         for cls in sorted(set(auto) | set(baseline)):
             a, b = auto.get(cls), baseline.get(cls)
-            pick = a if (a and (not b or a.as_of >= b.as_of)) else b
-            if a and b and a is pick and b.shares and abs(a.shares - b.shares) / b.shares > 0.25:
-                warnings.append(
-                    f"{name} {labels.get(cls, cls)}: filings show {a.shares:,.0f} shares vs baseline {b.shares:,.0f} "
-                    f"(as of {b.as_of}); using filings")
+            if b is None:
+                pick = a
+            else:
+                # A proxy-statement baseline is a complete count, while Forms 4 often omit
+                # holdings that did not trade. Roll the baseline forward with every
+                # transaction reported after its date instead of re-adding holdings.
+                pick = roll_forward(b, docs, classes, charitable_for(entry))
             chosen.append(pick)
+            if pick.method == "form4" and pick.note:
+                warnings.append(f"{name} ({labels.get(cls, cls)}): {pick.note}")
             if pick.estimate:
                 warnings.append(f"{name}'s {labels.get(cls, cls)} holding is an estimate: {pick.note}")
         if founder.get("owner_ciks") and not docs and not baseline:
             warnings.append(f"{name}: no ownership filings found and no baseline")
 
+    unmatched = {t for t in unmatched if not re.search(r"preferred|performance|restricted|rsu|phantom", t, re.I)}
     if unmatched:
-        warnings.append("Unmapped security titles ignored: " + "; ".join(sorted(unmatched)[:6]))
+        warnings.append("Security titles not matched to a share class (ignored): " + "; ".join(sorted(unmatched)[:6]))
     return chosen, warnings

@@ -20,4 +20,8 @@ MAX_DAILY_MOVE = 0.25          # equity value move vs prior day that gets flagge
 SHARES_STALE_DAYS = 135        # periodic filings arrive at least quarterly
 HOLDINGS_STALE_DAYS = 550      # ~18 months
 PRIVATE_STALE_DAYS = 550       # ~18 months
+# A holding counts only if re-reported within this many days of the founder's newest
+# filing for that share class. Older entries are usually the same trust under an older
+# label, or an entity since dissolved; they are listed on the page but not added up.
+HOLDING_WINDOW_DAYS = 180
 FORM4_LOOKBACK = 1000          # most recent ownership filings scanned per owner

@@ -31,3 +31,27 @@ classes:
   xbrl_member: us-gaap:CommonClassBMember
   form4_titles:
   - ^clas+\s+b\b
+holdings_baseline:
+- founder: Matthew Prince
+  class: class_b
+  shares: 25693312
+  as_of: '2026-04-30'
+  source:
+    title: Cloudflare 2026 proxy statement (DEF 14A), beneficial ownership table
+    url: https://www.sec.gov/Archives/edgar/data/1477333/000119312526263809/0001193125-26-263809-index.htm
+  note: Held through eight family trusts and GRATs; excludes 45,508 RSUs.
+- founder: Michelle Zatlyn
+  class: class_a
+  shares: 54129
+  as_of: '2026-04-30'
+  source:
+    title: Cloudflare 2026 proxy statement (DEF 14A), beneficial ownership table
+    url: https://www.sec.gov/Archives/edgar/data/1477333/000119312526263809/0001193125-26-263809-index.htm
+- founder: Michelle Zatlyn
+  class: class_b
+  shares: 7575702
+  as_of: '2026-04-30'
+  source:
+    title: Cloudflare 2026 proxy statement (DEF 14A), beneficial ownership table
+    url: https://www.sec.gov/Archives/edgar/data/1477333/000119312526263809/0001193125-26-263809-index.htm
+  note: Excludes 1,441,018 options.

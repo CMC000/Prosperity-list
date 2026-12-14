@@ -159,3 +159,46 @@ def test_charitable_holdings_count_as_given_away():
     b = next(p for p in positions if p.share_class == "b")
     assert b.shares == 5000
     assert any(d["excluded"] == "charitable entity" for d in b.detail)
+
+
+def test_relabelled_old_holding_not_double_counted():
+    new = sec.parse_ownership_xml((FIX / "form4_sample.xml").read_bytes(), filing())
+    old = sec.parse_ownership_xml(
+        (FIX / "form4_sample.xml").read_bytes().replace(b"Jane Doe 2012 Trust", b"Doe Revocable Trust")
+        .replace(b"2026-11-12", b"2024-01-05"), filing(acc="0000000001-24-000009", filed="2024-01-08"))
+    positions, warnings = holdings.resolve(ENTRY, lambda o, i: [old, new])
+    b = next(p for p in positions if p.share_class == "b")
+    assert b.shares == 7500          # the 2024 label is not added on top
+    assert any(d["excluded"] and "re-reported" in d["excluded"] for d in b.detail)
+
+
+def test_baseline_kept_when_newer_forms4_disagree():
+    entry = {**ENTRY, "holdings_baseline": [
+        {"founder": "Jane Doe", "class": "b", "shares": 50000, "as_of": "2026-04-01", "source": SRC}]}
+    positions, warnings = holdings.resolve(entry, fake_services().ownership_docs)
+    b = next(p for p in positions if p.share_class == "b")
+    assert (b.shares, b.method) == (50000, "baseline")   # later filings only restate holdings
+
+
+def test_founder_shares_capped_at_outstanding():
+    entry = {**ENTRY, "holdings_baseline": [
+        {"founder": "Jane Doe", "class": "b", "shares": 20000, "as_of": "2027-01-01", "source": SRC}]}
+    row = compute.compute_entry(entry, "2026-12-11", fake_services())
+    assert row["founders_value_usd"] == pytest.approx((900 + 10000) * 10)
+    assert any("exceeds shares outstanding" in f["text"] for f in row["flags"])
+
+
+def test_baseline_rolled_forward_with_later_transactions():
+    raw = (FIX / "form4_sample.xml").read_bytes().replace(
+        b"<transactionDate><value>2026-11-12</value></transactionDate>",
+        b"<transactionDate><value>2026-11-12</value></transactionDate>"
+        b"<transactionCoding><transactionCode>S</transactionCode></transactionCoding>"
+        b"<transactionAmounts><transactionShares><value>100</value></transactionShares>"
+        b"<transactionAcquiredDisposedCode><value>D</value></transactionAcquiredDisposedCode></transactionAmounts>", 1)
+    doc = sec.parse_ownership_xml(raw, filing())
+    entry = {**ENTRY, "holdings_baseline": [
+        {"founder": "Jane Doe", "class": "a", "shares": 5000, "as_of": "2026-04-01", "source": SRC}]}
+    positions, _ = holdings.resolve(entry, lambda o, i: [doc])
+    a = next(p for p in positions if p.share_class == "a")
+    assert (a.shares, a.method) == (4900, "baseline+form4")
+    assert a.detail[0]["holding"].startswith("Baseline")

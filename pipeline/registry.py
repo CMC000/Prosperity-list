@@ -24,7 +24,7 @@ def _check_references(entry: dict) -> list[str]:
                 problems.append(f"class {cls['key']} needs a ticker or priced_as")
             if cls.get("priced_as") and cls["priced_as"] not in keys:
                 problems.append(f"class {cls['key']} priced_as unknown class {cls['priced_as']}")
-        for item in entry.get("holdings_baseline", []) + entry.get("shares_override", []):
+        for item in entry.get("holdings_baseline", []) + entry.get("shares_override", []) + entry.get("shares_adjustments", []):
             if item["class"] not in keys:
                 problems.append(f"unknown class {item['class']}")
         for item in entry.get("holdings_baseline", []):

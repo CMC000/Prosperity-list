@@ -71,8 +71,15 @@ Create `registry/companies/<slug>.yaml` (copy a similar entry; [schema](schema/c
 python -m pipeline.registry && python tools/check_registry.py && python -m pipeline.build --only <slug>
 ```
 
-Check the founders' holdings against the company's latest proxy statement. If the Forms 4 are incomplete or
-stale, add a `holdings_baseline` with the proxy as its source. Private companies use `valuations` and
+Then reconcile the founders' holdings to the company's latest proxy statement and record them as a baseline.
+The pipeline rolls it forward with every later Form 4 transaction:
+
+```bash
+python tools/proxy_table.py <CIK> "Founder Name"     # the founder's ownership row and footnote
+python tools/add_baseline.py <slug> "Founder Name" <class> <shares> <as-of date> <proxy URL> "<title>" "<note>"
+```
+
+Apply the footnote: drop options, RSUs and charitable holdings; keep family trusts and controlled entities. Private companies use `valuations` and
 `founder_stakes` with a source and confidence grade for every number.
 
 ## Data sources and licensing

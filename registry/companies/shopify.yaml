@@ -8,8 +8,6 @@ description: Commerce platform for merchants of every size.
 cik: '1594805'
 founders:
 - name: Tobi Lütke
-  owner_ciks:
-  - '1666546'
 - name: Scott Lake
 - name: Daniel Weinand
 founder_source:
@@ -31,3 +29,22 @@ classes:
   - ^clas+\s+b\b
 notes: Tobi Lütke's single Founder Share carries voting rights only and has no economic value, so it is ignored.
   Scott Lake and Daniel Weinand do not report holdings.
+holdings_baseline:
+- founder: Tobi Lütke
+  class: class_a
+  shares: 1290000
+  as_of: '2026-04-21'
+  source:
+    title: Shopify 10-K/A filed 2026-04-29 (Part III), security ownership table
+    url: https://www.sec.gov/Archives/edgar/data/1594805/000159480526000011/0001594805-26-000011-index.htm
+  note: Held by 7910240 Canada Inc. Excludes 258,000 shares held by Thistledown Foundation (charitable), options
+    and RSUs.
+- founder: Tobi Lütke
+  class: class_b
+  shares: 77750132
+  as_of: '2026-04-21'
+  source:
+    title: Shopify 10-K/A filed 2026-04-29 (Part III), security ownership table
+    url: https://www.sec.gov/Archives/edgar/data/1594805/000159480526000011/0001594805-26-000011-index.htm
+  note: 66,130,362 via 7910240 Canada Inc. plus 11,619,770 held directly. Tobi Lütke's Forms 4 on EDGAR relate to
+    his Coinbase directorship, not Shopify.

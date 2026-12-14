@@ -51,7 +51,8 @@ const pub = e.status === 'public';
         <tbody>{e.classes.map((c) => (
           <tr>
             <td>{c.label}{c.ticker ? ` (${c.ticker})` : ''}{c.priced_as && <div class="muted small">Unlisted; valued like {c.priced_as.replace('_', ' ')} shares it converts into</div>}</td>
-            <td class="num">{num(c.shares)}<div class="muted small">as of {fmtDate(c.shares_as_of)}</div></td>
+            <td class="num">{num(c.shares)}<div class="muted small">as of {fmtDate(c.shares_as_of)}</div>
+              {c.shares_adjustment && <div class="muted small" style="text-align:left;white-space:normal;max-width:260px">Cover page less {num(-c.shares_adjustment.shares)}: {c.shares_adjustment.note} (<a href={c.shares_adjustment.source.url}>source</a>)</div>}</td>
             <td class="num">${c.price.toFixed(2)}<div class="muted small">close {fmtDate(c.price_date)}</div></td>
             <td class="num">{usd(c.value_usd)}</td>
             <td class="small"><a href={c.shares_source.url}>{c.shares_source.title}</a><br /><a href={c.source.url}>{c.source.title}</a>{c.fx_source && <><br /><a href={c.fx_source.url}>{c.fx_source.title}</a></>}</td>

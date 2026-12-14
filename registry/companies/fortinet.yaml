@@ -25,3 +25,20 @@ classes:
   - ^common
   - ^comon
   - ^class a common
+holdings_baseline:
+- founder: Ken Xie
+  class: common
+  shares: 59244238
+  as_of: '2026-03-31'
+  source:
+    title: Fortinet 2026 proxy statement (DEF 14A), beneficial ownership table
+    url: https://www.sec.gov/Archives/edgar/data/1262039/000207709626000106/0002077096-26-000106-index.htm
+  note: Direct, spouse and two GRATs. Excludes options, RSUs and 11,481,918 shares held by The Xie Foundation (charitable).
+- founder: Michael Xie
+  class: common
+  shares: 55926374
+  as_of: '2026-03-31'
+  source:
+    title: Fortinet 2026 proxy statement (DEF 14A), beneficial ownership table
+    url: https://www.sec.gov/Archives/edgar/data/1262039/000207709626000106/0002077096-26-000106-index.htm
+  note: Direct, family and children's trusts and two GRATs. Excludes options, RSUs and The Xie Foundation (charitable).

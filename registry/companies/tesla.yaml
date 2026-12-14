@@ -28,4 +28,24 @@ classes:
   - ^class a common
 notes: Tesla was incorporated by Martin Eberhard and Marc Tarpenning in 2003; a 2009 legal settlement allows Elon
   Musk, JB Straubel and Ian Wright to also be called co-founders, so all five are listed. Only Elon Musk reports
-  holdings. Unexercised options (including the 2018 and later performance awards) are excluded.
+  holdings. Unearned restricted shares from the 2025 CEO Performance Award are excluded from both the share count
+  and his stake.
+shares_adjustments:
+- class: common
+  shares: 423743904
+  as_of: '2026-09-30'
+  source: &id001
+    title: Tesla 2026 proxy statement (DEF 14A), beneficial ownership table, footnote 2
+    url: https://www.sec.gov/Archives/edgar/data/1318605/000110465926116700/0001104659-26-116700-index.htm
+  note: 'Unearned restricted shares from the 2025 CEO Performance Award: issued, but subject to performance conditions
+    and voted by proxy. Nobody''s wealth until earned, so they are excluded from the company''s share count and
+    from Elon Musk''s stake.'
+holdings_baseline:
+- founder: Elon Musk
+  class: common
+  shares: 699580882
+  as_of: '2026-09-30'
+  source: *id001
+  note: 413,152,109 shares in the Elon Musk Revocable Trust plus 286,428,773 restricted shares issued on exercise
+    of the 2018 CEO Performance Award (subject only to a service-based forfeiture condition). Excludes the 423,743,904
+    unearned 2025-award shares.

@@ -29,3 +29,19 @@ classes:
   xbrl_member: us-gaap:CommonClassBMember
   form4_titles:
   - ^clas+\s+b\b
+holdings_baseline:
+- founder: David Baszucki
+  class: class_a
+  shares: 1186548
+  as_of: '2026-02-13'
+  source:
+    title: Roblox 2026 proxy statement (DEF 14A), beneficial ownership table and footnote 1
+    url: https://www.sec.gov/Archives/edgar/data/1315098/000110465926044362/0001104659-26-044362-index.htm
+  note: Excludes 20,664 RSUs vesting within 60 days.
+- founder: David Baszucki
+  class: class_b
+  shares: 47070464
+  as_of: '2026-02-13'
+  source:
+    title: Roblox 2026 proxy statement (DEF 14A), beneficial ownership table and footnote 1
+    url: https://www.sec.gov/Archives/edgar/data/1315098/000110465926044362/0001104659-26-044362-index.htm

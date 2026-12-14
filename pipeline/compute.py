@@ -75,6 +75,11 @@ def _class_shares(entry: dict, svc: Services, flags: list) -> dict[str, dict]:
             if matches:
                 out[cls["key"]] = {"shares": sum(m.shares for m in matches), "as_of": matches[0].as_of,
                                    "source": report.source, "method": "xbrl"}
+    for adj in entry.get("shares_adjustments", []):
+        cur = out.get(adj["class"])
+        if cur is not None:
+            cur["shares"] -= adj["shares"]
+            cur["adjustment"] = {"shares": -adj["shares"], "note": adj["note"], "source": adj["source"]}
     for ov in entry.get("shares_override", []):
         cur = out.get(ov["class"])
         if cur is None or str(ov["as_of"]) > cur["as_of"]:
@@ -99,6 +104,7 @@ def compute_public(entry: dict, date: str, svc: Services) -> dict:
         classes.append({"key": key, "label": cls["label"], **prices[key],
                         "shares": shares[key]["shares"], "shares_as_of": shares[key]["as_of"],
                         "shares_source": shares[key]["source"], "shares_method": shares[key]["method"],
+                        "shares_adjustment": shares[key].get("adjustment"),
                         "value_usd": value})
 
     positions, warnings = holdings_mod.resolve(entry, svc.ownership_docs)
@@ -106,6 +112,18 @@ def compute_public(entry: dict, date: str, svc: Services) -> dict:
     founder_value = 0.0
     holdings = []
     labels = {c["key"]: c["label"] for c in entry["classes"]}
+    outstanding = {c["key"]: c["shares"] for c in classes}
+    by_class: dict[str, float] = {}
+    for pos in positions:
+        by_class[pos.share_class] = by_class.get(pos.share_class, 0) + pos.shares
+    for key, total in by_class.items():
+        if key in outstanding and total > outstanding[key] * 1.0001:
+            flags.append({"level": "warning", "text":
+                f"Founders' {labels[key]} ({total:,.0f}) exceeds shares outstanding ({outstanding[key]:,.0f}); "
+                "capped at shares outstanding"})
+            for pos in positions:
+                if pos.share_class == key:
+                    pos.shares *= outstanding[key] / total
     for pos in positions:
         if pos.share_class not in prices or pos.shares <= 0:
             continue  # zero positions are kept out of the table (their filings remain cited in detail)

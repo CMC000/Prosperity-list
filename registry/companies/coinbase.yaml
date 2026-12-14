@@ -30,3 +30,21 @@ classes:
   xbrl_member: us-gaap:CommonClassBMember
   form4_titles:
   - ^clas+\s+b\b
+holdings_baseline:
+- founder: Brian Armstrong
+  class: class_a
+  shares: 526
+  as_of: '2026-03-31'
+  source:
+    title: Coinbase 2026 proxy statement (DEF 14A), beneficial ownership footnote 4
+    url: https://www.sec.gov/Archives/edgar/data/1679788/000167978826000045/0001679788-26-000045-index.htm
+  note: Excludes 8,167,446 options.
+- founder: Brian Armstrong
+  class: class_b
+  shares: 22681225
+  as_of: '2026-03-31'
+  source:
+    title: Coinbase 2026 proxy statement (DEF 14A), beneficial ownership footnote 4
+    url: https://www.sec.gov/Archives/edgar/data/1679788/000167978826000045/0001679788-26-000045-index.htm
+  note: The Brian Armstrong Living Trust. Excludes 2,958,393 shares in The Ehrsam 2014 Irrevocable Trust, for which
+    he is only trustee; those belong economically to Fred Ehrsam's family.

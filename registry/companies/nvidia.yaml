@@ -26,3 +26,13 @@ classes:
   - ^class a common
 notes: Chris Malachowsky and Curtis Priem do not file insider reports; their stakes are not public and are treated
   as 0%.
+holdings_baseline:
+- founder: Jensen Huang
+  class: common
+  shares: 811920274
+  as_of: '2026-03-31'
+  source:
+    title: NVIDIA 2026 proxy statement (DEF 14A), beneficial ownership table, footnote 1
+    url: https://www.sec.gov/Archives/edgar/data/1045810/000104581026000036/0001045810-26-000036-index.htm
+  note: 870,604,104 beneficially owned less 58,683,830 held by The Jen-Hsun & Lori Huang Foundation (charitable).
+    Includes the Huang Trust, two irrevocable trusts and four TARG LLCs.

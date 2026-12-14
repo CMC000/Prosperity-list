@@ -23,3 +23,14 @@ classes:
   - ^common
   - ^comon
   - ^class a common
+holdings_baseline:
+- founder: Marcos Galperin
+  class: common
+  shares: 3550136
+  as_of: '2026-04-14'
+  source:
+    title: MercadoLibre 2026 proxy statement (DEF 14A), beneficial ownership table (Galperin Trust)
+    url: https://www.sec.gov/Archives/edgar/data/1099590/000109959026000010/0001099590-26-000010-index.htm
+  note: Held by the Galperin Trust (7.0%). The proxy attributes only 35 shares to Marcos Galperin because the trustee
+    controls the trust; he is reported to be its principal beneficiary, so the trust's stake is treated as his.
+  estimate: true

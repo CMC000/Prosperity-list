@@ -40,3 +40,51 @@ classes:
   xbrl_member: abnb:CommonClassHMember
   form4_titles:
   - ^clas+\s+h\b
+holdings_baseline:
+- founder: Brian Chesky
+  class: class_a
+  shares: 4210326
+  as_of: '2026-04-08'
+  source:
+    title: Airbnb 2026 proxy statement (DEF 14A), beneficial ownership table and footnotes 1-3
+    url: https://www.sec.gov/Archives/edgar/data/1559720/000119312526175062/0001193125-26-175062-index.htm
+- founder: Brian Chesky
+  class: class_b
+  shares: 62492000
+  as_of: '2026-04-08'
+  source:
+    title: Airbnb 2026 proxy statement (DEF 14A), beneficial ownership table and footnotes 1-3
+    url: https://www.sec.gov/Archives/edgar/data/1559720/000119312526175062/0001193125-26-175062-index.htm
+  note: Revocable trust, legacy trusts and four GRATs.
+- founder: Nathan Blecharczyk
+  class: class_a
+  shares: 14049
+  as_of: '2026-04-08'
+  source:
+    title: Airbnb 2026 proxy statement (DEF 14A), beneficial ownership table and footnotes 1-3
+    url: https://www.sec.gov/Archives/edgar/data/1559720/000119312526175062/0001193125-26-175062-index.htm
+  note: Excludes 367,463 options and 5,577 RSUs.
+- founder: Nathan Blecharczyk
+  class: class_b
+  shares: 61115962
+  as_of: '2026-04-08'
+  source:
+    title: Airbnb 2026 proxy statement (DEF 14A), beneficial ownership table and footnotes 1-3
+    url: https://www.sec.gov/Archives/edgar/data/1559720/000119312526175062/0001193125-26-175062-index.htm
+  note: Includes 15,062,165 shares in three family remainder/irrevocable trusts he does not control.
+- founder: Joe Gebbia
+  class: class_a
+  shares: 170015
+  as_of: '2026-04-08'
+  source:
+    title: Airbnb 2026 proxy statement (DEF 14A), beneficial ownership table and footnotes 1-3
+    url: https://www.sec.gov/Archives/edgar/data/1559720/000119312526175062/0001193125-26-175062-index.htm
+  note: Excludes 19,135 options and 2,860 RSUs.
+- founder: Joe Gebbia
+  class: class_b
+  shares: 34569980
+  as_of: '2026-04-08'
+  source:
+    title: Airbnb 2026 proxy statement (DEF 14A), beneficial ownership table and footnotes 1-3
+    url: https://www.sec.gov/Archives/edgar/data/1559720/000119312526175062/0001193125-26-175062-index.htm
+  note: The Sycamore Trust and five LLCs he owns.

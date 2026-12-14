@@ -30,3 +30,37 @@ classes:
   xbrl_member: us-gaap:CommonClassBMember
   form4_titles:
   - ^clas+\s+b\b
+holdings_baseline:
+- founder: Dave Duffield
+  class: class_a
+  shares: 105049
+  as_of: '2026-04-17'
+  source:
+    title: Workday 2026 proxy statement (DEF 14A), beneficial ownership table
+    url: https://www.sec.gov/Archives/edgar/data/1327811/000110465926055687/0001104659-26-055687-index.htm
+  note: Duffield Trust. Excludes 2,346,000 shares held by the Dave and Cheryl Duffield Foundation (charitable).
+- founder: Dave Duffield
+  class: class_b
+  shares: 37528834
+  as_of: '2026-04-17'
+  source:
+    title: Workday 2026 proxy statement (DEF 14A), beneficial ownership table
+    url: https://www.sec.gov/Archives/edgar/data/1327811/000110465926055687/0001104659-26-055687-index.htm
+  note: Duffield Trust. The proxy's 45,660,277 figure also counts Aneel Bhusri's shares under their voting agreement;
+    those are counted under Bhusri.
+- founder: Aneel Bhusri
+  class: class_a
+  shares: 447471
+  as_of: '2026-04-17'
+  source:
+    title: Workday 2026 proxy statement (DEF 14A), beneficial ownership table
+    url: https://www.sec.gov/Archives/edgar/data/1327811/000110465926055687/0001104659-26-055687-index.htm
+- founder: Aneel Bhusri
+  class: class_b
+  shares: 8131443
+  as_of: '2026-04-17'
+  source:
+    title: Workday 2026 proxy statement (DEF 14A), beneficial ownership table
+    url: https://www.sec.gov/Archives/edgar/data/1327811/000110465926055687/0001104659-26-055687-index.htm
+  note: Direct plus minor child. The proxy's 45,660,277 figure also counts Duffield Trust shares under their voting
+    agreement; those are counted under Duffield.

@@ -30,3 +30,34 @@ classes:
   xbrl_member: us-gaap:CommonClassBMember
   form4_titles:
   - ^clas+\s+b\b
+holdings_baseline:
+- founder: Olivier Pomel
+  class: class_a
+  shares: 288481
+  as_of: '2026-03-31'
+  source:
+    title: Datadog 2026 proxy statement (DEF 14A), beneficial ownership table
+    url: https://www.sec.gov/Archives/edgar/data/1561550/000162828026028118/0001628280-26-028118-index.htm
+- founder: Olivier Pomel
+  class: class_b
+  shares: 8994615
+  as_of: '2026-03-31'
+  source:
+    title: Datadog 2026 proxy statement (DEF 14A), beneficial ownership table
+    url: https://www.sec.gov/Archives/edgar/data/1561550/000162828026028118/0001628280-26-028118-index.htm
+  note: Excludes 1,264,751 options exercisable within 60 days.
+- founder: Alexis Lê-Quôc
+  class: class_a
+  shares: 108685
+  as_of: '2026-03-31'
+  source:
+    title: Datadog 2026 proxy statement (DEF 14A), beneficial ownership table
+    url: https://www.sec.gov/Archives/edgar/data/1561550/000162828026028118/0001628280-26-028118-index.htm
+- founder: Alexis Lê-Quôc
+  class: class_b
+  shares: 8812569
+  as_of: '2026-03-31'
+  source:
+    title: Datadog 2026 proxy statement (DEF 14A), beneficial ownership table
+    url: https://www.sec.gov/Archives/edgar/data/1561550/000162828026028118/0001628280-26-028118-index.htm
+  note: Direct plus revocable trust; excludes 243,750 options.

@@ -30,3 +30,38 @@ classes:
   xbrl_member: us-gaap:CommonClassBMember
   form4_titles:
   - ^clas+\s+b\b
+holdings_baseline:
+- founder: Vlad Tenev
+  class: class_a
+  shares: 6907
+  as_of: '2026-04-08'
+  source:
+    title: Robinhood 2026 proxy statement (DEF 14A), beneficial ownership footnotes 4 and 10
+    url: https://www.sec.gov/Archives/edgar/data/1783879/000178387926000053/0001783879-26-000053-index.htm
+- founder: Vlad Tenev
+  class: class_b
+  shares: 57883128
+  as_of: '2026-04-08'
+  source:
+    title: Robinhood 2026 proxy statement (DEF 14A), beneficial ownership footnotes 4 and 10
+    url: https://www.sec.gov/Archives/edgar/data/1783879/000178387926000053/0001783879-26-000053-index.htm
+  note: 48,669,572 held directly plus 9,213,556 in the Tenev 2017 Irrevocable Trust, Butterfly Management LLC and
+    Surfboard Management LLC (Tenev-related entities that Baiju Bhatt votes under the founders' voting agreement
+    but has no economic interest in).
+- founder: Baiju Bhatt
+  class: class_a
+  shares: 2778
+  as_of: '2026-04-08'
+  source:
+    title: Robinhood 2026 proxy statement (DEF 14A), beneficial ownership footnotes 4 and 10
+    url: https://www.sec.gov/Archives/edgar/data/1783879/000178387926000053/0001783879-26-000053-index.htm
+  note: Excludes 801 RSUs.
+- founder: Baiju Bhatt
+  class: class_b
+  shares: 51862492
+  as_of: '2026-04-08'
+  source:
+    title: Robinhood 2026 proxy statement (DEF 14A), beneficial ownership footnotes 4 and 10
+    url: https://www.sec.gov/Archives/edgar/data/1783879/000178387926000053/0001783879-26-000053-index.htm
+  note: Bhatt Living Trust, Bhatt Family LLC and three GRATs. Excludes Tenev-related shares he votes but has no
+    economic interest in.

@@ -34,3 +34,22 @@ classes:
   xbrl_member: us-gaap:CommonClassBMember
   form4_titles:
   - ^clas+\s+b\b
+holdings_baseline:
+- founder: Michael Dell
+  class: class_a
+  shares: 276724977
+  as_of: '2026-04-27'
+  source:
+    title: Dell Technologies 2026 proxy statement (DEF 14A), beneficial ownership table, footnote 2
+    url: https://www.sec.gov/Archives/edgar/data/1571996/000119312526226734/0001193125-26-226734-index.htm
+  note: 246,834,081 shown for Mr. Dell plus 29,890,896 held by the Susan Lieberman Dell Separate Property Trust
+    (family holdings are counted, as for other founders).
+- founder: Michael Dell
+  class: class_c
+  shares: 17538273
+  as_of: '2026-04-27'
+  source:
+    title: Dell Technologies 2026 proxy statement (DEF 14A), beneficial ownership table, footnote 2
+    url: https://www.sec.gov/Archives/edgar/data/1571996/000119312526226734/0001193125-26-226734-index.htm
+  note: 18,840,608 shown, less 2,682,335 held by the Michael & Susan Dell Foundation (charitable), plus 1,380,000
+    held by the SLD Trust.

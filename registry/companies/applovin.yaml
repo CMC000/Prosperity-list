@@ -29,3 +29,19 @@ classes:
   xbrl_member: us-gaap:CommonClassBMember
   form4_titles:
   - ^clas+\s+b\b
+holdings_baseline:
+- founder: Adam Foroughi
+  class: class_a
+  shares: 2415237
+  as_of: '2026-03-31'
+  source:
+    title: AppLovin 2026 proxy statement (DEF 14A), beneficial ownership table
+    url: https://www.sec.gov/Archives/edgar/data/1751008/000175100826000028/0001751008-26-000028-index.htm
+  note: Excludes 5,059 RSUs.
+- founder: Adam Foroughi
+  class: class_b
+  shares: 27936907
+  as_of: '2026-03-31'
+  source:
+    title: AppLovin 2026 proxy statement (DEF 14A), beneficial ownership table
+    url: https://www.sec.gov/Archives/edgar/data/1751008/000175100826000028/0001751008-26-000028-index.htm

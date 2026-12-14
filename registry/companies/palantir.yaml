@@ -39,3 +39,50 @@ classes:
   - ^clas+\s+b\b
 notes: Class F shares (about 1 million, held in a founder voting trust) carry votes but no economic rights and are
   excluded.
+holdings_baseline:
+- founder: Alex Karp
+  class: class_a
+  shares: 6432258
+  as_of: '2026-04-06'
+  source:
+    title: Palantir 2026 proxy statement (DEF 14A), beneficial ownership footnotes 1, 2 and 9
+    url: https://www.sec.gov/Archives/edgar/data/1321655/000132165526000019/0001321655-26-000019-index.htm
+- founder: Alex Karp
+  class: class_b
+  shares: 51432993
+  as_of: '2026-04-06'
+  source:
+    title: Palantir 2026 proxy statement (DEF 14A), beneficial ownership footnotes 1, 2 and 9
+    url: https://www.sec.gov/Archives/edgar/data/1321655/000132165526000019/0001321655-26-000019-index.htm
+  note: Excludes 34,500,000 options, 975,000 RSUs and 335,000 Class F shares (votes only).
+- founder: Stephen Cohen
+  class: class_a
+  shares: 592
+  as_of: '2026-04-06'
+  source:
+    title: Palantir 2026 proxy statement (DEF 14A), beneficial ownership footnotes 1, 2 and 9
+    url: https://www.sec.gov/Archives/edgar/data/1321655/000132165526000019/0001321655-26-000019-index.htm
+- founder: Stephen Cohen
+  class: class_b
+  shares: 13531938
+  as_of: '2026-04-06'
+  source:
+    title: Palantir 2026 proxy statement (DEF 14A), beneficial ownership footnotes 1, 2 and 9
+    url: https://www.sec.gov/Archives/edgar/data/1321655/000132165526000019/0001321655-26-000019-index.htm
+  note: Excludes 21,841,568 options, 675,000 RSUs and 335,000 Class F shares (votes only).
+- founder: Peter Thiel
+  class: class_a
+  shares: 68871556
+  as_of: '2026-04-06'
+  source:
+    title: Palantir 2026 proxy statement (DEF 14A), beneficial ownership footnotes 1, 2 and 9
+    url: https://www.sec.gov/Archives/edgar/data/1321655/000132165526000019/0001321655-26-000019-index.htm
+  note: Held by PLTR Holdings LLC, STS Holdings II LLC, Rivendell 7 LLC and Rivendell 25 LLC.
+- founder: Peter Thiel
+  class: class_b
+  shares: 29128444
+  as_of: '2026-04-06'
+  source:
+    title: Palantir 2026 proxy statement (DEF 14A), beneficial ownership footnotes 1, 2 and 9
+    url: https://www.sec.gov/Archives/edgar/data/1321655/000132165526000019/0001321655-26-000019-index.htm
+  note: STS Holdings II LLC and Rivendell 25 LLC. Excludes 335,000 Class F shares (votes only).

@@ -42,6 +42,15 @@ def run(date: str, only: list[str] | None, svc: compute.Services, write: bool = 
     if only:
         entries = [e for e in entries if e["slug"] in only]
     prev = _read(config.DATA_DIR / "latest.json")
+    if prev and prev.get("as_of", "") >= date:
+        # Re-running a day (or backfilling): compare with the last snapshot before it.
+        earlier = sorted(p for p in config.HISTORY_DIR.glob("*.json") if p.stem < date)
+        prev = None
+        if earlier:
+            snap = json.loads(earlier[-1].read_text())
+            prev = {"as_of": snap["as_of"], "entries": [
+                {"slug": e["slug"], "others_value_usd": e["others"], "equity_value_usd": e["equity"],
+                 "founders_value_usd": e["founders"], "flags": []} for e in snap["entries"]]}
     prev_rows = {r["slug"]: r for r in (prev or {}).get("entries", [])}
 
     rows, carried, excluded = [], [], []
@@ -55,7 +64,7 @@ def run(date: str, only: list[str] | None, svc: compute.Services, write: bool = 
             validate.check_row(row, date, previous)
         if validate.has_error(row):
             reasons = [f["text"] for f in row["flags"] if f["level"] == "error"]
-            if previous and not only:
+            if previous and not only and "company" in prev_rows[row["slug"]]:
                 old = {**prev_rows[row["slug"]]}
                 old["flags"] = [f for f in old["flags"] if f["level"] != "error"] + [
                     {"level": "warning", "text": f"Carried forward from {prev['as_of']}: " + "; ".join(reasons)}]

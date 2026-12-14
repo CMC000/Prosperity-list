@@ -68,6 +68,17 @@
         }
       }
     },
+    "shares_adjustments": {
+      "description": "Shares included in the cover-page count that are nobody's wealth yet (e.g. unearned restricted performance shares); subtracted from shares outstanding",
+      "type": "array",
+      "items": {
+        "type": "object", "required": ["class", "shares", "as_of", "source", "note"], "additionalProperties": false,
+        "properties": {
+          "class": {"type": "string"}, "shares": {"type": "number"},
+          "as_of": {"$ref": "#/$defs/date"}, "source": {"$ref": "#/$defs/source"}, "note": {"type": "string"}
+        }
+      }
+    },
     "holdings_baseline": {
       "type": "array",
       "items": {
