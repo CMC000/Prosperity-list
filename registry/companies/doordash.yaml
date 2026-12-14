@@ -1,0 +1,36 @@
+slug: doordash
+company: DoorDash
+status: public
+country: US
+sector: Local commerce & delivery
+founded: 2013
+description: Local delivery marketplace.
+cik: '1792789'
+founders:
+- name: Tony Xu
+  owner_ciks:
+  - '1832617'
+- name: Andy Fang
+  owner_ciks:
+  - '1832390'
+- name: Stanley Tang
+  owner_ciks:
+  - '1832614'
+- name: Evan Moore
+founder_source:
+  title: 'DoorDash: company history (founders)'
+  url: https://en.wikipedia.org/wiki/DoorDash
+classes:
+- key: class_a
+  label: Class A common stock
+  ticker: DASH
+  xbrl_member: us-gaap:CommonClassAMember
+  form4_titles:
+  - ^clas+\s+a\b
+- key: class_b
+  label: Class B common stock (super-voting, converts 1:1 to Class A)
+  priced_as: class_a
+  conversion_ratio: 1
+  xbrl_member: us-gaap:CommonClassBMember
+  form4_titles:
+  - ^clas+\s+b\b

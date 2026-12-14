@@ -1,0 +1,26 @@
+slug: snowflake
+company: Snowflake
+status: public
+country: US
+sector: Data cloud software
+founded: 2012
+description: Cloud data platform.
+cik: '1640147'
+founders:
+- name: Benoît Dageville
+  owner_ciks:
+  - '1821737'
+- name: Thierry Cruanes
+- name: Marcin Żukowski
+founder_source:
+  title: 'Snowflake: company history (founders)'
+  url: https://en.wikipedia.org/wiki/Snowflake_Inc.
+classes:
+- key: common
+  label: Common stock
+  ticker: SNOW
+  xbrl_member: null
+  form4_titles:
+  - ^common
+  - ^comon
+  - ^class a common

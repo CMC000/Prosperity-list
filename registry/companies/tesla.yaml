@@ -1,0 +1,31 @@
+slug: tesla
+company: Tesla
+status: public
+country: US
+sector: Electric vehicles & energy
+founded: 2003
+description: Electric vehicles, batteries, solar and energy storage.
+cik: '1318605'
+founders:
+- name: Elon Musk
+  owner_ciks:
+  - '1494730'
+- name: Martin Eberhard
+- name: Marc Tarpenning
+- name: JB Straubel
+- name: Ian Wright
+founder_source:
+  title: 'Tesla: company history (founders)'
+  url: https://en.wikipedia.org/wiki/Tesla,_Inc.
+classes:
+- key: common
+  label: Common stock
+  ticker: TSLA
+  xbrl_member: null
+  form4_titles:
+  - ^common
+  - ^comon
+  - ^class a common
+notes: Tesla was incorporated by Martin Eberhard and Marc Tarpenning in 2003; a 2009 legal settlement allows Elon
+  Musk, JB Straubel and Ian Wright to also be called co-founders, so all five are listed. Only Elon Musk reports
+  holdings. Unexercised options (including the 2018 and later performance awards) are excluded.

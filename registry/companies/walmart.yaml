@@ -1,0 +1,27 @@
+slug: walmart
+company: Walmart
+status: public
+country: US
+sector: Retail
+founded: 1962
+description: Discount stores, supercenters, Sam's Club and e-commerce.
+cik: '104169'
+founders:
+- name: Sam Walton
+  deceased: true
+- name: Bud Walton
+  deceased: true
+founder_source:
+  title: 'Walmart: company history (founders)'
+  url: https://en.wikipedia.org/wiki/Walmart
+classes:
+- key: common
+  label: Common stock
+  ticker: WMT
+  xbrl_member: null
+  form4_titles:
+  - ^common
+  - ^comon
+  - ^class a common
+notes: Both founders have died. Under the methodology, the Walton heirs' large holding counts as wealth held by
+  others.

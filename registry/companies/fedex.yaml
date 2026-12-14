@@ -1,0 +1,24 @@
+slug: fedex
+company: FedEx
+status: public
+country: US
+sector: Logistics
+founded: 1971
+description: Express shipping, freight and logistics.
+cik: '1048911'
+founders:
+- name: Fred Smith
+  deceased: true
+founder_source:
+  title: 'FedEx: company history (founders)'
+  url: https://en.wikipedia.org/wiki/FedEx
+classes:
+- key: common
+  label: Common stock
+  ticker: FDX
+  xbrl_member: null
+  form4_titles:
+  - ^common
+  - ^comon
+  - ^class a common
+notes: Fred Smith died in 2025.

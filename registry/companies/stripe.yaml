@@ -1,0 +1,40 @@
+slug: stripe
+company: Stripe
+status: private
+country: US
+sector: Payments infrastructure
+founded: 2010
+description: Online payments, billing and financial infrastructure for internet businesses.
+founders:
+  - name: Patrick Collison
+  - name: John Collison
+founder_source:
+  title: "Stripe: company history (founders)"
+  url: https://en.wikipedia.org/wiki/Stripe,_Inc.
+valuations:
+  - date: "2026-02-24"
+    value: 159000000000
+    currency: USD
+    kind: tender_offer
+    confidence: A
+    source:
+      title: "CNBC: Stripe valued at $159 billion after tender offer for employees, shareholders (Feb 24, 2026)"
+      url: https://www.cnbc.com/2026/02/24/stripe-value-stock-sale-tender-offer.html
+    note: Company-announced tender offer. A newer sale at more than $200B was reported in Nov 2026 but not announced.
+founder_stakes:
+  - founder: Patrick Collison
+    fraction: 0.12
+    as_of: "2021-03-15"
+    confidence: C
+    source:
+      title: "Bloomberg: Stripe founders build $23 billion fortune (Mar 15, 2021)"
+      url: https://www.bloomberg.com/news/articles/2021-03-15/stripe-founders-build-23-billion-fortune-with-top-u-s-startup
+    note: Stripe has never disclosed the founders' stake. Implied from Bloomberg's $23B combined estimate at the $95B valuation, split evenly; later dilution and buybacks are not reflected.
+  - founder: John Collison
+    fraction: 0.12
+    as_of: "2021-03-15"
+    confidence: C
+    source:
+      title: "Bloomberg: Stripe founders build $23 billion fortune (Mar 15, 2021)"
+      url: https://www.bloomberg.com/news/articles/2021-03-15/stripe-founders-build-23-billion-fortune-with-top-u-s-startup
+    note: See Patrick Collison.

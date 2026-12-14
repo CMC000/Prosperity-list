@@ -1,0 +1,27 @@
+slug: arista
+company: Arista Networks
+status: public
+country: US
+sector: Networking hardware
+founded: 2004
+description: Data-center and cloud networking.
+cik: '1596532'
+founders:
+- name: Andy Bechtolsheim
+  owner_ciks:
+  - '1133206'
+- name: David Cheriton
+- name: Ken Duda
+founder_source:
+  title: 'Arista Networks: company history (founders)'
+  url: https://en.wikipedia.org/wiki/Arista_Networks
+classes:
+- key: common
+  label: Common stock
+  ticker: ANET
+  xbrl_member: null
+  form4_titles:
+  - ^common
+  - ^comon
+  - ^class a common
+notes: David Cheriton's and Ken Duda's holdings are not reported in Forms 4 and are treated as 0%.

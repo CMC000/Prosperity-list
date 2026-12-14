@@ -1,0 +1,43 @@
+slug: cerebras
+company: Cerebras Systems
+status: public
+country: US
+sector: AI semiconductors
+founded: 2015
+description: Wafer-scale AI processors and inference cloud.
+cik: '2021728'
+founders:
+- name: Andrew Feldman
+  owner_ciks:
+  - '2039573'
+- name: Sean Lie
+  owner_ciks:
+  - '2132472'
+- name: Gary Lauterbach
+- name: Michael James
+- name: Jean-Philippe Fricker
+founder_source:
+  title: 'Cerebras Systems: company history (founders)'
+  url: https://en.wikipedia.org/wiki/Cerebras_Systems
+classes:
+- key: class_a
+  label: Class A common stock
+  ticker: CBRS
+  xbrl_member: us-gaap:CommonClassAMember
+  form4_titles:
+  - ^clas+\s+a\b
+- key: class_b
+  label: Class B common stock (super-voting, converts 1:1 to Class A)
+  priced_as: class_a
+  conversion_ratio: 1
+  xbrl_member: us-gaap:CommonClassBMember
+  form4_titles:
+  - ^clas+\s+b\b
+- key: class_n
+  label: Class N common stock (non-voting, valued as Class A)
+  priced_as: class_a
+  conversion_ratio: 1
+  xbrl_member: cbrs:CommonClassNMember
+  form4_titles:
+  - ^clas+\s+n\b
+notes: Only Andrew Feldman and Sean Lie file insider reports; the other co-founders are treated as 0%.

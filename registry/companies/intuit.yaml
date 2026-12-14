@@ -1,0 +1,25 @@
+slug: intuit
+company: Intuit
+status: public
+country: US
+sector: Financial software
+founded: 1983
+description: TurboTax, QuickBooks, Credit Karma and Mailchimp.
+cik: '896878'
+founders:
+- name: Scott Cook
+  owner_ciks:
+  - '938861'
+- name: Tom Proulx
+founder_source:
+  title: 'Intuit: company history (founders)'
+  url: https://en.wikipedia.org/wiki/Intuit
+classes:
+- key: common
+  label: Common stock
+  ticker: INTU
+  xbrl_member: null
+  form4_titles:
+  - ^common
+  - ^comon
+  - ^class a common

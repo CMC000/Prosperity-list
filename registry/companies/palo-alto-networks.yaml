@@ -1,0 +1,24 @@
+slug: palo-alto-networks
+company: Palo Alto Networks
+status: public
+country: US
+sector: Cybersecurity
+founded: 2005
+description: Network, cloud and security-operations platforms.
+cik: '1327567'
+founders:
+- name: Nir Zuk
+  owner_ciks:
+  - '1250333'
+founder_source:
+  title: 'Palo Alto Networks: company history (founders)'
+  url: https://en.wikipedia.org/wiki/Palo_Alto_Networks
+classes:
+- key: common
+  label: Common stock
+  ticker: PANW
+  xbrl_member: null
+  form4_titles:
+  - ^common
+  - ^comon
+  - ^class a common

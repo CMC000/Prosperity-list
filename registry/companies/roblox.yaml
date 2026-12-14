@@ -1,0 +1,31 @@
+slug: roblox
+company: Roblox
+status: public
+country: US
+sector: Gaming platform
+founded: 2004
+description: Immersive game and experience platform.
+cik: '1315098'
+founders:
+- name: David Baszucki
+  owner_ciks:
+  - '1834991'
+- name: Erik Cassel
+  deceased: true
+founder_source:
+  title: 'Roblox: company history (founders)'
+  url: https://en.wikipedia.org/wiki/Roblox_Corporation
+classes:
+- key: class_a
+  label: Class A common stock
+  ticker: RBLX
+  xbrl_member: us-gaap:CommonClassAMember
+  form4_titles:
+  - ^clas+\s+a\b
+- key: class_b
+  label: Class B common stock (super-voting, converts 1:1 to Class A)
+  priced_as: class_a
+  conversion_ratio: 1
+  xbrl_member: us-gaap:CommonClassBMember
+  form4_titles:
+  - ^clas+\s+b\b

@@ -1,0 +1,32 @@
+slug: workday
+company: Workday
+status: public
+country: US
+sector: Enterprise software
+founded: 2005
+description: Finance and HR cloud applications.
+cik: '1327811'
+founders:
+- name: Dave Duffield
+  owner_ciks:
+  - '938071'
+- name: Aneel Bhusri
+  owner_ciks:
+  - '1196579'
+founder_source:
+  title: 'Workday: company history (founders)'
+  url: https://en.wikipedia.org/wiki/Workday,_Inc.
+classes:
+- key: class_a
+  label: Class A common stock
+  ticker: WDAY
+  xbrl_member: us-gaap:CommonClassAMember
+  form4_titles:
+  - ^clas+\s+a\b
+- key: class_b
+  label: Class B common stock (super-voting, converts 1:1 to Class A)
+  priced_as: class_a
+  conversion_ratio: 1
+  xbrl_member: us-gaap:CommonClassBMember
+  form4_titles:
+  - ^clas+\s+b\b

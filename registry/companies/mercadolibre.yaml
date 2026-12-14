@@ -1,0 +1,25 @@
+slug: mercadolibre
+company: MercadoLibre
+status: public
+country: Argentina
+sector: E-commerce & fintech
+founded: 1999
+description: Latin America's largest marketplace and Mercado Pago.
+cik: '1099590'
+founders:
+- name: Marcos Galperin
+  owner_ciks:
+  - '1409288'
+- name: Hernán Kazah
+founder_source:
+  title: 'MercadoLibre: company history (founders)'
+  url: https://en.wikipedia.org/wiki/Mercado_Libre
+classes:
+- key: common
+  label: Common stock
+  ticker: MELI
+  xbrl_member: null
+  form4_titles:
+  - ^common
+  - ^comon
+  - ^class a common

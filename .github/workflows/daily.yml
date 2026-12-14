@@ -1,0 +1,89 @@
+# Rebuilds the list after every NYSE trading day and publishes it to GitHub Pages.
+#
+# One-time setup (repository Settings):
+#   * Secrets and variables -> Actions -> New secret SEC_USER_AGENT, e.g.
+#     "Prosperity List admin@yourdomain.org" (the SEC requires a name and contact).
+#   * Pages -> Build and deployment -> Source: GitHub Actions.
+name: Daily update
+on:
+  schedule:
+    - cron: "30 22 * * 1-5"   # 22:30 UTC = after the 4pm New York close in both EST and EDT
+  workflow_dispatch:
+    inputs:
+      date:
+        description: "Market date to compute (YYYY-MM-DD). Blank = today in New York."
+        required: false
+  push:
+    branches: [main]
+    paths: ["registry/**", "pipeline/**", "site/**", "METHODOLOGY.md", "CHANGELOG.md"]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+  issues: write
+
+concurrency:
+  group: daily-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: pip install -r requirements.txt
+
+      # Filings never change once accepted, so the download cache makes daily runs incremental.
+      - uses: actions/cache@v4
+        with:
+          path: .cache
+          key: edgar-${{ github.run_id }}
+          restore-keys: edgar-
+
+      - name: Compute today's list
+        id: build
+        if: github.event_name != 'push'
+        env:
+          SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
+        run: |
+          ARGS=""
+          if [ -n "${{ inputs.date }}" ]; then ARGS="--date ${{ inputs.date }} --force"; fi
+          python -m pipeline.build $ARGS
+
+      - name: Commit data
+        if: github.event_name != 'push'
+        run: |
+          git config user.name "prosperity-list-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet || git commit -m "Data update $(date -u +%Y-%m-%d)"
+          git push
+
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm, cache-dependency-path: site/package-lock.json }
+      - name: Build site
+        working-directory: site
+        run: npm ci && npm run build
+      - uses: actions/upload-pages-artifact@v3
+        with: { path: site/dist }
+
+      - name: Open an issue if the run failed
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api repos/${{ github.repository }}/issues -f title="Daily update failed ($(date -u +%Y-%m-%d))" \
+            -f body="The daily run failed, so yesterday's list is still live. Logs: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+
+  deploy:
+    needs: update
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

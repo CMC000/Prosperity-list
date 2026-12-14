@@ -1,0 +1,25 @@
+slug: adobe
+company: Adobe
+status: public
+country: US
+sector: Creative & document software
+founded: 1982
+description: Creative Cloud, Acrobat and digital experience software.
+cik: '796343'
+founders:
+- name: John Warnock
+  deceased: true
+- name: Charles Geschke
+  deceased: true
+founder_source:
+  title: 'Adobe: company history (founders)'
+  url: https://en.wikipedia.org/wiki/Adobe_Inc.
+classes:
+- key: common
+  label: Common stock
+  ticker: ADBE
+  xbrl_member: null
+  form4_titles:
+  - ^common
+  - ^comon
+  - ^class a common

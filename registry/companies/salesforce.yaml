@@ -1,0 +1,28 @@
+slug: salesforce
+company: Salesforce
+status: public
+country: US
+sector: Enterprise software
+founded: 1999
+description: Customer-relationship-management software and AI agents.
+cik: '1108524'
+founders:
+- name: Marc Benioff
+  owner_ciks:
+  - '1294693'
+- name: Parker Harris
+- name: Dave Moellenhoff
+- name: Frank Dominguez
+founder_source:
+  title: 'Salesforce: company history (founders)'
+  url: https://en.wikipedia.org/wiki/Salesforce
+classes:
+- key: common
+  label: Common stock
+  ticker: CRM
+  xbrl_member: null
+  form4_titles:
+  - ^common
+  - ^comon
+  - ^class a common
+notes: Only Marc Benioff's holdings are reported; the other co-founders are treated as 0%.

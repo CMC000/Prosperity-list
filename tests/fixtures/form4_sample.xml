@@ -1,0 +1,44 @@
+<?xml version="1.0"?>
+<ownershipDocument>
+  <schemaVersion>X0609</schemaVersion>
+  <documentType>4</documentType>
+  <periodOfReport>2026-11-12</periodOfReport>
+  <issuer><issuerCik>0000000001</issuerCik><issuerName>Example Corp</issuerName></issuer>
+  <reportingOwner><reportingOwnerId><rptOwnerCik>0000000099</rptOwnerCik><rptOwnerName>Founder Jane</rptOwnerName></reportingOwnerId></reportingOwner>
+  <nonDerivativeTable>
+    <nonDerivativeTransaction>
+      <securityTitle><value>Class A Common Stock</value></securityTitle>
+      <transactionDate><value>2026-11-12</value></transactionDate>
+      <postTransactionAmounts><sharesOwnedFollowingTransaction><value>1000</value></sharesOwnedFollowingTransaction></postTransactionAmounts>
+      <ownershipNature><directOrIndirectOwnership><value>D</value></directOrIndirectOwnership></ownershipNature>
+    </nonDerivativeTransaction>
+    <nonDerivativeTransaction>
+      <securityTitle><value>Class A Common Stock</value></securityTitle>
+      <transactionDate><value>2026-11-12</value></transactionDate>
+      <postTransactionAmounts><sharesOwnedFollowingTransaction><value>900</value></sharesOwnedFollowingTransaction></postTransactionAmounts>
+      <ownershipNature><directOrIndirectOwnership><value>D</value></directOrIndirectOwnership></ownershipNature>
+    </nonDerivativeTransaction>
+    <nonDerivativeHolding>
+      <securityTitle><value>Class B Common Stock</value></securityTitle>
+      <postTransactionAmounts><sharesOwnedFollowingTransaction><value>5000</value></sharesOwnedFollowingTransaction></postTransactionAmounts>
+      <ownershipNature><directOrIndirectOwnership><value>I</value></directOrIndirectOwnership>
+        <natureOfOwnership><value>See footnote</value><footnoteId id="F1"/></natureOfOwnership></ownershipNature>
+    </nonDerivativeHolding>
+    <nonDerivativeHolding>
+      <securityTitle><value>Class B Common Stock</value></securityTitle>
+      <postTransactionAmounts><sharesOwnedFollowingTransaction><value>2500</value></sharesOwnedFollowingTransaction></postTransactionAmounts>
+      <ownershipNature><directOrIndirectOwnership><value>I</value></directOrIndirectOwnership>
+        <natureOfOwnership><value>See footnote</value><footnoteId id="F2"/></natureOfOwnership></ownershipNature>
+    </nonDerivativeHolding>
+  </nonDerivativeTable>
+  <derivativeTable>
+    <derivativeHolding>
+      <securityTitle><value>Stock Option (right to buy)</value></securityTitle>
+      <postTransactionAmounts><sharesOwnedFollowingTransaction><value>777</value></sharesOwnedFollowingTransaction></postTransactionAmounts>
+    </derivativeHolding>
+  </derivativeTable>
+  <footnotes>
+    <footnote id="F1">Held of record by the Jane Doe 2012 Trust, of which 5,000 shares are pledged.</footnote>
+    <footnote id="F2">Held by Doe Holdings LLC.</footnote>
+  </footnotes>
+</ownershipDocument>

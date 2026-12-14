@@ -1,0 +1,24 @@
+slug: cisco
+company: Cisco
+status: public
+country: US
+sector: Networking
+founded: 1984
+description: Networking, security and collaboration.
+cik: '858877'
+founders:
+- name: Leonard Bosack
+- name: Sandy Lerner
+founder_source:
+  title: 'Cisco: company history (founders)'
+  url: https://en.wikipedia.org/wiki/Cisco
+classes:
+- key: common
+  label: Common stock
+  ticker: CSCO
+  xbrl_member: null
+  form4_titles:
+  - ^common
+  - ^comon
+  - ^class a common
+notes: The founders sold their shares in 1990.

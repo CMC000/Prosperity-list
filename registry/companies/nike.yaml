@@ -1,0 +1,32 @@
+slug: nike
+company: Nike
+status: public
+country: US
+sector: Athletic apparel & footwear
+founded: 1964
+description: Footwear, apparel and equipment.
+cik: '320187'
+founders:
+- name: Phil Knight
+  owner_ciks:
+  - '903855'
+- name: Bill Bowerman
+  deceased: true
+founder_source:
+  title: 'Nike: company history (founders)'
+  url: https://en.wikipedia.org/wiki/Nike,_Inc.
+classes:
+- key: class_b
+  label: Class B common stock
+  ticker: NKE
+  xbrl_member: us-gaap:CommonClassBMember
+  form4_titles:
+  - ^clas+\s+b\b
+- key: class_a
+  label: Class A common stock (unlisted, converts 1:1 to Class B)
+  priced_as: class_b
+  conversion_ratio: 1
+  xbrl_member: us-gaap:CommonClassAMember
+  form4_titles:
+  - ^clas+\s+a\b
+notes: Founded as Blue Ribbon Sports in 1964.

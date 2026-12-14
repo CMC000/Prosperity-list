@@ -1,0 +1,28 @@
+slug: nvidia
+company: NVIDIA
+status: public
+country: US
+sector: Semiconductors & AI computing
+founded: 1993
+description: GPUs, AI accelerators and data-center systems.
+cik: '1045810'
+founders:
+- name: Jensen Huang
+  owner_ciks:
+  - '1197649'
+- name: Chris Malachowsky
+- name: Curtis Priem
+founder_source:
+  title: 'NVIDIA: company history (founders)'
+  url: https://en.wikipedia.org/wiki/Nvidia
+classes:
+- key: common
+  label: Common stock
+  ticker: NVDA
+  xbrl_member: null
+  form4_titles:
+  - ^common
+  - ^comon
+  - ^class a common
+notes: Chris Malachowsky and Curtis Priem do not file insider reports; their stakes are not public and are treated
+  as 0%.

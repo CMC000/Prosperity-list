@@ -1,0 +1,33 @@
+slug: cloudflare
+company: Cloudflare
+status: public
+country: US
+sector: Internet infrastructure
+founded: 2009
+description: Network security, performance and developer platform.
+cik: '1477333'
+founders:
+- name: Matthew Prince
+  owner_ciks:
+  - '1786925'
+- name: Michelle Zatlyn
+  owner_ciks:
+  - '1786951'
+- name: Lee Holloway
+founder_source:
+  title: 'Cloudflare: company history (founders)'
+  url: https://en.wikipedia.org/wiki/Cloudflare
+classes:
+- key: class_a
+  label: Class A common stock
+  ticker: NET
+  xbrl_member: us-gaap:CommonClassAMember
+  form4_titles:
+  - ^clas+\s+a\b
+- key: class_b
+  label: Class B common stock (super-voting, converts 1:1 to Class A)
+  priced_as: class_a
+  conversion_ratio: 1
+  xbrl_member: us-gaap:CommonClassBMember
+  form4_titles:
+  - ^clas+\s+b\b

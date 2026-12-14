@@ -1,0 +1,26 @@
+slug: crowdstrike
+company: CrowdStrike
+status: public
+country: US
+sector: Cybersecurity
+founded: 2011
+description: Cloud-delivered endpoint and identity security.
+cik: '1535527'
+founders:
+- name: George Kurtz
+  owner_ciks:
+  - '1778564'
+- name: Dmitri Alperovitch
+- name: Gregg Marston
+founder_source:
+  title: 'CrowdStrike: company history (founders)'
+  url: https://en.wikipedia.org/wiki/CrowdStrike
+classes:
+- key: common
+  label: Class A common stock
+  ticker: CRWD
+  xbrl_member: null
+  form4_titles:
+  - ^common
+  - ^comon
+  - ^class a common

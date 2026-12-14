@@ -1,0 +1,31 @@
+slug: spacex
+company: SpaceX
+status: public
+country: US
+sector: Space launch, satellite internet & AI
+founded: 2002
+description: Falcon and Starship launch, Starlink, and (since the 2026 merger) xAI.
+cik: '1181412'
+founders:
+- name: Elon Musk
+  owner_ciks:
+  - '1494730'
+founder_source:
+  title: 'SpaceX: company history (founders)'
+  url: https://en.wikipedia.org/wiki/SpaceX
+classes:
+- key: class_a
+  label: Class A common stock
+  ticker: SPCX
+  xbrl_member: us-gaap:CommonClassAMember
+  form4_titles:
+  - ^clas+\s+a\b
+- key: class_b
+  label: Class B common stock (super-voting, converts 1:1 to Class A)
+  priced_as: class_a
+  conversion_ratio: 1
+  xbrl_member: us-gaap:CommonClassBMember
+  form4_titles:
+  - ^clas+\s+b\b
+notes: SpaceX listed on Nasdaq in June 2026 after merging with xAI in February 2026, so the company value includes
+  xAI.

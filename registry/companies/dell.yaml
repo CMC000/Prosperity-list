@@ -1,0 +1,36 @@
+slug: dell
+company: Dell Technologies
+status: public
+country: US
+sector: Computers & infrastructure
+founded: 1984
+description: PCs, servers, storage and AI infrastructure.
+cik: '1571996'
+founders:
+- name: Michael Dell
+  owner_ciks:
+  - '908724'
+founder_source:
+  title: 'Dell Technologies: company history (founders)'
+  url: https://en.wikipedia.org/wiki/Dell_Technologies
+classes:
+- key: class_c
+  label: Class C common stock
+  ticker: DELL
+  xbrl_member: us-gaap:CommonClassCMember
+  form4_titles:
+  - ^clas+\s+c\b
+- key: class_a
+  label: Class A common stock (unlisted, converts 1:1 to Class C)
+  priced_as: class_c
+  conversion_ratio: 1
+  xbrl_member: us-gaap:CommonClassAMember
+  form4_titles:
+  - ^clas+\s+a\b
+- key: class_b
+  label: Class B common stock (unlisted, converts 1:1 to Class C)
+  priced_as: class_c
+  conversion_ratio: 1
+  xbrl_member: us-gaap:CommonClassBMember
+  form4_titles:
+  - ^clas+\s+b\b

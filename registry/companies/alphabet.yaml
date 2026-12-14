@@ -1,0 +1,54 @@
+slug: alphabet
+company: Alphabet (Google)
+status: public
+country: US
+sector: Search, advertising & cloud
+founded: 1998
+description: Google Search, YouTube, Android, Google Cloud, Waymo and other bets.
+cik: "1652044"
+founders:
+  - name: Larry Page
+    owner_ciks: ["1295231"]
+  - name: Sergey Brin
+    owner_ciks: ["1295032"]
+founder_source:
+  title: Alphabet 10-K, "Our founders" / Google company history
+  url: https://about.google/company-info/our-story/
+classes:
+  - key: class_a
+    label: Class A common stock (1 vote)
+    ticker: GOOGL
+    xbrl_member: us-gaap:CommonClassAMember
+    form4_titles: ["clas+ a (capital|common)"]
+  - key: class_b
+    label: Class B common stock (10 votes, converts 1:1 to Class A)
+    priced_as: class_a
+    conversion_ratio: 1
+    xbrl_member: us-gaap:CommonClassBMember
+    form4_titles: ["clas+ b (capital|common)"]
+  - key: class_c
+    label: Class C capital stock (no votes)
+    ticker: GOOG
+    xbrl_member: goog:CapitalClassCMember
+    form4_titles: ["clas+ c (capital|common)"]
+holdings_baseline:
+  - founder: Larry Page
+    class: class_b
+    shares: 389051160
+    as_of: "2026-04-06"
+    source:
+      title: Alphabet 2026 proxy statement (DEF 14A), beneficial ownership table
+      url: https://www.sec.gov/Archives/edgar/data/1652044/000130817926000342/0001308179-26-000342-index.htm
+    note: Larry Page stopped filing Forms 4 in 2022; his Forms 4 only ever covered directly held shares.
+  - founder: Larry Page
+    class: class_c
+    shares: 389051160
+    as_of: "2026-04-06"
+    estimate: true
+    source:
+      title: Alphabet 2026 proxy statement (Class B holding) + Forms 4 history (Class B/Class C parity)
+      url: https://www.sec.gov/Archives/edgar/data/1652044/000130817926000342/0001308179-26-000342-index.htm
+    note: >-
+      Class C shares are non-voting and not in the proxy table. Class C was issued 1:1 on Class B in
+      2014 and Page's reported Class B and Class C holdings have stayed within 1% of each other
+      (e.g. 19.45M vs 19.51M in April 2022), so Class C is estimated equal to his Class B.

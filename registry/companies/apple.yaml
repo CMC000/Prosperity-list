@@ -1,0 +1,27 @@
+slug: apple
+company: Apple
+status: public
+country: US
+sector: Consumer technology
+founded: 1976
+description: iPhone, Mac, iPad, wearables and services.
+cik: '320193'
+founders:
+- name: Steve Jobs
+  deceased: true
+- name: Steve Wozniak
+- name: Ronald Wayne
+founder_source:
+  title: 'Apple: company history (founders)'
+  url: https://en.wikipedia.org/wiki/Apple_Inc.
+classes:
+- key: common
+  label: Common stock
+  ticker: AAPL
+  xbrl_member: null
+  form4_titles:
+  - ^common
+  - ^comon
+  - ^class a common
+notes: Steve Jobs died in 2011; shares inherited by his family count as held by others. Steve Wozniak and Ronald
+  Wayne hold no reported stake.

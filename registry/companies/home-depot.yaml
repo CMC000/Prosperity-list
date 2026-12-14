@@ -1,0 +1,29 @@
+slug: home-depot
+company: The Home Depot
+status: public
+country: US
+sector: Home-improvement retail
+founded: 1978
+description: Home-improvement stores.
+cik: '354950'
+founders:
+- name: Bernie Marcus
+  deceased: true
+- name: Arthur Blank
+- name: Ken Langone
+- name: Pat Farrah
+  deceased: true
+founder_source:
+  title: 'The Home Depot: company history (founders)'
+  url: https://en.wikipedia.org/wiki/The_Home_Depot
+classes:
+- key: common
+  label: Common stock
+  ticker: HD
+  xbrl_member: null
+  form4_titles:
+  - ^common
+  - ^comon
+  - ^class a common
+notes: None of the founders is a current insider or reports a stake; their remaining holdings are believed to be
+  well under 1% and are treated as 0%.

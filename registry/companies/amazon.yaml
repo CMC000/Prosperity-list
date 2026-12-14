@@ -1,0 +1,20 @@
+slug: amazon
+company: Amazon
+status: public
+country: US
+sector: E-commerce & cloud
+founded: 1994
+description: Online retail, AWS cloud computing, advertising and devices.
+cik: "1018724"
+founders:
+  - name: Jeff Bezos
+    owner_ciks: ["1043298"]
+founder_source:
+  title: Amazon 10-K, Item 10 / executive officer biographies
+  url: https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001018724&type=10-K
+classes:
+  - key: common
+    label: Common stock
+    ticker: AMZN
+    xbrl_member: null
+    form4_titles: ["^common stock"]

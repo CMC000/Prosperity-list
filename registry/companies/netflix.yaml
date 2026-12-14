@@ -1,0 +1,26 @@
+slug: netflix
+company: Netflix
+status: public
+country: US
+sector: Streaming entertainment
+founded: 1997
+description: Subscription streaming of films, series and games.
+cik: '1065280'
+founders:
+- name: Reed Hastings
+  owner_ciks:
+  - '1033331'
+- name: Marc Randolph
+founder_source:
+  title: 'Netflix: company history (founders)'
+  url: https://en.wikipedia.org/wiki/Netflix
+classes:
+- key: common
+  label: Common stock
+  ticker: NFLX
+  xbrl_member: null
+  form4_titles:
+  - ^common
+  - ^comon
+  - ^class a common
+notes: Marc Randolph does not file insider reports; his stake is treated as 0%.

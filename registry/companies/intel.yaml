@@ -1,0 +1,25 @@
+slug: intel
+company: Intel
+status: public
+country: US
+sector: Semiconductors
+founded: 1968
+description: Microprocessors and chip manufacturing.
+cik: '50863'
+founders:
+- name: Robert Noyce
+  deceased: true
+- name: Gordon Moore
+  deceased: true
+founder_source:
+  title: 'Intel: company history (founders)'
+  url: https://en.wikipedia.org/wiki/Intel
+classes:
+- key: common
+  label: Common stock
+  ticker: INTC
+  xbrl_member: null
+  form4_titles:
+  - ^common
+  - ^comon
+  - ^class a common

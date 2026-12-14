@@ -1,0 +1,29 @@
+slug: microsoft
+company: Microsoft
+status: public
+country: US
+sector: Software & cloud
+founded: 1975
+description: Windows, Office, Azure, LinkedIn, Xbox and GitHub.
+cik: '789019'
+founders:
+- name: Bill Gates
+  owner_ciks:
+  - '902012'
+- name: Paul Allen
+  deceased: true
+founder_source:
+  title: 'Microsoft: company history (founders)'
+  url: https://en.wikipedia.org/wiki/Microsoft
+classes:
+- key: common
+  label: Common stock
+  ticker: MSFT
+  xbrl_member: null
+  form4_titles:
+  - ^common
+  - ^comon
+  - ^class a common
+notes: Bill Gates left Microsoft's board in 2020 and no longer files insider reports. His last filing (Form 5, June
+  2017) showed 102,992,934 directly held shares; that figure is used and flagged as dated. He has since sold and
+  donated shares, so the founders' stake shown is likely an overstatement. Paul Allen died in 2018.

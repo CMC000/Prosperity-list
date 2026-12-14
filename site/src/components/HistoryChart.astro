@@ -1,0 +1,55 @@
+---
+// One series (wealth created for others over time). Line + crosshair tooltip.
+import { usd, fmtDate } from '../lib/data.js';
+const { points = [] } = Astro.props;   // [[date, value, rank], ...]
+const W = 720, H = 220, L = 64, R = 12, T = 12, B = 28;
+const vals = points.map((p) => p[1]);
+const lo = Math.min(...vals) * 0.98, hi = Math.max(...vals) * 1.02 || 1;
+const x = (i) => L + (points.length === 1 ? (W - L - R) / 2 : (i * (W - L - R)) / (points.length - 1));
+const y = (v) => T + (H - T - B) * (1 - (v - lo) / (hi - lo || 1));
+const d = points.map((p, i) => `${i ? 'L' : 'M'}${x(i).toFixed(1)},${y(p[1]).toFixed(1)}`).join(' ');
+const ticks = [lo, (lo + hi) / 2, hi];
+const data = JSON.stringify(points.map((p, i) => ({ x: x(i), y: y(p[1]), label: `${fmtDate(p[0])}: ${usd(p[1])} · rank ${p[2]}` })));
+---
+{points.length < 2 ? (
+  <p class="muted">Daily history starts {points.length ? fmtDate(points[0][0]) : 'with the first published run'}; a chart appears once there are two days of data.</p>
+) : (
+  <div class="chart" data-points={data}>
+    <svg viewBox={`0 0 ${W} ${H}`} role="img" aria-label="Wealth created for others over time">
+      {ticks.map((t) => (
+        <g>
+          <line x1={L} x2={W - R} y1={y(t)} y2={y(t)} stroke="#e4e1d8" stroke-width="1" />
+          <text x={L - 8} y={y(t) + 4} text-anchor="end" font-size="12" fill="#5a5f66">{usd(t, 0)}</text>
+        </g>
+      ))}
+      <text x={L} y={H - 6} font-size="12" fill="#5a5f66">{fmtDate(points[0][0])}</text>
+      <text x={W - R} y={H - 6} font-size="12" fill="#5a5f66" text-anchor="end">{fmtDate(points[points.length - 1][0])}</text>
+      <path d={d} fill="none" stroke="#1f7a4d" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+      <line class="xh" y1={T} y2={H - B} stroke="#17191c" stroke-width="1" opacity="0" />
+      <circle class="dot" r="4" fill="#1f7a4d" stroke="#fff" stroke-width="2" opacity="0" />
+      <rect x={L} y={T} width={W - L - R} height={H - T - B} fill="transparent" class="hit" />
+    </svg>
+    <div class="tip"></div>
+  </div>
+)}
+<script is:inline>
+  document.querySelectorAll('.chart[data-points]').forEach((el) => {
+    const pts = JSON.parse(el.dataset.points);
+    const svg = el.querySelector('svg'), tip = el.querySelector('.tip');
+    const xh = el.querySelector('.xh'), dot = el.querySelector('.dot');
+    const vb = svg.viewBox.baseVal;
+    el.querySelector('.hit').addEventListener('pointermove', (ev) => {
+      const r = svg.getBoundingClientRect();
+      const sx = ((ev.clientX - r.left) / r.width) * vb.width;
+      let best = pts[0];
+      for (const p of pts) if (Math.abs(p.x - sx) < Math.abs(best.x - sx)) best = p;
+      xh.setAttribute('x1', best.x); xh.setAttribute('x2', best.x); xh.setAttribute('opacity', '0.25');
+      dot.setAttribute('cx', best.x); dot.setAttribute('cy', best.y); dot.setAttribute('opacity', '1');
+      tip.textContent = best.label; tip.style.opacity = 1;
+      tip.style.left = (best.x / vb.width) * r.width + 'px'; tip.style.top = (best.y / vb.height) * r.height + 'px';
+    });
+    el.querySelector('.hit').addEventListener('pointerleave', () => {
+      tip.style.opacity = 0; xh.setAttribute('opacity', '0'); dot.setAttribute('opacity', '0');
+    });
+  });
+</script>

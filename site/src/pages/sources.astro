@@ -1,0 +1,35 @@
+---
+import Base from '../layouts/Base.astro';
+import { latest, fmtDate, base } from '../lib/data.js';
+const sources = [
+  ['SEC EDGAR: company filings & XBRL', 'https://www.sec.gov/search-filings', 'Shares outstanding by class (10-K/10-Q/20-F/40-F cover pages); Forms 3, 4, 5; proxy statements; Schedules 13D/G; Form D; Form N-PORT. U.S. government data, public domain.'],
+  ['Yahoo Finance public chart data', 'https://finance.yahoo.com', 'Daily closing prices for listed share classes.'],
+  ['European Central Bank reference rates', 'https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html', 'Daily exchange rates for converting non-dollar prices and valuations.'],
+  ['Company announcements and published reporting', null, 'Private-company funding rounds, tender offers and founder stakes, cited individually below.'],
+];
+const docs = (e) => {
+  const out = [['Founders', e.founder_source]];
+  for (const c of e.classes || []) out.push([`${c.label}: shares`, c.shares_source]);
+  for (const h of e.holdings || []) out.push([`${h.founder}: ${h.class_label} holdings`, h.source]);
+  for (const v of e.valuation_history || []) out.push([`Valuation ${fmtDate(v.date)}`, v.source]);
+  for (const s of e.stakes || []) out.push([`${s.founder}: stake`, s.source]);
+  const seen = new Set();
+  return out.filter(([, s]) => s && !seen.has(s.url + s.title) && seen.add(s.url + s.title));
+};
+---
+<Base title="Sources">
+  <article class="prose">
+    <h1>Sources</h1>
+    <p class="lede">Everything on this site comes from free, public data. Every figure links to the document it came from.</p>
+    <h2>Data feeds</h2>
+    <ul>{sources.map(([t, u, d]) => <li>{u ? <a href={u}>{t}</a> : t}: {d}</li>)}</ul>
+    <h2>Documents cited, by entry</h2>
+  </article>
+  {latest.entries.map((e) => (
+    <details class="card">
+      <summary><strong>#{e.rank} {e.company}</strong> <span class="muted">· {docs(e).length} sources</span></summary>
+      <ul class="small">{docs(e).map(([label, s]) => <li>{label}: <a href={s.url}>{s.title}</a></li>)}</ul>
+      <p class="small"><a href={`${base}entry/${e.slug}/`}>See the full breakdown →</a></p>
+    </details>
+  ))}
+</Base>

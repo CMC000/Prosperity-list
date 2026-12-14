@@ -1,0 +1,23 @@
+slug: eli-lilly
+company: Eli Lilly
+status: public
+country: US
+sector: Pharmaceuticals
+founded: 1876
+description: Medicines including Mounjaro and Zepbound.
+cik: '59478'
+founders:
+- name: Eli Lilly
+  deceased: true
+founder_source:
+  title: 'Eli Lilly: company history (founders)'
+  url: https://en.wikipedia.org/wiki/Eli_Lilly_and_Company
+classes:
+- key: common
+  label: Common stock
+  ticker: LLY
+  xbrl_member: null
+  form4_titles:
+  - ^common
+  - ^comon
+  - ^class a common

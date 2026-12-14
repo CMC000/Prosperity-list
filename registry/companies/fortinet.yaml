@@ -1,0 +1,27 @@
+slug: fortinet
+company: Fortinet
+status: public
+country: US
+sector: Cybersecurity
+founded: 2000
+description: Network security appliances and services.
+cik: '1262039'
+founders:
+- name: Ken Xie
+  owner_ciks:
+  - '1475587'
+- name: Michael Xie
+  owner_ciks:
+  - '1475586'
+founder_source:
+  title: 'Fortinet: company history (founders)'
+  url: https://en.wikipedia.org/wiki/Fortinet
+classes:
+- key: common
+  label: Common stock
+  ticker: FTNT
+  xbrl_member: null
+  form4_titles:
+  - ^common
+  - ^comon
+  - ^class a common

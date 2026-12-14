@@ -1,0 +1,110 @@
+---
+import Base from '../layouts/Base.astro';
+import { latest, usd, pct, fmtDate, founderNames, base } from '../lib/data.js';
+const { entries, totals } = latest;
+const publicCount = entries.filter((e) => e.status === 'public').length;
+---
+<Base>
+  <h1>The Prosperity List</h1>
+  <p class="lede">
+    Founders ranked by the wealth their companies have created <em>for other people</em>: employees, pension funds,
+    index investors, early backers. The figure is everything the company is worth minus what the founders still own.
+  </p>
+
+  <div class="stats">
+    <div class="stat"><div class="label">Wealth created for others</div><div class="value">{usd(totals.others_value_usd, 1)}</div><div class="sub">across {totals.count} founding teams</div></div>
+    <div class="stat"><div class="label">Held by the founders themselves</div><div class="value">{usd(totals.founders_value_usd, 1)}</div><div class="sub">{pct(totals.founders_value_usd / totals.equity_value_usd)} of the total</div></div>
+    <div class="stat"><div class="label">As of market close</div><div class="value">{fmtDate(latest.as_of)}</div><div class="sub">{publicCount} public · {entries.length - publicCount} private (estimates)</div></div>
+  </div>
+
+  <div class="controls" role="search">
+    <input type="search" id="q" placeholder="Search founders or companies" aria-label="Search founders or companies" />
+    <label>Show
+      <select id="type"><option value="all">All companies</option><option value="public">Public only</option><option value="private">Private only</option></select>
+    </label>
+    <label><input type="checkbox" id="living" /> Living founders only</label>
+    <span class="muted small" id="count"></span>
+  </div>
+
+  <div class="table-wrap">
+    <table id="list">
+      <thead>
+        <tr>
+          <th class="num" data-key="rank" aria-sort="ascending"><button>#</button></th>
+          <th>Founders · Company</th>
+          <th class="num" data-key="others"><button>Wealth created for others</button></th>
+          <th class="num hide-sm" data-key="equity"><button>Company value</button></th>
+          <th class="num" data-key="fpct"><button>Founders own</button></th>
+          <th class="hide-sm" aria-label="Ownership split"></th>
+          <th class="num hide-sm" data-key="chg"><button>1-day change</button></th>
+        </tr>
+      </thead>
+      <tbody>
+        {entries.map((e) => (
+          <tr data-rank={e.rank} data-others={e.others_value_usd} data-equity={e.equity_value_usd}
+              data-fpct={e.founders_pct} data-chg={e.change_1d_usd ?? 0} data-status={e.status}
+              data-living={e.founders.some((f) => !f.deceased) ? '1' : '0'}
+              data-text={(founderNames(e) + ' ' + e.company + ' ' + e.sector).toLowerCase()}>
+            <td class="num rank">{e.rank}</td>
+            <td class="who">
+              <a href={`${base}entry/${e.slug}/`}>{founderNames(e)}</a>
+              {e.status === 'private' && <span class="badge private" title="Private company: valuation and stakes are estimates">Estimate{e.confidence ? ` · ${e.confidence}` : ''}</span>}
+              {e.flags.some((f) => f.level === 'warning') && <span class="badge flag" title={e.flags.map((f) => f.text).join('\n')}>Note</span>}
+              <div class="co">{e.company} · {e.sector}</div>
+            </td>
+            <td class="num big">{usd(e.others_value_usd)}</td>
+            <td class="num hide-sm">{usd(e.equity_value_usd)}</td>
+            <td class="num">{pct(e.founders_pct)}</td>
+            <td class="hide-sm" style="width:120px">
+              <div class="split" role="img" aria-label={`${pct(e.others_pct)} held by others, ${pct(e.founders_pct)} by founders`}>
+                <span class="o" style={`flex:${Math.max(e.others_pct, 0.0001)}`}></span>
+                {e.founders_pct > 0.0005 && <span class="f" style={`flex:${e.founders_pct}`}></span>}
+              </div>
+            </td>
+            <td class={`num hide-sm ${e.change_1d_usd > 0 ? 'up' : e.change_1d_usd < 0 ? 'down' : ''}`}>
+              {e.change_1d_usd === null || e.change_1d_usd === undefined ? '—' : (e.change_1d_usd > 0 ? '+' : '') + usd(e.change_1d_usd)}
+            </td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+  <p class="legend" style="margin-top:10px"><span><i style="background:var(--brand)"></i>Held by others</span><span><i style="background:var(--founders)"></i>Held by founders</span><span>† deceased</span></p>
+
+  {latest.excluded?.length > 0 && (
+    <details class="small" style="margin-top:16px">
+      <summary>{latest.excluded.length} tracked companies were left out of today's list because their data failed a check</summary>
+      <ul>{latest.excluded.map((x) => <li>{x.company}: {x.reasons.join('; ')}</li>)}</ul>
+    </details>
+  )}
+
+  <script is:inline>
+    (() => {
+      const tbody = document.querySelector('#list tbody');
+      const rows = [...tbody.rows];
+      const q = document.getElementById('q'), type = document.getElementById('type'), living = document.getElementById('living');
+      const count = document.getElementById('count');
+      function filter() {
+        const term = q.value.trim().toLowerCase();
+        let n = 0;
+        for (const r of rows) {
+          const show = (!term || r.dataset.text.includes(term)) &&
+            (type.value === 'all' || r.dataset.status === type.value) &&
+            (!living.checked || r.dataset.living === '1');
+          r.hidden = !show; if (show) n++;
+        }
+        count.textContent = n === rows.length ? '' : `${n} of ${rows.length} shown`;
+      }
+      [q, type, living].forEach((el) => el.addEventListener('input', filter));
+      document.querySelectorAll('th[data-key] button').forEach((btn) => btn.addEventListener('click', () => {
+        const th = btn.parentElement, key = th.dataset.key;
+        const dir = th.getAttribute('aria-sort') === 'descending' ? 'ascending' : 'descending';
+        document.querySelectorAll('th[data-key]').forEach((h) => h.removeAttribute('aria-sort'));
+        th.setAttribute('aria-sort', dir);
+        const sign = dir === 'ascending' ? 1 : -1;
+        rows.sort((a, b) => sign * (Number(a.dataset[key]) - Number(b.dataset[key])));
+        rows.forEach((r) => tbody.appendChild(r));
+      }));
+    })();
+  </script>
+</Base>

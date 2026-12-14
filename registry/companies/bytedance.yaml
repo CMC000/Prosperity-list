@@ -1,0 +1,32 @@
+slug: bytedance
+company: ByteDance
+status: private
+country: China
+sector: Social media & AI
+founded: 2012
+description: TikTok, Douyin, Toutiao, CapCut and Doubao.
+founders:
+  - name: Zhang Yiming
+  - name: Liang Rubo
+founder_source:
+  title: "ByteDance: company history (founders)"
+  url: https://en.wikipedia.org/wiki/ByteDance
+valuations:
+  - date: "2026-11-14"
+    value: 400000000000
+    currency: USD
+    kind: tender_offer
+    confidence: B
+    source:
+      title: "Caproasia, citing The Information: ByteDance plans share buyback at $400 billion valuation (Nov 14, 2026)"
+      url: https://www.caproasia.com/2026/11/14/china-tiktok-parent-bytedance-plans-share-buyback-at-400-billion-valuation-founded-in-2012-by-zhang-yiming-rubo-liang/
+    note: Company buyback from existing investors, reported from a shareholder letter. Secondary trades have implied higher values.
+founder_stakes:
+  - founder: Zhang Yiming
+    fraction: 0.21
+    as_of: "2024-05-07"
+    confidence: B
+    source:
+      title: "Who owns ByteDance (summarizing the May 2024 TikTok court filing)"
+      url: https://www.revenuememo.com/p/who-owns-bytedance
+    note: About 21% economic ownership per TikTok's 2024 U.S. court filing; Zhang controls more of the votes. Liang Rubo's stake is not disclosed and is treated as 0%.

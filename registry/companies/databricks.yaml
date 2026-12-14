@@ -1,0 +1,59 @@
+slug: databricks
+company: Databricks
+status: private
+country: US
+sector: Data & AI software
+founded: 2013
+description: Data lakehouse and AI platform built by the creators of Apache Spark.
+founders:
+  - name: Ali Ghodsi
+  - name: Ion Stoica
+  - name: Matei Zaharia
+  - name: Andy Konwinski
+  - name: Arsalan Tavakoli-Shiraji
+  - name: Patrick Wendell
+  - name: Reynold Xin
+founder_source:
+  title: "Databricks: company history (founders)"
+  url: https://en.wikipedia.org/wiki/Databricks
+valuations:
+  - date: "2026-02-09"
+    value: 134000000000
+    currency: USD
+    kind: priced_round
+    confidence: A
+    source:
+      title: "CNBC: Databricks completes $5 billion funding round at $134 billion valuation (Feb 9, 2026)"
+      url: https://www.cnbc.com/2026/02/09/databricks-completes-5-billion-funding-round-with-2-billion-in-debt.html
+  - date: "2026-08-13"
+    value: 190000000000
+    currency: USD
+    kind: priced_round
+    confidence: A
+    source:
+      title: "CNBC: Databricks wraps $5 billion funding round at $190 billion valuation (Aug 13, 2026)"
+      url: https://www.cnbc.com/2026/08/13/databricks-funding-round-190-billion-valuation.html
+    note: Talks for a round near $232B were reported in Dec 2026 but had not closed.
+founder_stakes:
+  - founder: Ali Ghodsi
+    fraction: 0.05
+    as_of: "2021-06-15"
+    confidence: C
+    source:
+      title: "Forbes: The Accidental Billionaires (June 2021), estimating 5-6% each for Ghodsi, Stoica and Zaharia"
+      url: https://www.pressreader.com/usa/forbes/20210615/281517934043379
+    note: Low end of Forbes' 2021 estimate; dilution from later rounds not reflected.
+  - founder: Ion Stoica
+    fraction: 0.05
+    as_of: "2021-06-15"
+    confidence: C
+    source:
+      title: "Forbes: The Accidental Billionaires (June 2021)"
+      url: https://www.pressreader.com/usa/forbes/20210615/281517934043379
+  - founder: Matei Zaharia
+    fraction: 0.05
+    as_of: "2021-06-15"
+    confidence: C
+    source:
+      title: "Forbes: The Accidental Billionaires (June 2021)"
+      url: https://www.pressreader.com/usa/forbes/20210615/281517934043379

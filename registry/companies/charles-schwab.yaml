@@ -1,0 +1,24 @@
+slug: charles-schwab
+company: Charles Schwab
+status: public
+country: US
+sector: Brokerage & wealth management
+founded: 1971
+description: Brokerage, banking and asset management.
+cik: '316709'
+founders:
+- name: Charles Schwab
+  owner_ciks:
+  - '923738'
+founder_source:
+  title: 'Charles Schwab: company history (founders)'
+  url: https://en.wikipedia.org/wiki/Charles_Schwab_Corporation
+classes:
+- key: common
+  label: Common stock
+  ticker: SCHW
+  xbrl_member: null
+  form4_titles:
+  - ^common
+  - ^comon
+  - ^class a common

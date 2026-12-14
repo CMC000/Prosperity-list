@@ -1,0 +1,25 @@
+slug: uber
+company: Uber
+status: public
+country: US
+sector: Mobility & delivery
+founded: 2009
+description: Ride-hailing, delivery and freight.
+cik: '1543151'
+founders:
+- name: Travis Kalanick
+- name: Garrett Camp
+founder_source:
+  title: 'Uber: company history (founders)'
+  url: https://en.wikipedia.org/wiki/Uber
+classes:
+- key: common
+  label: Common stock
+  ticker: UBER
+  xbrl_member: null
+  form4_titles:
+  - ^common
+  - ^comon
+  - ^class a common
+notes: Neither co-founder is a current insider; Travis Kalanick reported selling his remaining shares in 2019. Garrett
+  Camp's current stake is not reported and is treated as 0%.

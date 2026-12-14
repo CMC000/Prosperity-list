@@ -1,0 +1,41 @@
+slug: palantir
+company: Palantir Technologies
+status: public
+country: US
+sector: Data & AI software
+founded: 2003
+description: Data integration and AI platforms for governments and companies.
+cik: '1321655'
+founders:
+- name: Peter Thiel
+  owner_ciks:
+  - '1211060'
+- name: Alex Karp
+  owner_ciks:
+  - '1823951'
+- name: Stephen Cohen
+  owner_ciks:
+  - '1823920'
+- name: Joe Lonsdale
+  owner_ciks:
+  - '1832823'
+- name: Nathan Gettings
+founder_source:
+  title: 'Palantir Technologies: company history (founders)'
+  url: https://en.wikipedia.org/wiki/Palantir_Technologies
+classes:
+- key: class_a
+  label: Class A common stock
+  ticker: PLTR
+  xbrl_member: us-gaap:CommonClassAMember
+  form4_titles:
+  - ^clas+\s+a\b
+- key: class_b
+  label: Class B common stock (super-voting, converts 1:1 to Class A)
+  priced_as: class_a
+  conversion_ratio: 1
+  xbrl_member: us-gaap:CommonClassBMember
+  form4_titles:
+  - ^clas+\s+b\b
+notes: Class F shares (about 1 million, held in a founder voting trust) carry votes but no economic rights and are
+  excluded.

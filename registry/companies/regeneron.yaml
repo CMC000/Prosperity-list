@@ -1,0 +1,29 @@
+slug: regeneron
+company: Regeneron Pharmaceuticals
+status: public
+country: US
+sector: Biotechnology
+founded: 1988
+description: Antibody medicines including Eylea and Dupixent.
+cik: '872589'
+founders:
+- name: Leonard Schleifer
+  owner_ciks:
+  - '1218629'
+founder_source:
+  title: 'Regeneron Pharmaceuticals: company history (founders)'
+  url: https://en.wikipedia.org/wiki/Regeneron
+classes:
+- key: common
+  label: Common stock
+  ticker: REGN
+  xbrl_member: us-gaap:CommonStockMember
+  form4_titles:
+  - ^common
+- key: class_a
+  label: Class A stock (unlisted, converts 1:1 to common)
+  priced_as: common
+  conversion_ratio: 1
+  xbrl_member: us-gaap:CommonClassAMember
+  form4_titles:
+  - ^clas+\s+a\b

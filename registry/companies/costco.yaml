@@ -1,0 +1,25 @@
+slug: costco
+company: Costco
+status: public
+country: US
+sector: Warehouse retail
+founded: 1983
+description: Membership warehouse clubs.
+cik: '909832'
+founders:
+- name: Jim Sinegal
+- name: Jeffrey Brotman
+  deceased: true
+founder_source:
+  title: 'Costco: company history (founders)'
+  url: https://en.wikipedia.org/wiki/Costco
+classes:
+- key: common
+  label: Common stock
+  ticker: COST
+  xbrl_member: null
+  form4_titles:
+  - ^common
+  - ^comon
+  - ^class a common
+notes: Jim Sinegal no longer files insider reports; his stake is well under 1% and treated as 0%.

@@ -1,0 +1,33 @@
+slug: meta
+company: Meta Platforms
+status: public
+country: US
+sector: Social media & advertising
+founded: 2004
+description: Facebook, Instagram, WhatsApp, Messenger and Reality Labs.
+cik: "1326801"
+founders:
+  - name: Mark Zuckerberg
+    owner_ciks: ["1548760"]
+  - name: Dustin Moskovitz
+  - name: Eduardo Saverin
+  - name: Chris Hughes
+  - name: Andrew McCollum
+founder_source:
+  title: Meta company history ("Our history")
+  url: https://about.meta.com/company-info/
+notes: >-
+  Only Mark Zuckerberg still files insider reports. The other co-founders' remaining stakes are
+  not publicly reported and are believed to be small; they are treated as 0% until a filing shows otherwise.
+classes:
+  - key: class_a
+    label: Class A common stock
+    ticker: META
+    xbrl_member: us-gaap:CommonClassAMember
+    form4_titles: ["clas+ a common"]
+  - key: class_b
+    label: Class B common stock (10 votes, converts 1:1 to Class A)
+    priced_as: class_a
+    conversion_ratio: 1
+    xbrl_member: us-gaap:CommonClassBMember
+    form4_titles: ["clas+ b common"]

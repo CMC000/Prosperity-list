@@ -1,0 +1,27 @@
+slug: oracle
+company: Oracle
+status: public
+country: US
+sector: Enterprise software & cloud
+founded: 1977
+description: Databases, enterprise applications and cloud infrastructure.
+cik: '1341439'
+founders:
+- name: Larry Ellison
+  owner_ciks:
+  - '901999'
+- name: Bob Miner
+  deceased: true
+- name: Ed Oates
+founder_source:
+  title: 'Oracle: company history (founders)'
+  url: https://en.wikipedia.org/wiki/Oracle_Corporation
+classes:
+- key: common
+  label: Common stock
+  ticker: ORCL
+  xbrl_member: null
+  form4_titles:
+  - ^common
+  - ^comon
+  - ^class a common

@@ -1,0 +1,118 @@
+---
+import Base from '../../layouts/Base.astro';
+import HistoryChart from '../../components/HistoryChart.astro';
+import { latest, series, usd, pct, num, fmtDate, founderNames, base } from '../../lib/data.js';
+
+export function getStaticPaths() {
+  return latest.entries.map((e) => ({ params: { slug: e.slug }, props: { e } }));
+}
+const { e } = Astro.props;
+const warnings = e.flags.filter((f) => f.level === 'warning');
+const kindLabel = { priced_round: 'Priced funding round', tender_offer: 'Employee tender / secondary sale', fund_mark: 'Mutual-fund mark (SEC N-PORT)', reported_estimate: 'Reported estimate' };
+const pub = e.status === 'public';
+---
+<Base title={`${founderNames(e)} · ${e.company}`} description={`${e.company} has created ${usd(e.others_value_usd)} of wealth for people other than its founders.`}>
+  <p class="muted small" style="margin-top:28px"><a href={base}>← The list</a></p>
+  <p class="muted" style="margin:16px 0 0">#{e.rank} on the Prosperity List</p>
+  <h1 style="margin-top:4px">{founderNames(e)}</h1>
+  <p class="lede">
+    Founders of <strong>{e.company}</strong> ({e.founded}) · {e.sector}{e.description ? ` · ${e.description}` : ''}
+    {!pub && <span class="badge private">Private · estimate{e.confidence ? ` · confidence ${e.confidence}` : ''}</span>}
+  </p>
+
+  <div class="card">
+    <div class="muted">Wealth created for others</div>
+    <div class="hero-number">{usd(e.others_value_usd, 1)}</div>
+    <div class="muted">as of {pub ? `the close on ${fmtDate(e.price_date)}` : `the ${fmtDate(e.valuation?.date)} valuation`}</div>
+    <div class="split split-lg" role="img" aria-label={`${pct(e.others_pct)} held by others, ${pct(e.founders_pct)} by founders`}>
+      <span class="o" style={`flex:${Math.max(e.others_pct, 0.0001)}`}></span>
+      {e.founders_pct > 0.0005 && <span class="f" style={`flex:${e.founders_pct}`}></span>}
+    </div>
+    <div class="legend">
+      <span><i style="background:var(--brand)"></i>Others: {pct(e.others_pct)} · {usd(e.others_value_usd)}</span>
+      <span><i style="background:var(--founders)"></i>Founders: {pct(e.founders_pct, 2)} · {usd(e.founders_value_usd)}</span>
+    </div>
+  </div>
+
+  {warnings.length > 0 && <ul class="flags">{warnings.map((f) => <li>{f.text}</li>)}</ul>}
+
+  <h2>How this number is calculated</h2>
+  <div class="formula">
+    Company value {usd(e.equity_value_usd, 2)}<br />
+    − Founders' stake {usd(e.founders_value_usd, 2)} ({pct(e.founders_pct, 2)})<br />
+    = Wealth created for others <strong>{usd(e.others_value_usd, 2)}</strong>
+  </div>
+
+  {pub && (
+    <>
+      <h3>Company value: every share class × its price</h3>
+      <div class="table-wrap"><table>
+        <thead><tr><th>Share class</th><th class="num">Shares outstanding</th><th class="num">Price (USD)</th><th class="num">Value</th><th>Sources</th></tr></thead>
+        <tbody>{e.classes.map((c) => (
+          <tr>
+            <td>{c.label}{c.ticker ? ` (${c.ticker})` : ''}{c.priced_as && <div class="muted small">Unlisted; valued like {c.priced_as.replace('_', ' ')} shares it converts into</div>}</td>
+            <td class="num">{num(c.shares)}<div class="muted small">as of {fmtDate(c.shares_as_of)}</div></td>
+            <td class="num">${c.price.toFixed(2)}<div class="muted small">close {fmtDate(c.price_date)}</div></td>
+            <td class="num">{usd(c.value_usd)}</td>
+            <td class="small"><a href={c.shares_source.url}>{c.shares_source.title}</a><br /><a href={c.source.url}>{c.source.title}</a>{c.fx_source && <><br /><a href={c.fx_source.url}>{c.fx_source.title}</a></>}</td>
+          </tr>))}
+        </tbody>
+      </table></div>
+
+      <h3>Founders' stake</h3>
+      {e.holdings.length === 0 ? <p class="muted">No founder holdings are on record; the founders' stake is treated as zero. {e.notes}</p> : (
+      <div class="table-wrap"><table>
+        <thead><tr><th>Founder</th><th>Class</th><th class="num">Shares</th><th class="num">Value</th><th>Source</th></tr></thead>
+        <tbody>{e.holdings.map((h) => (
+          <tr>
+            <td>{h.founder}</td>
+            <td>{h.class_label}</td>
+            <td class="num">{num(h.shares)}<div class="muted small">as of {fmtDate(h.as_of)}</div></td>
+            <td class="num">{usd(h.value_usd)}</td>
+            <td class="small">
+              <a href={h.source.url}>{h.source.title}</a>
+              {h.estimate && <span class="badge flag">Estimate</span>}
+              {h.note && <div class="muted">{h.note}</div>}
+              {h.detail?.length > 0 && (
+                <details><summary>{h.detail.length} holding{h.detail.length > 1 ? 's' : ''}</summary>
+                  <ul>{h.detail.map((d) => <li>{d.holding}: {num(d.shares)} ({fmtDate(d.reported)}){d.excluded && <strong> — not counted: {d.excluded}</strong>} <a href={d.filing}>filing</a></li>)}</ul>
+                </details>)}
+            </td>
+          </tr>))}
+        </tbody>
+      </table></div>)}
+    </>
+  )}
+
+  {!pub && (
+    <>
+      <h3>Valuation</h3>
+      <div class="table-wrap"><table>
+        <thead><tr><th>Date</th><th>Type</th><th class="num">Valuation</th><th>Confidence</th><th>Source</th></tr></thead>
+        <tbody>{[...e.valuation_history].reverse().map((v) => (
+          <tr style={v.date === e.valuation.date ? 'font-weight:600' : ''}>
+            <td>{fmtDate(v.date)}</td><td>{kindLabel[v.kind]}</td>
+            <td class="num">{usd(v.value, 1)}{v.currency !== 'USD' ? ` ${v.currency}` : ''}</td>
+            <td>{v.confidence}</td><td class="small"><a href={v.source.url}>{v.source.title}</a>{v.note && <div class="muted">{v.note}</div>}</td>
+          </tr>))}
+        </tbody>
+      </table></div>
+      <h3>Founders' stakes</h3>
+      <div class="table-wrap"><table>
+        <thead><tr><th>Founder</th><th class="num">Stake</th><th class="num">Value</th><th>Confidence</th><th>Source</th></tr></thead>
+        <tbody>{e.stakes.map((s) => (
+          <tr><td>{s.founder}</td><td class="num">{pct(s.fraction)}<div class="muted small">as of {fmtDate(s.as_of)}</div></td>
+            <td class="num">{usd(s.value_usd)}</td><td>{s.confidence}</td>
+            <td class="small"><a href={s.source.url}>{s.source.title}</a>{s.note && <div class="muted">{s.note}</div>}</td></tr>))}
+        </tbody>
+      </table></div>
+    </>
+  )}
+
+  <h2>History</h2>
+  <HistoryChart points={series[e.slug] || []} />
+
+  {e.notes && <><h2>Notes</h2><p class="prose">{e.notes}</p></>}
+  <p class="small muted">Who counts as a founder: <a href={e.founder_source.url}>{e.founder_source.title}</a>.
+    See the <a href={`${base}methodology/`}>methodology</a> for every rule.</p>
+</Base>

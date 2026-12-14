@@ -1,0 +1,33 @@
+slug: block
+company: Block
+status: public
+country: US
+sector: Payments & fintech
+founded: 2009
+description: Square, Cash App, Afterpay and TIDAL.
+cik: '1512673'
+founders:
+- name: Jack Dorsey
+  owner_ciks:
+  - '1590945'
+- name: Jim McKelvey
+  owner_ciks:
+  - '1297320'
+founder_source:
+  title: 'Block: company history (founders)'
+  url: https://en.wikipedia.org/wiki/Block,_Inc.
+classes:
+- key: class_a
+  label: Class A common stock
+  ticker: XYZ
+  xbrl_member: us-gaap:CommonClassAMember
+  form4_titles:
+  - ^clas+\s+a\b
+- key: class_b
+  label: Class B common stock (super-voting, converts 1:1 to Class A)
+  priced_as: class_a
+  conversion_ratio: 1
+  xbrl_member: us-gaap:CommonClassBMember
+  form4_titles:
+  - ^clas+\s+b\b
+notes: Founded as Square.

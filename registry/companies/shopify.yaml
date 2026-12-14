@@ -1,0 +1,33 @@
+slug: shopify
+company: Shopify
+status: public
+country: Canada
+sector: Commerce software
+founded: 2006
+description: Commerce platform for merchants of every size.
+cik: '1594805'
+founders:
+- name: Tobi Lütke
+  owner_ciks:
+  - '1666546'
+- name: Scott Lake
+- name: Daniel Weinand
+founder_source:
+  title: 'Shopify: company history (founders)'
+  url: https://en.wikipedia.org/wiki/Shopify
+classes:
+- key: class_a
+  label: Class A subordinate voting shares
+  ticker: SHOP
+  xbrl_member: us-gaap:CommonClassAMember
+  form4_titles:
+  - ^clas+\s+a\b
+- key: class_b
+  label: Class B restricted voting shares (convert 1:1 to Class A)
+  priced_as: class_a
+  conversion_ratio: 1
+  xbrl_member: us-gaap:CommonClassBMember
+  form4_titles:
+  - ^clas+\s+b\b
+notes: Tobi Lütke's single Founder Share carries voting rights only and has no economic value, so it is ignored.
+  Scott Lake and Daniel Weinand do not report holdings.

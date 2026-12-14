@@ -1,0 +1,32 @@
+slug: datadog
+company: Datadog
+status: public
+country: US
+sector: Observability software
+founded: 2010
+description: Monitoring and security for cloud applications.
+cik: '1561550'
+founders:
+- name: Olivier Pomel
+  owner_ciks:
+  - '1783990'
+- name: Alexis Lê-Quôc
+  owner_ciks:
+  - '1783984'
+founder_source:
+  title: 'Datadog: company history (founders)'
+  url: https://en.wikipedia.org/wiki/Datadog
+classes:
+- key: class_a
+  label: Class A common stock
+  ticker: DDOG
+  xbrl_member: us-gaap:CommonClassAMember
+  form4_titles:
+  - ^clas+\s+a\b
+- key: class_b
+  label: Class B common stock (super-voting, converts 1:1 to Class A)
+  priced_as: class_a
+  conversion_ratio: 1
+  xbrl_member: us-gaap:CommonClassBMember
+  form4_titles:
+  - ^clas+\s+b\b

@@ -1,0 +1,161 @@
+from pathlib import Path
+
+import pytest
+
+from pipeline import compute, holdings, registry, validate
+from pipeline.providers import sec
+from pipeline.providers.fx import FX, parse_ecb
+from pipeline.providers.prices import Quote
+
+FIX = Path(__file__).parent / "fixtures"
+SRC = {"title": "test source", "url": "https://example.org/x"}
+
+
+def filing(acc="0000000001-26-000001", filed="2026-11-13", form="4"):
+    return sec.Filing(cik="99", form=form, accession=acc, filing_date=filed,
+                      report_date="", primary_document="x.xml")
+
+
+ENTRY = {
+    "slug": "example", "company": "Example", "status": "public", "country": "US", "founded": 2000,
+    "cik": "1", "founder_source": SRC,
+    "founders": [{"name": "Jane Doe", "owner_ciks": ["99"]}],
+    "classes": [
+        {"key": "a", "label": "Class A", "ticker": "EXA", "xbrl_member": "us-gaap:CommonClassAMember",
+         "form4_titles": ["class a common"]},
+        {"key": "b", "label": "Class B", "priced_as": "a", "conversion_ratio": 1,
+         "xbrl_member": "us-gaap:CommonClassBMember", "form4_titles": ["class b common"]},
+    ],
+}
+
+
+def fake_services(price=10.0, docs=None):
+    report = sec.SharesReport(filing=filing(form="10-Q"),
+                              counts=sec.parse_cover_shares((FIX / "cover_sample.xml").read_bytes()))
+    doc = sec.parse_ownership_xml((FIX / "form4_sample.xml").read_bytes(), filing())
+    return compute.Services(
+        fx=FX({"EUR": 1.0, "USD": 1.10, "CAD": 1.50}, "2026-12-11"),
+        quote=lambda sym, d: Quote(sym, price, "2026-12-11", "USD", SRC),
+        shares_report=lambda cik: report,
+        ownership_docs=lambda owner, issuer: docs if docs is not None else [doc],
+    )
+
+
+def test_cover_page_shares_by_class():
+    counts = sec.parse_cover_shares((FIX / "cover_sample.xml").read_bytes())
+    assert {(c.member, c.shares) for c in counts} == {
+        ("us-gaap:CommonClassAMember", 90000), ("us-gaap:CommonClassBMember", 10000)}
+    assert counts[0].as_of == "2026-10-20"
+
+
+def test_form4_parsing_skips_derivatives_and_resolves_footnotes():
+    doc = sec.parse_ownership_xml((FIX / "form4_sample.xml").read_bytes(), filing())
+    assert doc.issuer_cik == "0000000001"
+    assert len(doc.rows) == 4
+    trusts = [r.nature for r in doc.rows if not r.direct]
+    assert "Jane Doe 2012 Trust" in trusts[0] and "Doe Holdings" in trusts[1]
+
+
+def test_holdings_take_latest_row_and_sum_distinct_entities():
+    positions, warnings = holdings.resolve(ENTRY, fake_services().ownership_docs)
+    by_class = {p.share_class: p.shares for p in positions}
+    assert by_class == {"a": 900, "b": 7500}
+    assert not warnings
+
+
+def test_newer_filing_replaces_older_value():
+    old = sec.parse_ownership_xml((FIX / "form4_sample.xml").read_bytes(), filing())
+    newer = sec.parse_ownership_xml(
+        (FIX / "form4_sample.xml").read_bytes().replace(b"<value>900</value>", b"<value>400</value>")
+        .replace(b"2026-11-12", b"2026-12-01"), filing(acc="0000000001-26-000002", filed="2026-12-02"))
+    positions, _ = holdings.resolve(ENTRY, lambda o, i: [old, newer])
+    assert {p.share_class: p.shares for p in positions}["a"] == 400
+
+
+def test_joint_filing_not_double_counted():
+    entry = {**ENTRY, "founders": [{"name": "Jane Doe", "owner_ciks": ["99"]},
+                                   {"name": "John Doe", "owner_ciks": ["98"]}]}
+    doc = sec.parse_ownership_xml((FIX / "form4_sample.xml").read_bytes(), filing())
+    positions, _ = holdings.resolve(entry, lambda o, i: [doc])
+    assert sum(p.shares for p in positions) == 900 + 7500
+
+
+def test_baseline_used_when_newer_than_filings():
+    entry = {**ENTRY, "holdings_baseline": [
+        {"founder": "Jane Doe", "class": "a", "shares": 123, "as_of": "2027-01-01", "source": SRC}]}
+    positions, _ = holdings.resolve(entry, fake_services().ownership_docs)
+    a = next(p for p in positions if p.share_class == "a")
+    assert (a.shares, a.method) == (123, "baseline")
+
+
+def test_multi_class_public_computation():
+    row = compute.compute_entry(ENTRY, "2026-12-11", fake_services(price=10.0))
+    assert row["equity_value_usd"] == pytest.approx(100000 * 10)
+    assert row["founders_value_usd"] == pytest.approx((900 + 7500) * 10)
+    assert row["others_value_usd"] == pytest.approx((100000 - 8400) * 10)
+    assert row["others_pct"] == pytest.approx(0.916)
+
+
+def test_adr_listing_ratio_and_fx():
+    entry = {**ENTRY, "classes": [{**ENTRY["classes"][0], "listing_ratio": 5}, ENTRY["classes"][1]]}
+    svc = fake_services()
+    svc.quote = lambda sym, d: Quote(sym, 150.0, "2026-12-11", "CAD", SRC)
+    row = compute.compute_entry(entry, "2026-12-11", svc)
+    per_share_usd = 150 / 1.5 * 1.1 / 5
+    assert row["equity_value_usd"] == pytest.approx(100000 * per_share_usd)
+
+
+def test_private_uses_latest_valuation_before_date():
+    entry = {"slug": "priv", "company": "Priv", "status": "private", "country": "US", "founded": 2010,
+             "founder_source": SRC, "founders": [{"name": "A"}, {"name": "B"}],
+             "valuations": [
+                 {"date": "2025-01-01", "value": 100e9, "currency": "USD", "kind": "priced_round", "source": SRC, "confidence": "A"},
+                 {"date": "2026-06-01", "value": 200e9, "currency": "EUR", "kind": "tender_offer", "source": SRC, "confidence": "B"},
+                 {"date": "2027-06-01", "value": 999e9, "currency": "USD", "kind": "priced_round", "source": SRC, "confidence": "A"}],
+             "founder_stakes": [
+                 {"founder": "A", "fraction": 0.2, "as_of": "2026-01-01", "source": SRC, "confidence": "B"},
+                 {"founder": "B", "fraction": 0.1, "as_of": "2026-01-01", "source": SRC, "confidence": "C"}]}
+    row = compute.compute_entry(entry, "2026-12-11", fake_services())
+    assert row["equity_value_usd"] == pytest.approx(220e9)
+    assert row["others_value_usd"] == pytest.approx(220e9 * 0.7)
+    assert row["confidence"] == "C"
+
+
+def test_validation_flags_big_moves_and_bad_stakes():
+    row = compute.compute_entry(ENTRY, "2026-12-11", fake_services())
+    validate.check_row(row, "2026-12-11", {"equity_value_usd": row["equity_value_usd"] / 2})
+    assert any("moved" in f["text"] for f in row["flags"])
+    bad = {**row, "flags": [], "founders_value_usd": row["equity_value_usd"] * 2}
+    validate.check_row(bad, "2026-12-11", None)
+    assert validate.has_error(bad)
+
+
+def test_missing_shares_is_an_error_and_unranked():
+    svc = fake_services()
+    svc.shares_report = lambda cik: None
+    row = compute.compute_entry(ENTRY, "2026-12-11", svc)
+    assert validate.has_error(row)
+    assert compute.rank([row]) == []
+
+
+def test_ecb_parse():
+    xml = b"""<gesmes:Envelope xmlns:gesmes="http://www.gesmes.org/xml/2002-08-01"
+      xmlns="http://www.ecb.int/vocabulary/2002-08-01/eurofxref"><Cube><Cube time="2026-12-11">
+      <Cube currency="USD" rate="1.0754"/><Cube currency="JPY" rate="160.1"/></Cube></Cube></gesmes:Envelope>"""
+    date, rates = parse_ecb(xml)
+    assert date == "2026-12-11" and rates["USD"] == 1.0754
+    assert FX(rates).to_usd(160.1, "JPY") == pytest.approx(1.0754)
+
+
+def test_registry_is_valid():
+    entries = registry.load()
+    assert entries, "registry should not be empty"
+
+
+def test_charitable_holdings_count_as_given_away():
+    raw = (FIX / "form4_sample.xml").read_bytes().replace(b"Doe Holdings LLC", b"Doe Family Foundation")
+    doc = sec.parse_ownership_xml(raw, filing())
+    positions, _ = holdings.resolve(ENTRY, lambda o, i: [doc])
+    b = next(p for p in positions if p.share_class == "b")
+    assert b.shares == 5000
+    assert any(d["excluded"] == "charitable entity" for d in b.detail)

@@ -1,0 +1,25 @@
+slug: disney
+company: The Walt Disney Company
+status: public
+country: US
+sector: Media & entertainment
+founded: 1923
+description: Studios, theme parks, streaming and networks.
+cik: '1744489'
+founders:
+- name: Walt Disney
+  deceased: true
+- name: Roy O. Disney
+  deceased: true
+founder_source:
+  title: 'The Walt Disney Company: company history (founders)'
+  url: https://en.wikipedia.org/wiki/The_Walt_Disney_Company
+classes:
+- key: common
+  label: Common stock
+  ticker: DIS
+  xbrl_member: null
+  form4_titles:
+  - ^common
+  - ^comon
+  - ^class a common
