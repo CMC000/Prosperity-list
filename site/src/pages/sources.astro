@@ -10,7 +10,7 @@ const sources = [
 const docs = (e) => {
   const out = [['Founders', e.founder_source]];
   for (const c of e.classes || []) out.push([`${c.label}: shares`, c.shares_source]);
-  for (const h of e.holdings || []) out.push([`${h.founder}: ${h.class_label} holdings`, h.source]);
+  for (const h of e.holdings || []) out.push([`${h.founder}: ${h.class_label}`, h.source]);
   for (const v of e.valuation_history || []) out.push([`Valuation ${fmtDate(v.date)}`, v.source]);
   for (const s of e.stakes || []) out.push([`${s.founder}: stake`, s.source]);
   const seen = new Set();
@@ -20,16 +20,16 @@ const docs = (e) => {
 <Base title="Sources">
   <article class="prose">
     <h1>Sources</h1>
-    <p class="lede">Everything on this site comes from free, public data. Every figure links to the document it came from.</p>
+    <p class="lede" style="max-width:none">Everything here comes from free, public data, and every figure links to the document it came from.</p>
     <h2>Data feeds</h2>
     <ul>{sources.map(([t, u, d]) => <li>{u ? <a href={u}>{t}</a> : t}: {d}</li>)}</ul>
     <h2>Documents cited, by entry</h2>
   </article>
   {latest.entries.map((e) => (
-    <details class="card">
+    <details class="source-card">
       <summary><strong>#{e.rank} {e.company}</strong> <span class="muted">· {docs(e).length} sources</span></summary>
-      <ul class="small">{docs(e).map(([label, s]) => <li>{label}: <a href={s.url}>{s.title}</a></li>)}</ul>
-      <p class="small"><a href={`${base}entry/${e.slug}/`}>See the full breakdown →</a></p>
+      <ul>{docs(e).map(([label, s]) => <li>{label}: <a href={s.url}>{s.title}</a></li>)}</ul>
+      <p class="small"><a href={`${base}entry/${e.slug}/`}>See the full breakdown</a></p>
     </details>
   ))}
 </Base>

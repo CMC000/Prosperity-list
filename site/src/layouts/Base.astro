@@ -1,9 +1,9 @@
 ---
 import { latest, fmtDate, base } from '../lib/data.js';
 const { title, description } = Astro.props;
-const fullTitle = title ? `${title} · The Prosperity List` : 'The Prosperity List';
-const desc = description || 'Founders ranked by the wealth their companies have created for others, not by their own net worth.';
-const nav = [['', 'The List'], ['methodology/', 'Methodology'], ['sources/', 'Sources'], ['changelog/', 'Changelog']];
+const fullTitle = title ? `${title} · Prosperity List` : 'Prosperity List';
+const desc = description || 'Founders ranked by the wealth their companies have created for other people, not by their own net worth.';
+const nav = [['', 'The list'], ['methodology/', 'How it works'], ['sources/', 'Sources'], ['changelog/', 'Changelog', true]];
 const here = Astro.url.pathname;
 ---
 <!doctype html>
@@ -15,33 +15,40 @@ const here = Astro.url.pathname;
   <meta name="description" content={desc} />
   <meta property="og:title" content={fullTitle} />
   <meta property="og:description" content={desc} />
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#141617" media="(prefers-color-scheme: dark)" />
   <link rel="icon" href={`${base}favicon.svg`} type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&display=swap" />
   <link rel="stylesheet" href={`${base}styles.css`} />
 </head>
 <body>
+  <a class="skip" href="#content">Skip to content</a>
   <header class="masthead">
     <div class="wrap masthead-row">
-      <a class="brand" href={base}>The Prosperity List</a>
-      <nav>
-        {nav.map(([href, label]) => (
-          <a href={base + href} aria-current={here === base + href ? 'page' : undefined}>{label}</a>
+      <a class="brand" href={base}><i aria-hidden="true"></i>Prosperity List</a>
+      <nav aria-label="Main">
+        {nav.map(([href, label, wide]) => (
+          <a href={base + href} data-wide={wide ? '' : undefined} aria-current={here === base + href ? 'page' : undefined}>{label}</a>
         ))}
       </nav>
     </div>
   </header>
-  <main class="wrap">
+  <main class="wrap" id="content">
     <slot />
   </main>
   <footer class="wrap footer">
     <p>
-      Data as of the market close on <strong>{fmtDate(latest.as_of)}</strong>. Rebuilt automatically after each
-      NYSE trading day from public sources: SEC EDGAR filings, exchange closing prices and ECB exchange rates.
-      Private-company figures are estimates. Nothing here is investment advice.
+      Data as of the market close on {fmtDate(latest.as_of)}. Rebuilt after every NYSE trading day from public
+      sources: SEC EDGAR filings, exchange closing prices and European Central Bank exchange rates. Private-company
+      figures are estimates. Nothing here is investment advice.
     </p>
     <p class="footer-links">
       <a href={`${base}methodology/`}>How it's calculated</a>
       <a href={`${base}sources/`}>Every source</a>
-      <a href="https://github.com/CMC000/Prosperity-list">Code &amp; data on GitHub</a>
+      <a href={`${base}changelog/`}>Changelog</a>
+      <a href="https://github.com/CMC000/Prosperity-list">Code and data on GitHub</a>
       <a href={`${base}data/latest.json`}>Download the data (JSON)</a>
     </p>
   </footer>

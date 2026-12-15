@@ -1,110 +1,117 @@
 ---
 import Base from '../layouts/Base.astro';
-import { latest, usd, pct, fmtDate, founderNames, base } from '../lib/data.js';
+import Mosaic from '../components/Mosaic.astro';
+import RankCard from '../components/RankCard.astro';
+import Monogram from '../components/Monogram.astro';
+import SplitBar from '../components/SplitBar.astro';
+import { latest, usd, pctSmart, fmtDate, leadFounder, allFounders, badges, base } from '../lib/data.js';
 const { entries, totals } = latest;
-const publicCount = entries.filter((e) => e.status === 'public').length;
+const top = entries.slice(0, 10);
+const rest = entries.slice(10);
+const maxRest = rest.length ? rest[0].others_value_usd : 1;
+const total = usd(totals.others_value_usd, 2).replace('T', ' trillion').replace('B', ' billion');
+const hasChange = entries.some((e) => e.change_1d_usd !== null && e.change_1d_usd !== undefined);
 ---
 <Base>
-  <h1>The Prosperity List</h1>
-  <p class="lede">
-    Founders ranked by the wealth their companies have created <em>for other people</em>: employees, pension funds,
-    index investors, early backers. The figure is everything the company is worth minus what the founders still own.
-  </p>
+  <section class="hero">
+    <div>
+      <h1>{total} created for other people.</h1>
+      <p class="lede">
+        That's what the companies of {entries.length} founding teams are worth, minus what the founders still own.
+        As of the close on {fmtDate(latest.as_of)}.
+      </p>
+      <div class="controls" role="search">
+        <div class="chips" id="chips" role="group" aria-label="Show">
+          <button type="button" data-f="all" aria-pressed="true">All</button>
+          <button type="button" data-f="public" aria-pressed="false">Public</button>
+          <button type="button" data-f="private" aria-pressed="false">Private</button>
+          <button type="button" data-f="living" aria-pressed="false">Living founders</button>
+        </div>
+        <input class="search" type="search" id="q" placeholder="Search founders or companies" aria-label="Search founders or companies" />
+      </div>
+    </div>
+    <Mosaic entries={entries} />
+  </section>
 
-  <div class="stats">
-    <div class="stat"><div class="label">Wealth created for others</div><div class="value">{usd(totals.others_value_usd, 1)}</div><div class="sub">across {totals.count} founding teams</div></div>
-    <div class="stat"><div class="label">Held by the founders themselves</div><div class="value">{usd(totals.founders_value_usd, 1)}</div><div class="sub">{pct(totals.founders_value_usd / totals.equity_value_usd)} of the total</div></div>
-    <div class="stat"><div class="label">As of market close</div><div class="value">{fmtDate(latest.as_of)}</div><div class="sub">{publicCount} public · {entries.length - publicCount} private (estimates)</div></div>
-  </div>
+  <h2 id="top">The top 10</h2>
+  <div class="cards" id="cards">{top.map((e) => <RankCard e={e} />)}</div>
 
-  <div class="controls" role="search">
-    <input type="search" id="q" placeholder="Search founders or companies" aria-label="Search founders or companies" />
-    <label>Show
-      <select id="type"><option value="all">All companies</option><option value="public">Public only</option><option value="private">Private only</option></select>
-    </label>
-    <label><input type="checkbox" id="living" /> Living founders only</label>
-    <span class="muted small" id="count"></span>
+  <div class="list-head">
+    <h2 id="list">The rest of the list</h2>
+    <div class="seg" id="sort" role="group" aria-label="Sort by">
+      <button type="button" data-k="rank" aria-pressed="true">Wealth for others</button>
+      <button type="button" data-k="equity" aria-pressed="false">Company value</button>
+      <button type="button" data-k="fpct" aria-pressed="false">Founders' share</button>
+    </div>
   </div>
-
-  <div class="table-wrap">
-    <table id="list">
-      <thead>
-        <tr>
-          <th class="num" data-key="rank" aria-sort="ascending"><button>#</button></th>
-          <th>Founders · Company</th>
-          <th class="num" data-key="others"><button>Wealth created for others</button></th>
-          <th class="num hide-sm" data-key="equity"><button>Company value</button></th>
-          <th class="num" data-key="fpct"><button>Founders own</button></th>
-          <th class="hide-sm" aria-label="Ownership split"></th>
-          <th class="num hide-sm" data-key="chg"><button>1-day change</button></th>
-        </tr>
-      </thead>
-      <tbody>
-        {entries.map((e) => (
-          <tr data-rank={e.rank} data-others={e.others_value_usd} data-equity={e.equity_value_usd}
-              data-fpct={e.founders_pct} data-chg={e.change_1d_usd ?? 0} data-status={e.status}
-              data-living={e.founders.some((f) => !f.deceased) ? '1' : '0'}
-              data-text={(founderNames(e) + ' ' + e.company + ' ' + e.sector).toLowerCase()}>
-            <td class="num rank">{e.rank}</td>
-            <td class="who">
-              <a href={`${base}entry/${e.slug}/`}>{founderNames(e)}</a>
-              {e.status === 'private' && <span class="badge private" title="Private company: valuation and stakes are estimates">Estimate{e.confidence ? ` · ${e.confidence}` : ''}</span>}
-              {e.flags.some((f) => f.level === 'warning') && <span class="badge flag" title={e.flags.map((f) => f.text).join('\n')}>Note</span>}
-              <div class="co">{e.company} · {e.sector}</div>
-            </td>
-            <td class="num big">{usd(e.others_value_usd)}</td>
-            <td class="num hide-sm">{usd(e.equity_value_usd)}</td>
-            <td class="num">{pct(e.founders_pct)}</td>
-            <td class="hide-sm" style="width:120px">
-              <div class="split" role="img" aria-label={`${pct(e.others_pct)} held by others, ${pct(e.founders_pct)} by founders`}>
-                <span class="o" style={`flex:${Math.max(e.others_pct, 0.0001)}`}></span>
-                {e.founders_pct > 0.0005 && <span class="f" style={`flex:${e.founders_pct}`}></span>}
-              </div>
-            </td>
-            <td class={`num hide-sm ${e.change_1d_usd > 0 ? 'up' : e.change_1d_usd < 0 ? 'down' : ''}`}>
-              {e.change_1d_usd === null || e.change_1d_usd === undefined ? '—' : (e.change_1d_usd > 0 ? '+' : '') + usd(e.change_1d_usd)}
-            </td>
-          </tr>
-        ))}
-      </tbody>
-    </table>
+  <div class="rows" id="rows">
+    {rest.map((e) => {
+      const lf = leadFounder(e);
+      return (
+        <a class="row" href={`${base}entry/${e.slug}/`} data-row data-rank={e.rank} data-equity={e.equity_value_usd}
+           data-fpct={e.founders_pct} data-status={e.status} data-living={e.founders.some((f) => !f.deceased) ? '1' : '0'}
+           data-text={(allFounders(e) + ' ' + e.company + ' ' + e.sector).toLowerCase()}>
+          <span class="rk">{e.rank}</span>
+          <Monogram e={e} size={40} />
+          <span>
+            <span class="nm">{lf.name} {lf.more && <><span class="more more-long">{lf.more}</span><span class="more more-short" aria-hidden="true">{lf.short}</span></>}</span><br />
+            <span class="cmp">{e.company}</span>
+            {badges(e).map((b) => <span class={`badge ${b.kind}`} title={b.title}>{b.label}</span>)}
+          </span>
+          <SplitBar e={e} scale={e.others_value_usd / maxRest} />
+          <span>
+            <span class="val">{usd(e.others_value_usd)}</span>
+            <span class="meta">
+              {hasChange && e.change_1d_usd !== null ? `${e.change_1d_usd >= 0 ? '+' : ''}${usd(e.change_1d_usd)} today` : `Founders own ${pctSmart(e.founders_pct)}`}
+            </span>
+          </span>
+        </a>
+      );
+    })}
   </div>
-  <p class="legend" style="margin-top:10px"><span><i style="background:var(--brand)"></i>Held by others</span><span><i style="background:var(--founders)"></i>Held by founders</span><span>† deceased</span></p>
+  <p class="empty" id="empty" hidden>No founders match. Try another name, or choose All.</p>
+  <p class="footnote">† Founder has died; inherited shares count as held by others. <em>Estimate</em>: a private company or an
+    undisclosed stake. <em>Dated</em>: some inputs are more than 18 months old. <a href={`${base}methodology/`}>How it works</a>.</p>
 
   {latest.excluded?.length > 0 && (
-    <details class="small" style="margin-top:16px">
-      <summary>{latest.excluded.length} tracked companies were left out of today's list because their data failed a check</summary>
+    <details class="footnote">
+      <summary>{latest.excluded.length} tracked companies are left out today because their data failed a check</summary>
       <ul>{latest.excluded.map((x) => <li>{x.company}: {x.reasons.join('; ')}</li>)}</ul>
     </details>
   )}
 
   <script is:inline>
-    (() => {
-      const tbody = document.querySelector('#list tbody');
-      const rows = [...tbody.rows];
-      const q = document.getElementById('q'), type = document.getElementById('type'), living = document.getElementById('living');
-      const count = document.getElementById('count');
-      function filter() {
+    {
+      const items = [...document.querySelectorAll('[data-row]')];
+      const rowsBox = document.getElementById('rows');
+      const rows = [...rowsBox.children];
+      const q = document.getElementById('q');
+      const empty = document.getElementById('empty');
+      let mode = 'all';
+      const filter = () => {
         const term = q.value.trim().toLowerCase();
-        let n = 0;
-        for (const r of rows) {
-          const show = (!term || r.dataset.text.includes(term)) &&
-            (type.value === 'all' || r.dataset.status === type.value) &&
-            (!living.checked || r.dataset.living === '1');
-          r.hidden = !show; if (show) n++;
+        let shown = 0;
+        for (const el of items) {
+          const d = el.dataset;
+          const ok = (!term || d.text.includes(term)) &&
+            (mode === 'all' || (mode === 'living' ? d.living === '1' : d.status === mode));
+          el.hidden = !ok;
+          if (ok) shown++;
         }
-        count.textContent = n === rows.length ? '' : `${n} of ${rows.length} shown`;
-      }
-      [q, type, living].forEach((el) => el.addEventListener('input', filter));
-      document.querySelectorAll('th[data-key] button').forEach((btn) => btn.addEventListener('click', () => {
-        const th = btn.parentElement, key = th.dataset.key;
-        const dir = th.getAttribute('aria-sort') === 'descending' ? 'ascending' : 'descending';
-        document.querySelectorAll('th[data-key]').forEach((h) => h.removeAttribute('aria-sort'));
-        th.setAttribute('aria-sort', dir);
-        const sign = dir === 'ascending' ? 1 : -1;
-        rows.sort((a, b) => sign * (Number(a.dataset[key]) - Number(b.dataset[key])));
-        rows.forEach((r) => tbody.appendChild(r));
+        empty.hidden = shown > 0;
+      };
+      q.addEventListener('input', filter);
+      document.querySelectorAll('#chips button').forEach((b) => b.addEventListener('click', () => {
+        mode = b.dataset.f;
+        document.querySelectorAll('#chips button').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+        filter();
       }));
-    })();
+      document.querySelectorAll('#sort button').forEach((b) => b.addEventListener('click', () => {
+        const k = b.dataset.k;
+        document.querySelectorAll('#sort button').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+        rows.sort((a, c) => k === 'rank' ? a.dataset.rank - c.dataset.rank : c.dataset[k] - a.dataset[k]);
+        rows.forEach((r) => rowsBox.appendChild(r));
+      }));
+    }
   </script>
 </Base>

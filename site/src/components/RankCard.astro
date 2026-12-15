@@ -1,0 +1,18 @@
+---
+import Monogram from './Monogram.astro';
+import SplitBar from './SplitBar.astro';
+import { usd, pctSmart, leadFounder, badges, base, allFounders } from '../lib/data.js';
+const { e } = Astro.props;
+const lf = leadFounder(e);
+---
+<a class="card" href={`${base}entry/${e.slug}/`} data-row data-status={e.status}
+   data-living={e.founders.some((f) => !f.deceased) ? '1' : '0'}
+   data-text={(allFounders(e) + ' ' + e.company + ' ' + e.sector).toLowerCase()}>
+  <span class="card-top"><Monogram e={e} /><span class="rk">#{e.rank}</span></span>
+  <span class="nm">{lf.name} {lf.more && <span class="more">{lf.more}</span>}</span>
+  <span class="cmp">{e.company}</span>
+  <span class="val">{usd(e.others_value_usd)}</span>
+  <SplitBar e={e} />
+  <span class="small">Founders own {pctSmart(e.founders_pct)}
+    {badges(e).map((b) => <span class={`badge ${b.kind}`} title={b.title}>{b.label}</span>)}</span>
+</a>

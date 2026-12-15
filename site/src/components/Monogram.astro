@@ -1,0 +1,5 @@
+---
+import { initials, tint } from '../lib/data.js';
+const { e, size = 52 } = Astro.props;
+---
+<span class={`mono ${tint(e.slug)}`} style={`--s:${size}px`} aria-hidden="true">{initials(e)}</span>

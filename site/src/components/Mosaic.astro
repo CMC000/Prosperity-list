@@ -1,0 +1,47 @@
+---
+// Treemap of the biggest companies by value; the ochre strip is the founders' share.
+import { usd, base } from '../lib/data.js';
+const { entries, top = 20 } = Astro.props;
+const big = [...entries].sort((a, b) => b.equity_value_usd - a.equity_value_usd).slice(0, top);
+const rest = entries.filter((e) => !big.includes(e));
+const items = big.map((e) => ({ c: e.company, v: e.equity_value_usd, p: e.founders_pct || 0, u: `${base}entry/${e.slug}/`, l: usd(e.equity_value_usd) }));
+const sumOthers = entries.reduce((s, e) => s + e.others_value_usd, 0), sumAll = entries.reduce((s, e) => s + e.equity_value_usd, 0);
+const summary = `Chart: the ${big.length} most valuable companies on the list drawn as tiles sized by company value. Across all ${entries.length} companies, ${Math.round(sumOthers / sumAll * 100)}% of the value is held by people other than the founders. The same companies are listed below.`;
+if (rest.length) items.push({ c: `${rest.length} more companies`, v: rest.reduce((s, e) => s + e.equity_value_usd, 0), p: 0, u: '#list', l: usd(rest.reduce((s, e) => s + e.equity_value_usd, 0)), rest: 1 });
+---
+<figure class="mosaic-wrap">
+  <p class="sr-only">{summary}</p>
+  <div class="mosaic" id="mosaic" aria-hidden="true" data-items={JSON.stringify(items)}>
+    <ul class="mosaic-fallback">{items.map((t) => <li><a href={t.u} tabindex="-1">{t.c}: {t.l}</a></li>)}</ul>
+  </div>
+  <figcaption class="legend"><span><i class="k o"></i>Held by others</span><span><i class="k f"></i>Held by founders</span><span>Tile size: company value</span></figcaption>
+</figure>
+<script is:inline>
+{
+  const box = document.getElementById('mosaic');
+  const items = JSON.parse(box.dataset.items);
+  const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  function tm(it, x, y, w, h, out) {
+    if (it.length === 1) { out.push({ ...it[0], x, y, w, h }); return; }
+    const tot = it.reduce((s, i) => s + i.v, 0);
+    let acc = 0, k = 0;
+    while (k < it.length - 1 && acc + it[k].v < tot / 2) { acc += it[k].v; k++; }
+    if (!k) { acc = it[0].v; k = 1; }
+    const fr = acc / tot;
+    if (w >= h) { tm(it.slice(0, k), x, y, w * fr, h, out); tm(it.slice(k), x + w * fr, y, w * (1 - fr), h, out); }
+    else { tm(it.slice(0, k), x, y, w, h * fr, out); tm(it.slice(k), x, y + h * fr, w, h * (1 - fr), out); }
+  }
+  function draw() {
+    const W = box.clientWidth, H = box.clientHeight, out = [];
+    if (!W || !H) return;
+    tm(items, 0, 0, W, H, out);
+    box.innerHTML = out.map((t) => {
+      const label = t.w > 66 && t.h > 46;
+      return `<a class="tile${t.rest ? ' rest' : ''}" tabindex="-1" href="${esc(t.u)}" style="left:${t.x}px;top:${t.y}px;width:${t.w}px;height:${t.h}px"
+        aria-label="${esc(t.c)}, ${esc(t.l)}, founders own ${(t.p * 100).toFixed(1)}%"><span>${label ? `<b>${esc(t.c)}</b>${t.h > 66 ? `<small>${esc(t.l)}</small>` : ''}` : ''}<i style="height:${t.p * 100}%"></i></span></a>`;
+    }).join('');
+  }
+  const mosaicObserver = new ResizeObserver(draw);
+  mosaicObserver.observe(box);
+}
+</script>

@@ -1,0 +1,11 @@
+---
+import { pctSmart } from '../lib/data.js';
+// scale: bar width as a share of the container (e.g. value relative to the largest in view)
+const { e, scale = 1, big = false } = Astro.props;
+const f = Math.max(e.founders_pct || 0, 0);
+---
+<span class={`bar${big ? ' big' : ''}`} style={`width:${Math.max(scale * 100, 2)}%`} role="img"
+  aria-label={`${pctSmart(e.others_pct)} held by others, ${pctSmart(f)} by founders`}>
+  <span class="o" style={`flex:${Math.max(1 - f, 0.0001)}`}></span>
+  {f > 0.002 && <span class="f" style={`flex:${f}`}></span>}
+</span>

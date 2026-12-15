@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-15: Redesign
+
+* New look: friendlier type, a mosaic of every company showing the founders' share, top-10 cards and a list
+  that reads well on phones. Dark mode follows your device setting.
+* Entry pages: a summary card, a step-by-step calculation, and sources listed under each figure.
+* Accessibility: clean automated audit in light and dark, 44px controls, skip link, visible focus.
+* No change to the data or the methodology.
+
 ## 2026-12-14: Launch (methodology 1.0)
 
 * First version of the list, the data pipeline and the website.
