@@ -56,6 +56,10 @@ minutes); they are cached in `.cache/` and later runs only fetch what is new.
    run it by hand from the Actions tab at any time. If a run fails validation, it publishes nothing,
    opens an issue, and the previous day's list stays live.
 
+If the deploy job is rejected with "Branch ... is not allowed to deploy to github-pages due to environment protection
+rules", add the branch under **Settings → Environments → github-pages → Deployment branches and tags** (GitHub only
+allows the default branch at the moment Pages is first enabled), and set `main` as the default branch.
+
 For a custom domain, set `SITE_URL` and `BASE_PATH=""` in the workflow's build step.
 
 ## Adding a company

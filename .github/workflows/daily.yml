@@ -4,6 +4,8 @@
 #   * Secrets and variables -> Actions -> New secret SEC_USER_AGENT, e.g.
 #     "Prosperity List admin@yourdomain.org" (the SEC requires a name and contact).
 #   * Pages -> Build and deployment -> Source: GitHub Actions.
+#   * Environments -> github-pages -> Deployment branches and tags: allow `main`
+#     (otherwise the deploy job fails with "not allowed to deploy ... environment protection rules").
 name: Daily update
 on:
   schedule:
