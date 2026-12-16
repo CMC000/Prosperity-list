@@ -202,3 +202,37 @@ def test_baseline_rolled_forward_with_later_transactions():
     a = next(p for p in positions if p.share_class == "a")
     assert (a.shares, a.method) == (4900, "baseline+form4")
     assert a.detail[0]["holding"].startswith("Baseline")
+
+
+def test_one_failed_price_lookup_is_flagged_for_that_class_only():
+    def quote(sym, d):
+        if sym == "EXA":
+            raise LookupError("boom")
+        return Quote(sym, 10.0, "2026-12-11", "USD", SRC)
+    entry = {**ENTRY, "classes": [
+        {"key": "a", "label": "Class A", "ticker": "EXA", "xbrl_member": "us-gaap:CommonClassAMember", "form4_titles": ["class a common"]},
+        {"key": "b", "label": "Class B", "ticker": "EXB", "xbrl_member": "us-gaap:CommonClassBMember", "form4_titles": ["class b common"]}]}
+    svc = fake_services()
+    svc.quote = quote
+    row = compute.compute_entry(entry, "2026-12-11", svc)
+    errors = [f["text"] for f in row["flags"] if f["level"] == "error"]
+    assert len(errors) == 1 and "Class A (EXA)" in errors[0] and "boom" in errors[0]
+    assert row["equity_value_usd"] > 0          # Class B still priced, not zeroed by the failure
+    assert validate.has_error(row)               # but the entry is not published as-is
+
+
+def test_yahoo_bad_responses_give_clear_errors(monkeypatch):
+    from pipeline import http
+    from pipeline.providers import prices
+    forgotten = []
+    monkeypatch.setattr(http, "forget", forgotten.append)
+    monkeypatch.setattr(http, "get_json", lambda url, ttl=None: {"chart": {"result": None, "error": {"code": "Too Many Requests"}}})
+    with pytest.raises(LookupError, match="no usable chart data for AAA.*Too Many Requests.*rate-limited"):
+        prices.yahoo_close("AAA", "2026-12-11")
+    assert forgotten                              # the bad body is not left in the cache
+
+    def not_json(url, ttl=None):
+        raise ValueError("Expecting value")
+    monkeypatch.setattr(http, "get_json", not_json)
+    with pytest.raises(LookupError, match="non-JSON response for BBB"):
+        prices.yahoo_close("BBB", "2026-12-11")

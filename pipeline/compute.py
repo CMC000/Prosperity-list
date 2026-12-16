@@ -45,14 +45,21 @@ def _class_prices(entry: dict, date: str, svc: Services, flags: list) -> dict[st
     out: dict[str, dict] = {}
     for cls in entry["classes"]:
         if cls.get("ticker"):
-            q = svc.quote(cls["ticker"], date)
-            per_share = _usd_price(q, svc.fx) / cls.get("listing_ratio", 1)
+            try:
+                q = svc.quote(cls["ticker"], date)
+                per_share = _usd_price(q, svc.fx) / cls.get("listing_ratio", 1)
+            except Exception as exc:
+                # One bad lookup must not blank the whole entry; say exactly which class failed.
+                flags.append({"level": "error", "text": f"No price for {cls['label']} ({cls['ticker']}): {exc}"})
+                continue
             out[cls["key"]] = {"price": per_share, "price_date": q.date, "ticker": cls["ticker"],
                                "currency": q.currency, "source": q.source}
             if q.currency != "USD":
                 out[cls["key"]]["fx_source"] = FX_SOURCE
     for cls in entry["classes"]:
         if cls.get("priced_as"):
+            if cls["priced_as"] not in out:
+                continue   # its listed class had no price; that failure is already flagged
             base = out[cls["priced_as"]]
             out[cls["key"]] = {**base, "ticker": None,
                                "price": base["price"] * cls.get("conversion_ratio", 1),
@@ -99,6 +106,8 @@ def compute_public(entry: dict, date: str, svc: Services) -> dict:
         if key not in shares:
             flags.append({"level": "error", "text": f"No shares outstanding for class '{cls['label']}'"})
             continue
+        if key not in prices:
+            continue   # price lookup failed; the reason is already flagged
         value = shares[key]["shares"] * prices[key]["price"]
         equity += value
         classes.append({"key": key, "label": cls["label"], **prices[key],

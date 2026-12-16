@@ -45,13 +45,23 @@ def _headers_for(url: str) -> dict[str, str]:
                 "User-Agent such as 'Prosperity List admin@yourdomain.org'."
             )
         return {"User-Agent": config.SEC_USER_AGENT, "Accept-Encoding": "gzip, deflate"}
+    if "finance.yahoo.com" in url:
+        # Tested: Yahoo answers 429 to a browser-impersonating User-Agent but 200 to this honest one.
+        return {"User-Agent": "Mozilla/5.0 (compatible; ProsperityList/0.1)",
+                "Accept": "application/json,text/plain,*/*", "Accept-Language": "en-US,en;q=0.9"}
     return {"User-Agent": "Mozilla/5.0 (compatible; ProsperityList/0.1)"}
+
+
+def forget(url: str) -> None:
+    """Drop a cached response, e.g. one that turned out to be unusable."""
+    _cache_path(url).unlink(missing_ok=True)
 
 
 def _throttle(url: str) -> None:
     """Space out request *starts* per host (shared across threads)."""
     host = url.split("/")[2]
-    min_gap = 0.125 if "sec.gov" in host else 0.25   # SEC: max 8 requests/second
+    # SEC allows 10 requests/second. Yahoo has no published limit and punishes bursts, so go gently.
+    min_gap = 0.125 if "sec.gov" in host else 0.6 if "yahoo" in host else 0.25
     with _lock:
         now = time.monotonic()
         start = max(now, _last_request.get(host, 0) + min_gap)

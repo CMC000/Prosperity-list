@@ -70,7 +70,7 @@ def run(date: str, only: list[str] | None, svc: compute.Services, write: bool = 
                     {"level": "warning", "text": f"Carried forward from {prev['as_of']}: " + "; ".join(reasons)}]
                 old["carried_forward"] = True
                 rows.append(old)
-                carried.append(row["slug"])
+                carried.append((row["slug"], reasons))
             else:
                 excluded.append({"slug": row["slug"], "company": row["company"], "reasons": reasons})
             continue
@@ -80,9 +80,9 @@ def run(date: str, only: list[str] | None, svc: compute.Services, write: bool = 
     ranked = compute.rank(rows)
     failures = len(carried) + len(excluded)
     for x in excluded:
-        print(f"EXCLUDED {x['slug']}: {x['reasons']}", file=sys.stderr)
-    for slug in carried:
-        print(f"CARRIED FORWARD {slug}", file=sys.stderr)
+        print(f"EXCLUDED {x['slug']}: {'; '.join(x['reasons'])}", file=sys.stderr)
+    for slug, reasons in carried:
+        print(f"CARRIED FORWARD {slug}: {'; '.join(reasons)}", file=sys.stderr)
 
     out = {
         "as_of": date,
