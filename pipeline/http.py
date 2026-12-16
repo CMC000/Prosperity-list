@@ -44,6 +44,11 @@ def _headers_for(url: str) -> dict[str, str]:
                 "SEC_USER_AGENT is not set. The SEC requires a descriptive "
                 "User-Agent such as 'Prosperity List admin@yourdomain.org'."
             )
+        if "@" not in config.SEC_USER_AGENT:
+            raise FetchError(
+                "SEC_USER_AGENT must include a contact email, e.g. 'Prosperity List you@example.org'; "
+                f"the value given is {len(config.SEC_USER_AGENT)} characters long and has no '@'."
+            )
         return {"User-Agent": config.SEC_USER_AGENT, "Accept-Encoding": "gzip, deflate"}
     if "finance.yahoo.com" in url:
         # Tested: Yahoo answers 429 to a browser-impersonating User-Agent but 200 to this honest one.
@@ -86,12 +91,15 @@ def get_bytes(url: str, ttl: float | None = 6 * 3600, retries: int = 4) -> bytes
                 tmp.write_bytes(resp.content)
                 tmp.replace(path)
                 return resp.content
-            if resp.status_code == 404:
-                raise FetchError(f"404 Not Found: {url}")
-            last_err = FetchError(f"HTTP {resp.status_code}: {url}")
+            snippet = " ".join(resp.text[:200].split())
+            if resp.status_code in (400, 401, 403, 404):
+                # Not transient: retrying a block or a missing file only wastes time (and annoys the server).
+                raise FetchError(f"HTTP {resp.status_code} for {url}: {snippet}")
+            last_err = FetchError(f"HTTP {resp.status_code} for {url}: {snippet}")
         except requests.RequestException as exc:  # network trouble: retry
             last_err = exc
-        time.sleep(2 ** attempt)
+        if attempt < retries - 1:
+            time.sleep(2 ** attempt)
     raise FetchError(str(last_err))
 
 

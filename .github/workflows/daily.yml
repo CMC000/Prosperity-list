@@ -37,7 +37,7 @@ jobs:
       - run: pip install -r requirements.txt
 
       # Filings never change once accepted, so the download cache makes daily runs incremental.
-      - uses: actions/cache@v4
+      - uses: actions/cache/restore@v4
         with:
           path: .cache
           key: edgar-${{ github.run_id }}
@@ -52,6 +52,13 @@ jobs:
           ARGS=""
           if [ -n "${{ inputs.date }}" ]; then ARGS="--date ${{ inputs.date }} --force"; fi
           python -m pipeline.build $ARGS
+
+      # Save even when the compute step fails, so a retry doesn't download everything again.
+      - uses: actions/cache/save@v4
+        if: always() && github.event_name != 'push'
+        with:
+          path: .cache
+          key: edgar-${{ github.run_id }}
 
       - name: Commit data
         if: github.event_name != 'push'

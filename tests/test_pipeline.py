@@ -236,3 +236,49 @@ def test_yahoo_bad_responses_give_clear_errors(monkeypatch):
     monkeypatch.setattr(http, "get_json", not_json)
     with pytest.raises(LookupError, match="non-JSON response for BBB"):
         prices.yahoo_close("BBB", "2026-12-11")
+
+
+def test_403_is_not_retried_and_keeps_the_response_text(monkeypatch, tmp_path):
+    from pipeline import config, http
+    monkeypatch.setattr(config, "CACHE_DIR", tmp_path)
+    monkeypatch.setattr(config, "SEC_USER_AGENT", "Prosperity List test@example.org")
+    calls = []
+
+    class Resp:
+        status_code, content, text = 403, b"", "Your Request Originates from an Undeclared Automated Tool"
+
+    monkeypatch.setattr(http, "_session", lambda: type("S", (), {"get": lambda self, *a, **k: (calls.append(1), Resp())[1]})())
+    monkeypatch.setattr(http.time, "sleep", lambda s: None)
+    with pytest.raises(http.FetchError, match="HTTP 403.*Undeclared Automated Tool"):
+        http.get_bytes("https://data.sec.gov/x.json", ttl=0)
+    assert len(calls) == 1
+
+
+def test_sec_user_agent_without_email_is_rejected_clearly(monkeypatch):
+    from pipeline import config, http
+    monkeypatch.setattr(config, "SEC_USER_AGENT", "Prosperity List")
+    with pytest.raises(http.FetchError, match="must include a contact email"):
+        http._headers_for("https://data.sec.gov/x.json")
+
+
+def test_unreadable_periodic_report_gives_one_error_with_the_cause():
+    svc = fake_services()
+
+    def boom(cik):
+        raise RuntimeError("HTTP 403 for https://data.sec.gov/...: Undeclared Automated Tool")
+    svc.shares_report = boom
+    row = compute.compute_entry(ENTRY, "2026-12-11", svc)
+    errors = [f["text"] for f in row["flags"] if f["level"] == "error"]
+    assert len(errors) == 1 and "Undeclared Automated Tool" in errors[0]
+
+
+def test_preflight_reports_sec_and_price_problems(monkeypatch):
+    from pipeline import build, http
+    from pipeline.providers import prices
+
+    def fail(*a, **k):
+        raise http.FetchError("HTTP 403 for https://data.sec.gov/x: blocked")
+    monkeypatch.setattr(http, "get_bytes", fail)
+    monkeypatch.setattr(prices, "close", lambda *a: (_ for _ in ()).throw(LookupError("no quote")))
+    problems = build.preflight("2026-12-11")
+    assert len(problems) == 2 and "blocked" in problems[0] and "no quote" in problems[1]

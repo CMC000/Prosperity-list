@@ -73,7 +73,7 @@ def _class_shares(entry: dict, svc: Services, flags: list) -> dict[str, dict]:
     try:
         report = svc.shares_report(entry["cik"])
     except Exception as exc:
-        flags.append({"level": "warning", "text": f"Could not read latest periodic report: {exc}"})
+        flags.append({"level": "error", "text": f"Could not read the latest periodic report from the SEC: {exc}"})
     if report:
         for cls in entry["classes"]:
             if "xbrl_member" not in cls:
@@ -104,7 +104,8 @@ def compute_public(entry: dict, date: str, svc: Services) -> dict:
     for cls in entry["classes"]:
         key = cls["key"]
         if key not in shares:
-            flags.append({"level": "error", "text": f"No shares outstanding for class '{cls['label']}'"})
+            if not any(f["text"].startswith("Could not read the latest periodic report") for f in flags):
+                flags.append({"level": "error", "text": f"No shares outstanding for class '{cls['label']}'"})
             continue
         if key not in prices:
             continue   # price lookup failed; the reason is already flagged

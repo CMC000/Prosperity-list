@@ -13,7 +13,8 @@ CACHE_DIR = Path(os.environ.get("PROSPERITY_CACHE", ROOT / ".cache"))
 
 # The SEC asks automated clients to identify themselves with a name and a
 # contact address: https://www.sec.gov/os/accessing-edgar-data
-SEC_USER_AGENT = os.environ.get("SEC_USER_AGENT", "")
+# Collapse stray whitespace: a pasted secret with a trailing newline makes `requests` reject the header.
+SEC_USER_AGENT = " ".join(os.environ.get("SEC_USER_AGENT", "").split())
 
 # Thresholds used by validation (see METHODOLOGY.md, "Accuracy gates").
 MAX_DAILY_MOVE = 0.25          # equity value move vs prior day that gets flagged

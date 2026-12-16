@@ -115,6 +115,24 @@ def run(date: str, only: list[str] | None, svc: compute.Services, write: bool = 
     return 0
 
 
+def preflight(date: str) -> list[str]:
+    """One live request to each data source, so a bad setup fails in seconds with a clear reason."""
+    from . import http
+    from .providers import prices
+
+    problems = []
+    try:
+        http.get_bytes("https://data.sec.gov/submissions/CIK0001018724.json", ttl=0, retries=2)
+    except Exception as exc:
+        problems.append(f"SEC EDGAR is not reachable: {exc}\n    (SEC_USER_AGENT has {len(config.SEC_USER_AGENT)} "
+                        "characters. It must be one line with a contact email, e.g. 'Prosperity List you@example.org'.)")
+    try:
+        prices.close("AMZN", date)
+    except Exception as exc:
+        problems.append(f"Prices are not reachable: {exc}")
+    return problems
+
+
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--date", help="YYYY-MM-DD (default: today in New York)")
@@ -127,6 +145,10 @@ def main(argv=None) -> int:
     if not args.force and not is_trading_day(dt.date.fromisoformat(date)):
         print(f"{date} is not an NYSE trading day; nothing to do.", file=sys.stderr)
         return 0
+    problems = preflight(date)
+    if problems:
+        print("PREFLIGHT FAILED, nothing was computed:\n  " + "\n  ".join(problems), file=sys.stderr)
+        return 3
     write = not (args.dry_run or args.only)
     return run(date, args.only, compute.Services(), write=write)
 
