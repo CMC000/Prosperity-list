@@ -1,12 +1,12 @@
 {
- "as_of": "2026-12-16",
- "generated_at": "2026-12-17T02:39:07+00:00",
+ "as_of": "2026-12-17",
+ "generated_at": "2026-12-18T01:38:17+00:00",
  "methodology_version": "1.0",
  "totals": {
   "count": 51,
-  "others_value_usd": 28405768476089.434,
+  "others_value_usd": 28405373831690.69,
   "equity_value_usd": 30956746880101.227,
-  "founders_value_usd": 2550978404011.7935
+  "founders_value_usd": 2551373048410.5347
  },
  "entries": [
   {
@@ -72,7 +72,7 @@
    "others_value_usd": 4745774782176.88,
    "founders_pct": 0.0,
    "others_pct": 1.0,
-   "change_1d_usd": -175548563425.71973,
+   "change_1d_usd": 0.0,
    "rank": 1
   },
   {
@@ -166,7 +166,7 @@
    "others_value_usd": 3092514873841.4053,
    "founders_pct": 0.013868870964639927,
    "others_pct": 0.98613112903536,
-   "change_1d_usd": -129034776751.33984,
+   "change_1d_usd": 0.0,
    "rank": 2
   },
   {
@@ -280,7 +280,7 @@
    "others_value_usd": 2858741023033.664,
    "founders_pct": 0.03379128429166667,
    "others_pct": 0.9662087157083333,
-   "change_1d_usd": -98553289002.25,
+   "change_1d_usd": 0.0,
    "rank": 3
   },
   {
@@ -518,7 +518,7 @@
    "others_value_usd": 2852989502268.8687,
    "founders_pct": 0.12152587021646238,
    "others_pct": 0.8784741297835377,
-   "change_1d_usd": -30728562042.35498,
+   "change_1d_usd": 0.0,
    "rank": 4
   },
   {
@@ -603,7 +603,7 @@
    "others_value_usd": 2485254265075.982,
    "founders_pct": 0.08171903225446453,
    "others_pct": 0.9182809677455355,
-   "change_1d_usd": -20852008731.652344,
+   "change_1d_usd": 0.0,
    "rank": 5
   },
   {
@@ -808,7 +808,7 @@
    "others_value_usd": 1501654678468.2056,
    "founders_pct": 0.13344484312647154,
    "others_pct": 0.8665551568735285,
-   "change_1d_usd": -20888738673.588867,
+   "change_1d_usd": 0.0,
    "rank": 6
   },
   {
@@ -953,7 +953,7 @@
    "others_value_usd": 1297595629173.5664,
    "founders_pct": 0.35096479422604554,
    "others_pct": 0.6490352057739545,
-   "change_1d_usd": 21595849373.506836,
+   "change_1d_usd": 0.0,
    "rank": 7
   },
   {
@@ -1011,7 +1011,7 @@
    "others_value_usd": 1252235104433.9653,
    "founders_pct": 0.0,
    "others_pct": 1.0,
-   "change_1d_usd": -41157595106.25,
+   "change_1d_usd": 0.0,
    "rank": 8
   },
   {
@@ -1104,7 +1104,7 @@
    "others_value_usd": 1028668712741.8043,
    "founders_pct": 0.19823692217544311,
    "others_pct": 0.8017630778245569,
-   "change_1d_usd": 40715498271.72742,
+   "change_1d_usd": 0.0,
    "rank": 9
   },
   {
@@ -1166,7 +1166,7 @@
    "others_value_usd": 945702862334.6653,
    "founders_pct": 0.0,
    "others_pct": 1.0,
-   "change_1d_usd": -37533530400.84326,
+   "change_1d_usd": 0.0,
    "rank": 10
   },
   {
@@ -1228,7 +1228,7 @@
    "others_value_usd": 473685155323.2985,
    "founders_pct": 0.0,
    "others_pct": 1.0,
-   "change_1d_usd": 10132090629.740295,
+   "change_1d_usd": 0.0,
    "rank": 11
   },
   {
@@ -1290,7 +1290,7 @@
    "others_value_usd": 449768616752.083,
    "founders_pct": 0.0,
    "others_pct": 1.0,
-   "change_1d_usd": -15020896990.754517,
+   "change_1d_usd": 0.0,
    "rank": 12
   },
   {
@@ -1352,7 +1352,7 @@
    "others_value_usd": 431243323279.14996,
    "founders_pct": 0.0,
    "others_pct": 1.0,
-   "change_1d_usd": -18651680847.06427,
+   "change_1d_usd": 0.0,
    "rank": 13
   },
   {
@@ -2103,7 +2103,7 @@
    "others_value_usd": 409172938009.1759,
    "founders_pct": 0.07144968558452718,
    "others_pct": 0.9285503144154729,
-   "change_1d_usd": 6999963089.67334,
+   "change_1d_usd": 0.0,
    "rank": 14
   },
   {
@@ -2228,7 +2228,7 @@
    "others_value_usd": 372345512485.4403,
    "founders_pct": 0.0038288867235079173,
    "others_pct": 0.9961711132764921,
-   "change_1d_usd": 12635867702.400513,
+   "change_1d_usd": 0.0,
    "rank": 15
   },
   {
@@ -2298,7 +2298,7 @@
    "others_value_usd": 327834385755.94946,
    "founders_pct": 0.0,
    "others_pct": 1.0,
-   "change_1d_usd": -17442437788.2583,
+   "change_1d_usd": 0.0,
    "rank": 16
   },
   {
@@ -2435,7 +2435,7 @@
    "others_value_usd": 285149758110.0464,
    "founders_pct": 0.0,
    "others_pct": 1.0,
-   "change_1d_usd": -5315000000.0,
+   "change_1d_usd": 0.0,
    "rank": 18
   },
   {
@@ -2524,7 +2524,7 @@
    "others_value_usd": 243475672031.73688,
    "founders_pct": 0.0051538812310387636,
    "others_pct": 0.9948461187689612,
-   "change_1d_usd": -9355025606.307861,
+   "change_1d_usd": 0.0,
    "rank": 19
   },
   {
@@ -2555,7 +2555,7 @@
     "url": "https://en.wikipedia.org/wiki/CrowdStrike"
    },
    "equity_value_usd": 242324165014.93958,
-   "founders_value_usd": 1743045060.756836,
+   "founders_value_usd": 1738342460.6591797,
    "classes": [
     {
      "key": "common",
@@ -2583,33 +2583,33 @@
     {
      "founder": "George Kurtz",
      "share_class": "common",
-     "shares": 7413112.0,
-     "as_of": "2026-12-11",
+     "shares": 7393112.0,
+     "as_of": "2026-12-15",
      "method": "form4",
      "source": {
-      "title": "SEC Form 4 filed 2026-12-15 (latest of 213 ownership filings)",
-      "url": "https://www.sec.gov/Archives/edgar/data/1778564/000177856426000232/0001778564-26-000232-index.htm"
+      "title": "SEC Form 4 filed 2026-12-17 (latest of 214 ownership filings)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1778564/000177856426000234/0001778564-26-000234-index.htm"
      },
      "detail": [
       {
        "holding": "Direct",
-       "shares": 7013112.0,
-       "reported": "2026-12-14",
-       "filing": "https://www.sec.gov/Archives/edgar/data/1778564/000177856426000232/0001778564-26-000232-index.htm",
+       "shares": 6993112.0,
+       "reported": "2026-12-16",
+       "filing": "https://www.sec.gov/Archives/edgar/data/1778564/000177856426000234/0001778564-26-000234-index.htm",
        "excluded": null
       },
       {
        "holding": "Kurtz Family Dynasty Trust",
        "shares": 400000.0,
-       "reported": "2026-12-11",
-       "filing": "https://www.sec.gov/Archives/edgar/data/1778564/000177856426000232/0001778564-26-000232-index.htm",
+       "reported": "2026-12-15",
+       "filing": "https://www.sec.gov/Archives/edgar/data/1778564/000177856426000234/0001778564-26-000234-index.htm",
        "excluded": null
       }
      ],
      "note": "",
      "estimate": false,
      "class_label": "Class A common stock",
-     "value_usd": 1743045060.756836
+     "value_usd": 1738342460.6591797
     }
    ],
    "price_date": "2026-12-16",
@@ -2619,10 +2619,10 @@
      "text": "Security titles not matched to a share class (ignored): Class B common stock"
     }
    ],
-   "others_value_usd": 240581119954.18274,
-   "founders_pct": 0.0071930302974504215,
-   "others_pct": 0.9928069697025496,
-   "change_1d_usd": 3821113356.476593,
+   "others_value_usd": 240585822554.2804,
+   "founders_pct": 0.007173624060778292,
+   "others_pct": 0.9928263759392217,
+   "change_1d_usd": 4702600.09765625,
    "rank": 20
   },
   {
@@ -2715,7 +2715,7 @@
    "others_value_usd": 222728146988.02765,
    "founders_pct": 0.3689287804508246,
    "others_pct": 0.6310712195491754,
-   "change_1d_usd": 41438502003.26111,
+   "change_1d_usd": 0.0,
    "rank": 21
   },
   {
@@ -2746,7 +2746,7 @@
     "url": "https://en.wikipedia.org/wiki/Arista_Networks"
    },
    "equity_value_usd": 257873051367.9696,
-   "founders_value_usd": 36567359000.50763,
+   "founders_value_usd": 36506126000.324524,
    "classes": [
     {
      "key": "common",
@@ -2774,8 +2774,8 @@
     {
      "founder": "Andy Bechtolsheim",
      "share_class": "common",
-     "shares": 179155156.0,
-     "as_of": "2026-12-03",
+     "shares": 178855156.0,
+     "as_of": "2026-12-15",
      "method": "baseline+form4",
      "source": {
       "title": "Arista 2026 proxy statement (DEF 14A), beneficial ownership footnote 1",
@@ -4062,20 +4062,83 @@
        "reported": "2026-12-03",
        "filing": "https://www.sec.gov/Archives/edgar/data/1133206/000159653226000321/0001596532-26-000321-index.htm",
        "excluded": null
+      },
+      {
+       "holding": "Disposed (S): by Trust",
+       "shares": -7456.0,
+       "reported": "2026-12-15",
+       "filing": "https://www.sec.gov/Archives/edgar/data/1133206/000159653226000334/0001596532-26-000334-index.htm",
+       "excluded": null
+      },
+      {
+       "holding": "Disposed (S): by Trust",
+       "shares": -21620.0,
+       "reported": "2026-12-15",
+       "filing": "https://www.sec.gov/Archives/edgar/data/1133206/000159653226000334/0001596532-26-000334-index.htm",
+       "excluded": null
+      },
+      {
+       "holding": "Disposed (S): by Trust",
+       "shares": -76716.0,
+       "reported": "2026-12-15",
+       "filing": "https://www.sec.gov/Archives/edgar/data/1133206/000159653226000334/0001596532-26-000334-index.htm",
+       "excluded": null
+      },
+      {
+       "holding": "Disposed (S): by Trust",
+       "shares": -80259.0,
+       "reported": "2026-12-15",
+       "filing": "https://www.sec.gov/Archives/edgar/data/1133206/000159653226000334/0001596532-26-000334-index.htm",
+       "excluded": null
+      },
+      {
+       "holding": "Disposed (S): by Trust",
+       "shares": -77749.0,
+       "reported": "2026-12-15",
+       "filing": "https://www.sec.gov/Archives/edgar/data/1133206/000159653226000334/0001596532-26-000334-index.htm",
+       "excluded": null
+      },
+      {
+       "holding": "Disposed (S): by Trust",
+       "shares": -26647.0,
+       "reported": "2026-12-15",
+       "filing": "https://www.sec.gov/Archives/edgar/data/1133206/000159653226000334/0001596532-26-000334-index.htm",
+       "excluded": null
+      },
+      {
+       "holding": "Disposed (S): by Trust",
+       "shares": -7273.0,
+       "reported": "2026-12-15",
+       "filing": "https://www.sec.gov/Archives/edgar/data/1133206/000159653226000334/0001596532-26-000334-index.htm",
+       "excluded": null
+      },
+      {
+       "holding": "Disposed (S): by Trust",
+       "shares": -1960.0,
+       "reported": "2026-12-15",
+       "filing": "https://www.sec.gov/Archives/edgar/data/1133206/000159653226000334/0001596532-26-000334-index.htm",
+       "excluded": null
+      },
+      {
+       "holding": "Disposed (S): by Trust",
+       "shares": -320.0,
+       "reported": "2026-12-15",
+       "filing": "https://www.sec.gov/Archives/edgar/data/1133206/000159653226000334/0001596532-26-000334-index.htm",
+       "excluded": null
       }
      ],
-     "note": "Bechtolsheim Family Trust (183,228,048) plus 413,848 held directly; excludes 158,000 options. Rolled forward from 2026-04-02 with 182 later Form 4 transactions (-4,486,740 shares).",
+     "note": "Bechtolsheim Family Trust (183,228,048) plus 413,848 held directly; excludes 158,000 options. Rolled forward from 2026-04-02 with 191 later Form 4 transactions (-4,786,740 shares).",
      "estimate": false,
      "class_label": "Common stock",
-     "value_usd": 36567359000.50763
+     "value_usd": 36506126000.324524
     }
    ],
    "price_date": "2026-12-16",
    "flags": [],
-   "others_value_usd": 221305692367.46198,
-   "founders_pct": 0.14180372398947638,
-   "others_pct": 0.8581962760105236,
-   "change_1d_usd": 15775799763.309814,
+   "others_value_usd": 221366925367.64508,
+   "founders_pct": 0.14156626994044616,
+   "others_pct": 0.8584337300595538,
+   "change_1d_usd": 61233000.18310547,
    "rank": 22
   },
   {
@@ -4191,7 +4254,7 @@
    "others_value_usd": 203170894495.90393,
    "founders_pct": 0.061437061521493815,
    "others_pct": 0.9385629384785061,
-   "change_1d_usd": 8428218363.480835,
+   "change_1d_usd": 0.0,
    "rank": 23
   },
   {
@@ -4458,7 +4521,7 @@
    "others_value_usd": 146118889521.18823,
    "founders_pct": 0.054321368936183285,
    "others_pct": 0.9456786310638168,
-   "change_1d_usd": -1371095302.6784363,
+   "change_1d_usd": 0.0,
    "rank": 25
   },
   {
@@ -5105,7 +5168,7 @@
    "others_value_usd": 134898130453.26782,
    "founders_pct": 0.09160628029530185,
    "others_pct": 0.9083937197046982,
-   "change_1d_usd": -96312868.05615234,
+   "change_1d_usd": 0.0,
    "rank": 26
   },
   {
@@ -5221,7 +5284,7 @@
    "others_value_usd": 121333479546.48752,
    "founders_pct": 0.02769030904522613,
    "others_pct": 0.9723096909547738,
-   "change_1d_usd": -6021396294.146423,
+   "change_1d_usd": 0.0,
    "rank": 27
   },
   {
@@ -5370,7 +5433,7 @@
    "others_value_usd": 119042655923.1554,
    "founders_pct": 0.0,
    "others_pct": 1.0,
-   "change_1d_usd": -4226728381.7621765,
+   "change_1d_usd": 0.0,
    "rank": 29
   },
   {
@@ -6002,7 +6065,7 @@
    "others_value_usd": 113399967863.68896,
    "founders_pct": 0.09209781891073511,
    "others_pct": 0.9079021810892649,
-   "change_1d_usd": 12716055659.580688,
+   "change_1d_usd": 0.0,
    "rank": 30
   },
   {
@@ -6724,7 +6787,7 @@
    "others_value_usd": 108159474293.97034,
    "founders_pct": 0.15457486087692962,
    "others_pct": 0.8454251391230704,
-   "change_1d_usd": 633567580.5052948,
+   "change_1d_usd": 0.0,
    "rank": 31
   },
   {
@@ -6859,7 +6922,7 @@
    "others_value_usd": 106255078694.79578,
    "founders_pct": 0.47192955336166853,
    "others_pct": 0.5280704466383315,
-   "change_1d_usd": 7210996992.591553,
+   "change_1d_usd": 0.0,
    "rank": 32
   },
   {
@@ -7037,7 +7100,7 @@
    "others_value_usd": 103447840138.48682,
    "founders_pct": 0.022024216083582744,
    "others_pct": 0.9779757839164173,
-   "change_1d_usd": -1879724882.654663,
+   "change_1d_usd": 0.0,
    "rank": 33
   },
   {
@@ -7068,7 +7131,7 @@
     "url": "https://en.wikipedia.org/wiki/Snowflake_Inc."
    },
    "equity_value_usd": 100035206695.55664,
-   "founders_value_usd": 159680285.9577942,
+   "founders_value_usd": 621602541.8544006,
    "classes": [
     {
      "key": "common",
@@ -7096,33 +7159,33 @@
     {
      "founder": "Beno\u00eet Dageville",
      "share_class": "common",
-     "shares": 568581.0,
-     "as_of": "2026-12-08",
+     "shares": 2213369.0,
+     "as_of": "2026-12-15",
      "method": "form4",
      "source": {
-      "title": "SEC Form 4 filed 2026-12-10 (latest of 132 ownership filings)",
-      "url": "https://www.sec.gov/Archives/edgar/data/1821737/000182173726000021/0001821737-26-000021-index.htm"
+      "title": "SEC Form 4 filed 2026-12-17 (latest of 133 ownership filings)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1821737/000182173726000022/0001821737-26-000022-index.htm"
      },
      "detail": [
       {
        "holding": "Trust",
-       "shares": 391913.0,
-       "reported": "2026-12-08",
-       "filing": "https://www.sec.gov/Archives/edgar/data/1821737/000182173726000021/0001821737-26-000021-index.htm",
+       "shares": 2038539.0,
+       "reported": "2026-12-16",
+       "filing": "https://www.sec.gov/Archives/edgar/data/1821737/000182173726000022/0001821737-26-000022-index.htm",
        "excluded": null
       },
       {
        "holding": "Direct",
-       "shares": 176668.0,
-       "reported": "2026-12-08",
-       "filing": "https://www.sec.gov/Archives/edgar/data/1821737/000182173726000021/0001821737-26-000021-index.htm",
+       "shares": 174830.0,
+       "reported": "2026-12-15",
+       "filing": "https://www.sec.gov/Archives/edgar/data/1821737/000182173726000022/0001821737-26-000022-index.htm",
        "excluded": null
       }
      ],
      "note": "",
      "estimate": false,
      "class_label": "Common stock",
-     "value_usd": 159680285.9577942
+     "value_usd": 621602541.8544006
     }
    ],
    "price_date": "2026-12-16",
@@ -7132,10 +7195,10 @@
      "text": "Security titles not matched to a share class (ignored): Class B Common Stock"
     }
    ],
-   "others_value_usd": 99875526409.59885,
-   "founders_pct": 0.0015962408759124089,
-   "others_pct": 0.9984037591240876,
-   "change_1d_usd": 5633200374.598846,
+   "others_value_usd": 99413604153.70224,
+   "founders_pct": 0.006213837731611454,
+   "others_pct": 0.9937861622683886,
+   "change_1d_usd": -461922255.89660645,
    "rank": 34
   },
   {
@@ -9674,7 +9737,7 @@
    "others_value_usd": 80638837327.66956,
    "founders_pct": 0.25837342380029477,
    "others_pct": 0.7416265761997052,
-   "change_1d_usd": -3228995955.600006,
+   "change_1d_usd": 0.0,
    "rank": 35
   },
   {
@@ -9736,7 +9799,7 @@
    "others_value_usd": 78338175524.90234,
    "founders_pct": 0.0,
    "others_pct": 1.0,
-   "change_1d_usd": -2572612237.548828,
+   "change_1d_usd": 0.0,
    "rank": 36
   },
   {
@@ -10139,7 +10202,7 @@
    "others_value_usd": 69785037100.14368,
    "founders_pct": 0.03609468652553985,
    "others_pct": 0.9639053134744602,
-   "change_1d_usd": -2651712755.6436768,
+   "change_1d_usd": 0.0,
    "rank": 37
   },
   {
@@ -10197,7 +10260,7 @@
    "others_value_usd": 68433053805.47882,
    "founders_pct": 0.0,
    "others_pct": 1.0,
-   "change_1d_usd": -1278726466.1648254,
+   "change_1d_usd": 0.0,
    "rank": 38
   },
   {
@@ -10300,7 +10363,7 @@
    "others_value_usd": 68122638749.605835,
    "founders_pct": 0.04396004393689752,
    "others_pct": 0.9560399560631024,
-   "change_1d_usd": -1918301394.0736084,
+   "change_1d_usd": 0.0,
    "rank": 39
   },
   {
@@ -10379,7 +10442,7 @@
    "others_value_usd": 66871888351.28833,
    "founders_pct": 0.07002682338818926,
    "others_pct": 0.9299731766118108,
-   "change_1d_usd": -1786387865.3649902,
+   "change_1d_usd": 0.0,
    "rank": 40
   },
   {
@@ -13115,7 +13178,7 @@
    "others_value_usd": 64079429545.17738,
    "founders_pct": 0.04731924322104477,
    "others_pct": 0.9526807567789553,
-   "change_1d_usd": 7215103930.611435,
+   "change_1d_usd": 0.0,
    "rank": 41
   },
   {
@@ -13947,7 +14010,7 @@
    "others_value_usd": 51260238454.41179,
    "founders_pct": 0.11881193936318386,
    "others_pct": 0.8811880606368161,
-   "change_1d_usd": -2001614871.452652,
+   "change_1d_usd": 0.0,
    "rank": 42
   },
   {
@@ -14110,7 +14173,7 @@
    "others_value_usd": 48519810098.57891,
    "founders_pct": 0.027493922612372757,
    "others_pct": 0.9725060773876273,
-   "change_1d_usd": -823348521.0921783,
+   "change_1d_usd": 0.0,
    "rank": 43
   },
   {
@@ -14434,7 +14497,7 @@
    "others_value_usd": 46434301675.64612,
    "founders_pct": 0.06596096067220476,
    "others_pct": 0.9340390393277952,
-   "change_1d_usd": -1404405911.293579,
+   "change_1d_usd": 0.0,
    "rank": 44
   },
   {
@@ -14650,7 +14713,7 @@
    "others_value_usd": 40451984683.308495,
    "founders_pct": 0.08032364578956597,
    "others_pct": 0.919676354210434,
-   "change_1d_usd": -1039651066.7591553,
+   "change_1d_usd": 0.0,
    "rank": 45
   },
   {
@@ -16351,7 +16414,7 @@
    "others_value_usd": 31229081506.393494,
    "founders_pct": 0.18149441596638655,
    "others_pct": 0.8185055840336134,
-   "change_1d_usd": -699252550.8181305,
+   "change_1d_usd": 0.0,
    "rank": 46
   },
   {
@@ -16582,7 +16645,7 @@
    "others_value_usd": 28212767367.590103,
    "founders_pct": 0.09019422052116118,
    "others_pct": 0.9098057794788388,
-   "change_1d_usd": 4930215464.200516,
+   "change_1d_usd": 0.0,
    "rank": 47
   },
   {
@@ -16605,7 +16668,7 @@
     "url": "https://en.wikipedia.org/wiki/Zoom_Communications"
    },
    "equity_value_usd": 25883320122.82448,
-   "founders_value_usd": 1847080724.4005585,
+   "founders_value_usd": 1845025073.843727,
    "classes": [
     {
      "key": "class_a",
@@ -16655,36 +16718,36 @@
     {
      "founder": "Eric Yuan",
      "share_class": "class_a",
-     "shares": 45997.0,
-     "as_of": "2026-11-03",
+     "shares": 22998.0,
+     "as_of": "2026-12-14",
      "method": "form4",
      "source": {
-      "title": "SEC Form 4 filed 2026-11-05 (latest of 120 ownership filings)",
-      "url": "https://www.sec.gov/Archives/edgar/data/1773298/000158552126000159/0001585521-26-000159-index.htm"
+      "title": "SEC Form 4 filed 2026-12-16 (latest of 121 ownership filings)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1773298/000158552126000179/0001585521-26-000179-index.htm"
      },
      "detail": [
       {
        "holding": "See footnote: The shares are held of record by Zheng Yuan and Hongyu Zhang, cotrustees of the the 2018 Yuan and Zhang Revocable Trust, for which the Reporting Person and the Reporting Person's spouse serve as cotrustees.",
-       "shares": 45997.0,
-       "reported": "2026-11-04",
-       "filing": "https://www.sec.gov/Archives/edgar/data/1773298/000158552126000159/0001585521-26-000159-index.htm",
+       "shares": 22998.0,
+       "reported": "2026-12-14",
+       "filing": "https://www.sec.gov/Archives/edgar/data/1773298/000158552126000179/0001585521-26-000179-index.htm",
        "excluded": null
       }
      ],
      "note": "",
      "estimate": false,
      "class_label": "Class A common stock",
-     "value_usd": 4111211.7336654663
+     "value_usd": 2055561.1768341064
     },
     {
      "founder": "Eric Yuan",
      "share_class": "class_b",
      "shares": 20619485.0,
-     "as_of": "2026-11-03",
+     "as_of": "2026-12-14",
      "method": "form4",
      "source": {
-      "title": "SEC Form 4 filed 2026-11-05 (latest of 120 ownership filings)",
-      "url": "https://www.sec.gov/Archives/edgar/data/1773298/000158552126000159/0001585521-26-000159-index.htm"
+      "title": "SEC Form 4 filed 2026-12-16 (latest of 121 ownership filings)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1773298/000158552126000179/0001585521-26-000179-index.htm"
      },
      "detail": [
       {
@@ -16703,10 +16766,10 @@
    ],
    "price_date": "2026-12-16",
    "flags": [],
-   "others_value_usd": 24036239398.42392,
-   "founders_pct": 0.07136181585807311,
-   "others_pct": 0.9286381841419269,
-   "change_1d_usd": 578180460.8309326,
+   "others_value_usd": 24038295048.98075,
+   "founders_pct": 0.07128239596344302,
+   "others_pct": 0.928717604036557,
+   "change_1d_usd": 2055650.5568313599,
    "rank": 48
   },
   {
@@ -16966,7 +17029,7 @@
    "others_value_usd": 20478721064.968597,
    "founders_pct": 0.1065352238351901,
    "others_pct": 0.8934647761648099,
-   "change_1d_usd": -2592662179.905792,
+   "change_1d_usd": 0.0,
    "rank": 49
   },
   {
@@ -16993,7 +17056,7 @@
     "url": "https://en.wikipedia.org/wiki/Atlassian"
    },
    "equity_value_usd": 30839395897.70572,
-   "founders_value_usd": 11623802288.806,
+   "founders_value_usd": 11624515682.48822,
    "classes": [
     {
      "key": "class_a",
@@ -17043,36 +17106,36 @@
     {
      "founder": "Mike Cannon-Brookes",
      "share_class": "class_a",
-     "shares": 597540.0,
-     "as_of": "2026-12-15",
+     "shares": 610940.0,
+     "as_of": "2026-12-16",
      "method": "form4",
      "source": {
-      "title": "SEC Form 4 filed 2026-12-16 (latest of 880 ownership filings)",
-      "url": "https://www.sec.gov/Archives/edgar/data/1666120/000166612026000056/0001666120-26-000056-index.htm"
+      "title": "SEC Form 4 filed 2026-12-17 (latest of 881 ownership filings)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1666120/000166612026000057/0001666120-26-000057-index.htm"
      },
      "detail": [
       {
        "holding": "See Footnote: Shares are held by CBC Co Pty Limited as trustee for the Cannon-Brookes Head Trust.",
-       "shares": 597540.0,
-       "reported": "2026-12-15",
-       "filing": "https://www.sec.gov/Archives/edgar/data/1666120/000166612026000056/0001666120-26-000056-index.htm",
+       "shares": 610940.0,
+       "reported": "2026-12-16",
+       "filing": "https://www.sec.gov/Archives/edgar/data/1666120/000166612026000057/0001666120-26-000057-index.htm",
        "excluded": null
       }
      ],
      "note": "",
      "estimate": false,
      "class_label": "Class A common stock",
-     "value_usd": 73168771.17645264
+     "value_usd": 74809601.13555908
     },
     {
      "founder": "Mike Cannon-Brookes",
      "share_class": "class_b",
      "shares": 47066808.0,
-     "as_of": "2026-12-15",
+     "as_of": "2026-12-16",
      "method": "form4",
      "source": {
-      "title": "SEC Form 4 filed 2026-12-16 (latest of 880 ownership filings)",
-      "url": "https://www.sec.gov/Archives/edgar/data/1666120/000166612026000056/0001666120-26-000056-index.htm"
+      "title": "SEC Form 4 filed 2026-12-17 (latest of 881 ownership filings)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1666120/000166612026000057/0001666120-26-000057-index.htm"
      },
      "detail": [
       {
@@ -17098,36 +17161,36 @@
     {
      "founder": "Scott Farquhar",
      "share_class": "class_a",
-     "shares": 195774.0,
-     "as_of": "2026-12-15",
+     "shares": 188200.0,
+     "as_of": "2026-12-16",
      "method": "form4",
      "source": {
-      "title": "SEC Form 4 filed 2026-12-16 (latest of 866 ownership filings)",
-      "url": "https://www.sec.gov/Archives/edgar/data/1666121/000166612126000041/0001666121-26-000041-index.htm"
+      "title": "SEC Form 4 filed 2026-12-17 (latest of 867 ownership filings)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1666121/000166612126000042/0001666121-26-000042-index.htm"
      },
      "detail": [
       {
        "holding": "See Footnote: Shares are held by Farquhar Investment Partnership No. 2.",
-       "shares": 195774.0,
-       "reported": "2026-12-15",
-       "filing": "https://www.sec.gov/Archives/edgar/data/1666121/000166612126000041/0001666121-26-000041-index.htm",
+       "shares": 188200.0,
+       "reported": "2026-12-16",
+       "filing": "https://www.sec.gov/Archives/edgar/data/1666121/000166612126000042/0001666121-26-000042-index.htm",
        "excluded": null
       }
      ],
      "note": "",
      "estimate": false,
      "class_label": "Class A common stock",
-     "value_usd": 23972525.702545166
+     "value_usd": 23045089.42565918
     },
     {
      "founder": "Scott Farquhar",
      "share_class": "class_b",
      "shares": 47066808.0,
-     "as_of": "2026-12-15",
+     "as_of": "2026-12-16",
      "method": "form4",
      "source": {
-      "title": "SEC Form 4 filed 2026-12-16 (latest of 866 ownership filings)",
-      "url": "https://www.sec.gov/Archives/edgar/data/1666121/000166612126000041/0001666121-26-000041-index.htm"
+      "title": "SEC Form 4 filed 2026-12-17 (latest of 867 ownership filings)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1666121/000166612126000042/0001666121-26-000042-index.htm"
      },
      "detail": [
       {
@@ -17162,10 +17225,10 @@
      "text": "Scott Farquhar (Class B common stock (super-voting, converts 1:1 to Class A)): 48,630,468 shares in older holdings were not re-reported recently and are not counted; check the latest proxy statement."
     }
    ],
-   "others_value_usd": 19215593608.89972,
-   "founders_pct": 0.3769140720966829,
-   "others_pct": 0.6230859279033171,
-   "change_1d_usd": 32386387.990737915,
+   "others_value_usd": 19214880215.2175,
+   "founders_pct": 0.3769372046406726,
+   "others_pct": 0.6230627953593274,
+   "change_1d_usd": -713393.682220459,
    "rank": 50
   },
   {
@@ -17314,7 +17377,7 @@
    "others_value_usd": 7196985880.842798,
    "founders_pct": 0.09822960233311998,
    "others_pct": 0.90177039766688,
-   "change_1d_usd": -328453202.7257614,
+   "change_1d_usd": 0.0,
    "rank": 51
   }
  ],
