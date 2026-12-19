@@ -28,8 +28,10 @@ def check_row(row: dict, date: str, previous: dict | None) -> None:
         for c in row.get("classes", []):
             if not c.get("shares_source", {}).get("url") or not c.get("source", {}).get("url"):
                 err(f"Class {c['label']} lacks a source")
-            if c.get("price_date") and _days(c["price_date"], date) > 7:
-                err(f"Price for {c['label']} is from {c['price_date']}")
+            if c.get("price_date") and _days(c["price_date"], date) > 4:
+                err(f"Price for {c['label']} is from {c['price_date']}, more than 4 days before {date}")
+            elif c.get("price_date") and c["price_date"] < date:
+                warn(f"Price for {c['label']} is from {c['price_date']}, behind the {date} session")
             if c.get("shares_as_of") and _days(c["shares_as_of"], date) > config.SHARES_STALE_DAYS:
                 warn(f"Share count for {c['label']} is from {c['shares_as_of']}")
         if not row.get("holdings"):

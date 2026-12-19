@@ -46,13 +46,23 @@ def _yahoo(host: str, symbol: str, on_or_before: str) -> Quote:
             f"Yahoo returned no usable chart data for {symbol} ({type(exc).__name__}){detail}; "
             "the request may have been rate-limited or blocked") from exc
     tz_offset = meta.get("gmtoffset", 0)
+    timestamps = result.get("timestamp", [])
     best = None
-    for ts, close in zip(result.get("timestamp", []), closes):
+    for ts, close in zip(timestamps, closes):
         if close is None:
             continue
         day = dt.datetime.fromtimestamp(ts + tz_offset, dt.timezone.utc).date().isoformat()
         if day <= on_or_before:
             best = (day, close)
+    # Right after the bell Yahoo leaves the finished session's bar without a close for hours, while
+    # meta.regularMarketPrice already is the official close. Use it once the regular session has ended.
+    last_day = dt.datetime.fromtimestamp(timestamps[-1] + tz_offset, dt.timezone.utc).date().isoformat() if timestamps else None
+    market_time = meta.get("regularMarketTime")
+    session_end = (meta.get("currentTradingPeriod") or {}).get("regular", {}).get("end")
+    if (closes and closes[-1] is None and last_day and last_day <= on_or_before and (best is None or last_day > best[0])
+            and meta.get("regularMarketPrice") and market_time and session_end and market_time >= session_end
+            and dt.datetime.fromtimestamp(market_time + tz_offset, dt.timezone.utc).date().isoformat() == last_day):
+        best = (last_day, meta["regularMarketPrice"])
     if best is None:
         raise LookupError(f"No close for {symbol} on or before {on_or_before}")
     return Quote(

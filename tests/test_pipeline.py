@@ -282,3 +282,50 @@ def test_preflight_reports_sec_and_price_problems(monkeypatch):
     monkeypatch.setattr(prices, "close", lambda *a: (_ for _ in ()).throw(LookupError("no quote")))
     problems = build.preflight("2026-12-11")
     assert len(problems) == 2 and "blocked" in problems[0] and "no quote" in problems[1]
+
+
+def test_last_completed_session():
+    import datetime as dt
+    from pipeline.build import last_completed_session as lcs
+    ny = lambda y, m, d, h, mi=0: dt.datetime(y, m, d, h, mi)
+    assert lcs(ny(2026, 12, 16, 9)) == dt.date(2026, 12, 15)      # Wed morning: Tuesday's close
+    assert lcs(ny(2026, 12, 16, 16, 10)) == dt.date(2026, 12, 15)  # closing auction still settling
+    assert lcs(ny(2026, 12, 16, 20)) == dt.date(2026, 12, 16)     # Wed evening: today's close
+    assert lcs(ny(2026, 12, 19, 12)) == dt.date(2026, 12, 18)     # Saturday: Friday
+    assert lcs(ny(2026, 12, 28, 9)) == dt.date(2026, 12, 24)      # after Christmas Day (Fri 25th) and a weekend
+    assert lcs(ny(2026, 12, 25, 20)) == dt.date(2026, 12, 24)     # holiday evening: nothing new
+
+
+def _yahoo_payload(last_close, market_time, session_end=1000):
+    day = 86400
+    return {"chart": {"result": [{"meta": {
+        "gmtoffset": 0, "currency": "USD", "regularMarketPrice": 264.38, "regularMarketTime": market_time,
+        "currentTradingPeriod": {"regular": {"end": session_end}}},
+        "timestamp": [0, day], "indicators": {"quote": [{"close": [250.0, last_close]}]}}]}}
+
+
+def test_official_close_used_when_the_bar_has_none_yet_but_only_after_the_session(monkeypatch):
+    from pipeline import http
+    from pipeline.providers import prices
+    # finished session: last trade at/after the regular-session end, on the last bar's day
+    monkeypatch.setattr(http, "get_json", lambda url, ttl=None: _yahoo_payload(None, 86400 + 500, session_end=86400 + 500))
+    q = prices.yahoo_close("AMZN", "1970-01-03")
+    assert (q.close, q.date) == (264.38, "1970-01-02")
+    # session still open: no close yet, so fall back to the previous completed bar
+    monkeypatch.setattr(http, "get_json", lambda url, ttl=None: _yahoo_payload(None, 86400 + 100, session_end=86400 + 500))
+    q = prices.yahoo_close("AMZN", "1970-01-03")
+    assert (q.close, q.date) == (250.0, "1970-01-01")
+
+
+def test_stale_price_is_flagged_and_warned():
+    row = compute.compute_entry(ENTRY, "2026-12-11", fake_services())
+    for c in row["classes"]:
+        c["price_date"] = "2026-12-10"
+    row["flags"] = []
+    validate.check_row(row, "2026-12-11", None)
+    assert any("behind the 2026-12-11 session" in f["text"] for f in row["flags"]) and not validate.has_error(row)
+    for c in row["classes"]:
+        c["price_date"] = "2026-12-01"
+    row["flags"] = []
+    validate.check_row(row, "2026-12-11", None)
+    assert validate.has_error(row)
