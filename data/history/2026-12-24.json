@@ -1,0 +1,362 @@
+{
+ "as_of": "2026-12-24",
+ "entries": [
+  {
+   "slug": "apple",
+   "rank": 1,
+   "others": 5023339547074.279,
+   "equity": 5023339547074.279,
+   "founders": 0.0
+  },
+  {
+   "slug": "microsoft",
+   "rank": 2,
+   "others": 3417225606765.16,
+   "equity": 3465285200060.4756,
+   "founders": 48059593295.315186
+  },
+  {
+   "slug": "nvidia",
+   "rank": 3,
+   "others": 3288897214034.254,
+   "equity": 3403920043945.3125,
+   "founders": 115022829911.05855
+  },
+  {
+   "slug": "alphabet",
+   "rank": 4,
+   "others": 3145182078097.3774,
+   "equity": 3580337542694.092,
+   "founders": 435155464596.71436
+  },
+  {
+   "slug": "amazon",
+   "rank": 5,
+   "others": 2722767865557.8857,
+   "equity": 2965070562490.838,
+   "founders": 242302696932.9521
+  },
+  {
+   "slug": "meta",
+   "rank": 6,
+   "others": 1632302786283.706,
+   "equity": 1883668654368.11,
+   "founders": 251365868084.40417
+  },
+  {
+   "slug": "spacex",
+   "rank": 7,
+   "others": 1369134848655.8364,
+   "equity": 2107101951559.1155,
+   "founders": 737967102903.279
+  },
+  {
+   "slug": "eli-lilly",
+   "rank": 8,
+   "others": 1269827105415.8892,
+   "equity": 1269827105415.8892,
+   "founders": 0.0
+  },
+  {
+   "slug": "tesla",
+   "rank": 9,
+   "others": 1113438506038.119,
+   "equity": 1388737567036.9338,
+   "founders": 275299060998.8149
+  },
+  {
+   "slug": "walmart",
+   "rank": 10,
+   "others": 987512373730.0043,
+   "equity": 987512373730.0043,
+   "founders": 0.0
+  },
+  {
+   "slug": "cisco",
+   "rank": 11,
+   "others": 525252354710.36414,
+   "equity": 525252354710.36414,
+   "founders": 0.0
+  },
+  {
+   "slug": "costco",
+   "rank": 12,
+   "others": 466765153359.49805,
+   "equity": 466765153359.49805,
+   "founders": 0.0
+  },
+  {
+   "slug": "palantir",
+   "rank": 13,
+   "others": 465530373573.00507,
+   "equity": 501351802208.0029,
+   "founders": 35821428634.99786
+  },
+  {
+   "slug": "disney",
+   "rank": 14,
+   "others": 465506420311.7001,
+   "equity": 465506420311.7001,
+   "founders": 0.0
+  },
+  {
+   "slug": "palo-alto-networks",
+   "rank": 15,
+   "others": 409705215643.39966,
+   "equity": 411279960021.97266,
+   "founders": 1574744378.572998
+  },
+  {
+   "slug": "home-depot",
+   "rank": 16,
+   "others": 331686080812.3932,
+   "equity": 331686080812.3932,
+   "founders": 0.0
+  },
+  {
+   "slug": "bytedance",
+   "rank": 17,
+   "others": 316000000000.0,
+   "equity": 400000000000,
+   "founders": 84000000000.0
+  },
+  {
+   "slug": "intel",
+   "rank": 18,
+   "others": 303327048377.9907,
+   "equity": 303327048377.9907,
+   "founders": 0.0
+  },
+  {
+   "slug": "netflix",
+   "rank": 19,
+   "others": 267945786003.01852,
+   "equity": 269333900939.9554,
+   "founders": 1388114936.9368896
+  },
+  {
+   "slug": "crowdstrike",
+   "rank": 20,
+   "others": 265694339196.37195,
+   "equity": 267584095809.06873,
+   "founders": 1889756612.6967773
+  },
+  {
+   "slug": "arista",
+   "rank": 21,
+   "others": 254369688081.1543,
+   "equity": 296318375168.58453,
+   "founders": 41948687087.43024
+  },
+  {
+   "slug": "oracle",
+   "rank": 22,
+   "others": 237825008039.73618,
+   "equity": 376859220754.2496,
+   "founders": 139034212714.5134
+  },
+  {
+   "slug": "shopify",
+   "rank": 23,
+   "others": 217334670214.09607,
+   "equity": 231561104006.95648,
+   "founders": 14226433792.860413
+  },
+  {
+   "slug": "databricks",
+   "rank": 24,
+   "others": 161500000000.0,
+   "equity": 190000000000,
+   "founders": 28500000000.000004
+  },
+  {
+   "slug": "charles-schwab",
+   "rank": 25,
+   "others": 155945033089.00003,
+   "equity": 164902777715.90726,
+   "founders": 8957744626.90722
+  },
+  {
+   "slug": "applovin",
+   "rank": 26,
+   "others": 152185895318.61987,
+   "equity": 167532967277.771,
+   "founders": 15347071959.151123
+  },
+  {
+   "slug": "cloudflare",
+   "rank": 27,
+   "others": 129270867979.57077,
+   "equity": 142253058666.996,
+   "founders": 12982190687.425232
+  },
+  {
+   "slug": "uber",
+   "rank": 28,
+   "others": 125923850238.07297,
+   "equity": 125923850238.07297,
+   "founders": 0.0
+  },
+  {
+   "slug": "fortinet",
+   "rank": 29,
+   "others": 125557660682.78497,
+   "equity": 148514226597.30878,
+   "founders": 22956565914.523804
+  },
+  {
+   "slug": "dell",
+   "rank": 30,
+   "others": 121734002944.84296,
+   "equity": 230526066587.88647,
+   "founders": 108792063643.04352
+  },
+  {
+   "slug": "salesforce",
+   "rank": 31,
+   "others": 121256078971.21964,
+   "equity": 124709318542.48047,
+   "founders": 3453239571.2608337
+  },
+  {
+   "slug": "stripe",
+   "rank": 32,
+   "others": 120840000000.0,
+   "equity": 159000000000,
+   "founders": 38160000000.0
+  },
+  {
+   "slug": "regeneron",
+   "rank": 33,
+   "others": 106178403982.49341,
+   "equity": 108569563509.323,
+   "founders": 2391159526.82959
+  },
+  {
+   "slug": "snowflake",
+   "rank": 34,
+   "others": 106138964478.43506,
+   "equity": 106307894348.14453,
+   "founders": 168929869.70947266
+  },
+  {
+   "slug": "airbnb",
+   "rank": 35,
+   "others": 81705401488.01282,
+   "equity": 110170541496.35974,
+   "founders": 28465140008.34692
+  },
+  {
+   "slug": "adobe",
+   "rank": 36,
+   "others": 81459561187.74414,
+   "equity": 81459561187.74414,
+   "founders": 0.0
+  },
+  {
+   "slug": "doordash",
+   "rank": 37,
+   "others": 74525342681.71552,
+   "equity": 77316040942.94699,
+   "founders": 2790698261.231476
+  },
+  {
+   "slug": "fedex",
+   "rank": 38,
+   "others": 72953098459.5,
+   "equity": 72953098459.5,
+   "founders": 0.0
+  },
+  {
+   "slug": "mercadolibre",
+   "rank": 39,
+   "others": 72124971948.8833,
+   "equity": 77555970175.02979,
+   "founders": 5430998226.146484
+  },
+  {
+   "slug": "intuit",
+   "rank": 40,
+   "others": 71787613044.83896,
+   "equity": 75088507116.8518,
+   "founders": 3300894072.012848
+  },
+  {
+   "slug": "datadog",
+   "rank": 41,
+   "others": 67701309866.35643,
+   "equity": 71064004793.43864,
+   "founders": 3362694927.0822144
+  },
+  {
+   "slug": "robinhood",
+   "rank": 42,
+   "others": 60814005211.364716,
+   "equity": 69013650919.66374,
+   "founders": 8199645708.2990265
+  },
+  {
+   "slug": "roblox",
+   "rank": 43,
+   "others": 51882611990.90259,
+   "equity": 55546513375.11676,
+   "founders": 3663901384.2141724
+  },
+  {
+   "slug": "nike",
+   "rank": 44,
+   "others": 48086469641.72349,
+   "equity": 49445932277.25085,
+   "founders": 1359462635.527359
+  },
+  {
+   "slug": "block",
+   "rank": 45,
+   "others": 41335966343.81536,
+   "equity": 44946209777.57263,
+   "founders": 3610243433.757271
+  },
+  {
+   "slug": "workday",
+   "rank": 46,
+   "others": 32576027406.826126,
+   "equity": 39755518402.09961,
+   "founders": 7179490995.273483
+  },
+  {
+   "slug": "cerebras",
+   "rank": 47,
+   "others": 29030784393.389587,
+   "equity": 31908771133.57007,
+   "founders": 2877986740.180481
+  },
+  {
+   "slug": "coinbase",
+   "rank": 48,
+   "others": 24062556764.12561,
+   "equity": 26931735202.15753,
+   "founders": 2869178438.0319214
+  },
+  {
+   "slug": "zoom",
+   "rank": 49,
+   "others": 23782798208.085472,
+   "equity": 25608212986.075058,
+   "founders": 1825414777.9895859
+  },
+  {
+   "slug": "atlassian",
+   "rank": 50,
+   "others": 20189493744.37268,
+   "equity": 32408438849.693726,
+   "founders": 12218945105.321045
+  },
+  {
+   "slug": "figma",
+   "rank": 51,
+   "others": 6825061337.147161,
+   "equity": 7568513398.5384865,
+   "founders": 743452061.391326
+  }
+ ]
+}
