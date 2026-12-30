@@ -1,12 +1,12 @@
 {
- "as_of": "2026-12-28",
- "generated_at": "2026-12-29T04:19:03+00:00",
+ "as_of": "2026-12-29",
+ "generated_at": "2026-12-30T02:53:39+00:00",
  "methodology_version": "1.0",
  "totals": {
   "count": 51,
-  "others_value_usd": 30614009398181.43,
-  "equity_value_usd": 33343876456594.145,
-  "founders_value_usd": 2729867058412.714
+  "others_value_usd": 30496777375699.848,
+  "equity_value_usd": 33212496849765.062,
+  "founders_value_usd": 2715719474065.2144
  },
  "entries": [
   {
@@ -36,14 +36,14 @@
     "title": "Apple: company history (founders)",
     "url": "https://en.wikipedia.org/wiki/Apple_Inc."
    },
-   "equity_value_usd": 4995583026235.84,
+   "equity_value_usd": 4990351210102.6,
    "founders_value_usd": 0.0,
    "classes": [
     {
      "key": "common",
      "label": "Common stock",
-     "price": 343.760009765625,
-     "price_date": "2026-12-28",
+     "price": 343.3999938964844,
+     "price_date": "2026-12-29",
      "ticker": "AAPL",
      "currency": "USD",
      "source": {
@@ -58,21 +58,21 @@
      },
      "shares_method": "xbrl",
      "shares_adjustment": null,
-     "value_usd": 4995583026235.84
+     "value_usd": 4990351210102.6
     }
    ],
    "holdings": [],
-   "price_date": "2026-12-28",
+   "price_date": "2026-12-29",
    "flags": [
     {
      "level": "warning",
      "text": "No founder holdings on record: treated as 0%"
     }
    ],
-   "others_value_usd": 4995583026235.84,
+   "others_value_usd": 4990351210102.6,
    "founders_pct": 0.0,
    "others_pct": 1.0,
-   "change_1d_usd": -27756520838.439453,
+   "change_1d_usd": -5231816133.240234,
    "rank": 1
   },
   {
@@ -98,14 +98,14 @@
     "title": "Microsoft: company history (founders)",
     "url": "https://en.wikipedia.org/wiki/Microsoft"
    },
-   "equity_value_usd": 3443749281185.5703,
-   "founders_value_usd": 47760914415.33417,
+   "equity_value_usd": 3429713664700.1436,
+   "founders_value_usd": 47566256261.38861,
    "classes": [
     {
      "key": "common",
      "label": "Common stock",
-     "price": 463.7300109863281,
-     "price_date": "2026-12-28",
+     "price": 461.8399963378906,
+     "price_date": "2026-12-29",
      "ticker": "MSFT",
      "currency": "USD",
      "source": {
@@ -120,7 +120,7 @@
      },
      "shares_method": "xbrl",
      "shares_adjustment": null,
-     "value_usd": 3443749281185.5703
+     "value_usd": 3429713664700.1436
     }
    ],
    "holdings": [
@@ -153,20 +153,20 @@
      "note": "",
      "estimate": false,
      "class_label": "Common stock",
-     "value_usd": 47760914415.33417
+     "value_usd": 47566256261.38861
     }
    ],
-   "price_date": "2026-12-28",
+   "price_date": "2026-12-29",
    "flags": [
     {
      "level": "warning",
      "text": "Bill Gates's holdings were last reported 2017-06-30"
     }
    ],
-   "others_value_usd": 3395988366770.2363,
+   "others_value_usd": 3382147408438.755,
    "founders_pct": 0.013868870964639925,
-   "others_pct": 0.9861311290353602,
-   "change_1d_usd": -21237239994.92383,
+   "others_pct": 0.98613112903536,
+   "change_1d_usd": -13840958331.481445,
    "rank": 2
   },
   {
@@ -196,14 +196,14 @@
     "title": "NVIDIA: company history (founders)",
     "url": "https://en.wikipedia.org/wiki/Nvidia"
    },
-   "equity_value_usd": 3404400146484.375,
-   "founders_value_usd": 114906707136.75058,
+   "equity_value_usd": 3362640014648.4375,
+   "founders_value_usd": 113497202074.95006,
    "classes": [
     {
      "key": "common",
      "label": "Common stock",
-     "price": 141.85000610351562,
-     "price_date": "2026-12-28",
+     "price": 140.11000061035156,
+     "price_date": "2026-12-29",
      "ticker": "NVDA",
      "currency": "USD",
      "source": {
@@ -218,7 +218,7 @@
      },
      "shares_method": "xbrl",
      "shares_adjustment": null,
-     "value_usd": 3404400146484.375
+     "value_usd": 3362640014648.4375
     }
    ],
    "holdings": [
@@ -279,15 +279,15 @@
      "note": "870,604,104 beneficially owned less 58,683,830 held by The Jen-Hsun & Lori Huang Foundation (charitable). Includes the Huang Trust, two irrevocable trusts and four TARG LLCs. Rolled forward from 2026-03-31 with 5 later Form 4 transactions (-1,862,451 shares).",
      "estimate": false,
      "class_label": "Common stock",
-     "value_usd": 114906707136.75058
+     "value_usd": 113497202074.95006
     }
    ],
-   "price_date": "2026-12-28",
+   "price_date": "2026-12-29",
    "flags": [],
-   "others_value_usd": 3289493439347.6245,
+   "others_value_usd": 3249142812573.4873,
    "founders_pct": 0.03375240929166667,
    "others_pct": 0.9662475907083333,
-   "change_1d_usd": 596225313.3706055,
+   "change_1d_usd": -40350626774.13721,
    "rank": 3
   },
   {
@@ -313,14 +313,14 @@
     "title": "Alphabet 10-K, \"Our founders\" / Google company history",
     "url": "https://about.google/company-info/our-story/"
    },
-   "equity_value_usd": 3542679519073.4863,
-   "founders_value_usd": 430527699545.0393,
+   "equity_value_usd": 3489351418029.785,
+   "founders_value_usd": 424084139710.7862,
    "classes": [
     {
      "key": "class_a",
      "label": "Class A common stock (1 vote)",
-     "price": 290.1600036621094,
-     "price_date": "2026-12-28",
+     "price": 285.54998779296875,
+     "price_date": "2026-12-29",
      "ticker": "GOOGL",
      "currency": "USD",
      "source": {
@@ -335,13 +335,13 @@
      },
      "shares_method": "xbrl",
      "shares_adjustment": null,
-     "value_usd": 1708462101562.5
+     "value_usd": 1681318328125.0
     },
     {
      "key": "class_b",
      "label": "Class B common stock (10 votes, converts 1:1 to Class A)",
-     "price": 290.1600036621094,
-     "price_date": "2026-12-28",
+     "price": 285.54998779296875,
+     "price_date": "2026-12-29",
      "ticker": null,
      "currency": "USD",
      "source": {
@@ -357,13 +357,13 @@
      },
      "shares_method": "xbrl",
      "shares_adjustment": null,
-     "value_usd": 239962323028.56445
+     "value_usd": 236149839904.78516
     },
     {
      "key": "class_c",
      "label": "Class C capital stock (no votes)",
-     "price": 285.760009765625,
-     "price_date": "2026-12-28",
+     "price": 281.75,
+     "price_date": "2026-12-29",
      "ticker": "GOOG",
      "currency": "USD",
      "source": {
@@ -378,7 +378,7 @@
      },
      "shares_method": "xbrl",
      "shares_adjustment": null,
-     "value_usd": 1594255094482.4219
+     "value_usd": 1571883250000.0
     }
    ],
    "holdings": [
@@ -396,7 +396,7 @@
      "note": "Larry Page stopped filing Forms 4 in 2022; his Forms 4 only ever covered directly held shares.",
      "estimate": false,
      "class_label": "Class B common stock (10 votes, converts 1:1 to Class A)",
-     "value_usd": 112887086010.3479
+     "value_usd": 111093553988.84033
     },
     {
      "founder": "Larry Page",
@@ -412,7 +412,7 @@
      "note": "Class C shares are non-voting and not in the proxy table. Class C was issued 1:1 on Class B in 2014 and Page's reported Class B and Class C holdings have stayed within 1% of each other (e.g. 19.45M vs 19.51M in April 2022), so Class C is estimated equal to his Class B.",
      "estimate": true,
      "class_label": "Class C capital stock (no votes)",
-     "value_usd": 111175263280.92773
+     "value_usd": 109615164330.0
     },
     {
      "founder": "Sergey Brin",
@@ -436,7 +436,7 @@
      "note": "",
      "estimate": false,
      "class_label": "Class A common stock (1 vote)",
-     "value_usd": 10872005.177215576
+     "value_usd": 10699272.492614746
     },
     {
      "founder": "Sergey Brin",
@@ -474,7 +474,7 @@
      "note": "",
      "estimate": false,
      "class_label": "Class B common stock (10 votes, converts 1:1 to Class A)",
-     "value_usd": 103837575235.81403
+     "value_usd": 102187820398.45325
     },
     {
      "founder": "Sergey Brin",
@@ -512,20 +512,20 @@
      "note": "",
      "estimate": false,
      "class_label": "Class C capital stock (no votes)",
-     "value_usd": 102616903012.77246
+     "value_usd": 101176901721.0
     }
    ],
-   "price_date": "2026-12-28",
+   "price_date": "2026-12-29",
    "flags": [
     {
      "level": "warning",
      "text": "Larry Page's Class C capital stock (no votes) holding is an estimate: Class C shares are non-voting and not in the proxy table. Class C was issued 1:1 on Class B in 2014 and Page's reported Class B and Class C holdings have stayed within 1% of each other (e.g. 19.45M vs 19.51M in April 2022), so Class C is estimated equal to his Class B."
     }
    ],
-   "others_value_usd": 3112151819528.4473,
-   "founders_pct": 0.12152600799115885,
-   "others_pct": 0.8784739920088412,
-   "change_1d_usd": -33030258568.930176,
+   "others_value_usd": 3065267278318.999,
+   "founders_pct": 0.1215366665333581,
+   "others_pct": 0.878463333466642,
+   "change_1d_usd": -46884541209.44824,
    "rank": 4
   },
   {
@@ -547,14 +547,14 @@
     "title": "Amazon 10-K, Item 10 / executive officer biographies",
     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001018724&type=10-K"
    },
-   "equity_value_usd": 2963232513773.662,
-   "founders_value_usd": 242152493370.5479,
+   "equity_value_usd": 2962691658863.886,
+   "founders_value_usd": 242108295230.73096,
    "classes": [
     {
      "key": "common",
      "label": "Common stock",
-     "price": 274.0400085449219,
-     "price_date": "2026-12-28",
+     "price": 273.989990234375,
+     "price_date": "2026-12-29",
      "ticker": "AMZN",
      "currency": "USD",
      "source": {
@@ -569,7 +569,7 @@
      },
      "shares_method": "xbrl",
      "shares_adjustment": null,
-     "value_usd": 2963232513773.662
+     "value_usd": 2962691658863.886
     }
    ],
    "holdings": [
@@ -602,15 +602,15 @@
      "note": "",
      "estimate": false,
      "class_label": "Common stock",
-     "value_usd": 242152493370.5479
+     "value_usd": 242108295230.73096
     }
    ],
-   "price_date": "2026-12-28",
+   "price_date": "2026-12-29",
    "flags": [],
-   "others_value_usd": 2721080020403.1143,
+   "others_value_usd": 2720583363633.1553,
    "founders_pct": 0.08171903225446453,
    "others_pct": 0.9182809677455355,
-   "change_1d_usd": -1687845154.7714844,
+   "change_1d_usd": -496656769.9589844,
    "rank": 5
   },
   {
@@ -648,14 +648,14 @@
     "title": "Meta company history (\"Our history\")",
     "url": "https://about.meta.com/company-info/"
    },
-   "equity_value_usd": 1863781022529.89,
-   "founders_value_usd": 248711966173.59583,
+   "equity_value_usd": 1845785140276.1802,
+   "founders_value_usd": 246310508489.3271,
    "classes": [
     {
      "key": "class_a",
      "label": "Class A common stock",
-     "price": 729.1099853515625,
-     "price_date": "2026-12-28",
+     "price": 722.0700073242188,
+     "price_date": "2026-12-29",
      "ticker": "META",
      "currency": "USD",
      "source": {
@@ -670,13 +670,13 @@
      },
      "shares_method": "xbrl",
      "shares_adjustment": null,
-     "value_usd": 1614593915064.81
+     "value_usd": 1599004078258.97
     },
     {
      "key": "class_b",
      "label": "Class B common stock (10 votes, converts 1:1 to Class A)",
-     "price": 729.1099853515625,
-     "price_date": "2026-12-28",
+     "price": 722.0700073242188,
+     "price_date": "2026-12-29",
      "ticker": null,
      "currency": "USD",
      "source": {
@@ -692,7 +692,7 @@
      },
      "shares_method": "xbrl",
      "shares_adjustment": null,
-     "value_usd": 249187107465.07983
+     "value_usd": 246781062017.21008
     }
    ],
    "holdings": [
@@ -802,20 +802,20 @@
      "note": "",
      "estimate": false,
      "class_label": "Class B common stock (10 votes, converts 1:1 to Class A)",
-     "value_usd": 248711966173.59583
+     "value_usd": 246310508489.3271
     }
    ],
-   "price_date": "2026-12-28",
+   "price_date": "2026-12-29",
    "flags": [
     {
      "level": "warning",
      "text": "Mark Zuckerberg (Class A common stock): 103,000 shares in older holdings were not re-reported recently and are not counted; check the latest proxy statement."
     }
    ],
-   "others_value_usd": 1615069056356.294,
+   "others_value_usd": 1599474631786.853,
    "founders_pct": 0.1334448431264715,
    "others_pct": 0.8665551568735285,
-   "change_1d_usd": -17233729927.41211,
+   "change_1d_usd": -15594424569.440918,
    "rank": 6
   },
   {
@@ -837,14 +837,14 @@
     "title": "SpaceX: company history (founders)",
     "url": "https://en.wikipedia.org/wiki/SpaceX"
    },
-   "equity_value_usd": 2097866927707.6768,
-   "founders_value_usd": 734732734584.3442,
+   "equity_value_usd": 2098274343040.5,
+   "founders_value_usd": 734875423035.0,
    "classes": [
     {
      "key": "class_a",
      "label": "Class A common stock",
-     "price": 154.47000122070312,
-     "price_date": "2026-12-28",
+     "price": 154.5,
+     "price_date": "2026-12-29",
      "ticker": "SPCX",
      "currency": "USD",
      "source": {
@@ -859,13 +859,13 @@
      },
      "shares_method": "xbrl",
      "shares_adjustment": null,
-     "value_usd": 1273843232011.0386
+     "value_usd": 1274090618181.0
     },
     {
      "key": "class_b",
      "label": "Class B common stock (super-voting, converts 1:1 to Class A)",
-     "price": 154.47000122070312,
-     "price_date": "2026-12-28",
+     "price": 154.5,
+     "price_date": "2026-12-29",
      "ticker": null,
      "currency": "USD",
      "source": {
@@ -881,7 +881,7 @@
      },
      "shares_method": "xbrl",
      "shares_adjustment": null,
-     "value_usd": 824023695696.6383
+     "value_usd": 824183724859.5
     }
    ],
    "holdings": [
@@ -914,7 +914,7 @@
      "note": "",
      "estimate": false,
      "class_label": "Class A common stock",
-     "value_usd": 129676707171.57349
+     "value_usd": 129701890980.0
     },
     {
      "founder": "Elon Musk",
@@ -952,15 +952,15 @@
      "note": "",
      "estimate": false,
      "class_label": "Class B common stock (super-voting, converts 1:1 to Class A)",
-     "value_usd": 605056027412.7708
+     "value_usd": 605173532055.0
     }
    ],
-   "price_date": "2026-12-28",
+   "price_date": "2026-12-29",
    "flags": [],
-   "others_value_usd": 1363134193123.3325,
-   "founders_pct": 0.3502284748762311,
+   "others_value_usd": 1363398920005.5,
+   "founders_pct": 0.35022847487623104,
    "others_pct": 0.6497715251237689,
-   "change_1d_usd": -6000655532.503906,
+   "change_1d_usd": 264726882.16748047,
    "rank": 7
   },
   {
@@ -982,14 +982,14 @@
     "title": "Eli Lilly: company history (founders)",
     "url": "https://en.wikipedia.org/wiki/Eli_Lilly_and_Company"
    },
-   "equity_value_usd": 1266468581346.4768,
+   "equity_value_usd": 1270372696192.5347,
    "founders_value_usd": 0.0,
    "classes": [
     {
      "key": "common",
      "label": "Common stock",
-     "price": 1346.239990234375,
-     "price_date": "2026-12-28",
+     "price": 1350.3900146484375,
+     "price_date": "2026-12-29",
      "ticker": "LLY",
      "currency": "USD",
      "source": {
@@ -1004,21 +1004,21 @@
      },
      "shares_method": "xbrl",
      "shares_adjustment": null,
-     "value_usd": 1266468581346.4768
+     "value_usd": 1270372696192.5347
     }
    ],
    "holdings": [],
-   "price_date": "2026-12-28",
+   "price_date": "2026-12-29",
    "flags": [
     {
      "level": "warning",
      "text": "No founder holdings on record: treated as 0%"
     }
    ],
-   "others_value_usd": 1266468581346.4768,
+   "others_value_usd": 1270372696192.5347,
    "founders_pct": 0.0,
    "others_pct": 1.0,
-   "change_1d_usd": -3358524069.4123535,
+   "change_1d_usd": 3904114846.0578613,
    "rank": 8
   },
   {
@@ -1056,14 +1056,14 @@
     "title": "Tesla: company history (founders)",
     "url": "https://en.wikipedia.org/wiki/Tesla,_Inc."
    },
-   "equity_value_usd": 1361599440438.1968,
-   "founders_value_usd": 269919282308.27374,
+   "equity_value_usd": 1355988321035.0522,
+   "founders_value_usd": 268806951267.83545,
    "classes": [
     {
      "key": "common",
      "label": "Common stock",
-     "price": 385.8299865722656,
-     "price_date": "2026-12-28",
+     "price": 384.239990234375,
+     "price_date": "2026-12-29",
      "ticker": "TSLA",
      "currency": "USD",
      "source": {
@@ -1085,7 +1085,7 @@
        "url": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926116700/0001104659-26-116700-index.htm"
       }
      },
-     "value_usd": 1361599440438.1968
+     "value_usd": 1355988321035.0522
     }
    ],
    "holdings": [
@@ -1103,15 +1103,15 @@
      "note": "413,152,109 shares in the Elon Musk Revocable Trust plus 286,428,773 restricted shares issued on exercise of the 2018 CEO Performance Award (subject only to a service-based forfeiture condition). Excludes the 423,743,904 unearned 2025-award shares.",
      "estimate": false,
      "class_label": "Common stock",
-     "value_usd": 269919282308.27374
+     "value_usd": 268806951267.83545
     }
    ],
-   "price_date": "2026-12-28",
+   "price_date": "2026-12-29",
    "flags": [],
-   "others_value_usd": 1091680158129.9231,
+   "others_value_usd": 1087181369767.2168,
    "founders_pct": 0.19823692217544314,
    "others_pct": 0.8017630778245569,
-   "change_1d_usd": -21758347908.1958,
+   "change_1d_usd": -4498788362.706299,
    "rank": 9
   },
   {
@@ -1137,14 +1137,14 @@
     "title": "Walmart: company history (founders)",
     "url": "https://en.wikipedia.org/wiki/Walmart"
    },
-   "equity_value_usd": 984503376917.4915,
+   "equity_value_usd": 986720538822.8304,
    "founders_value_usd": 0.0,
    "classes": [
     {
      "key": "common",
      "label": "Common stock",
-     "price": 124.33000183105469,
-     "price_date": "2026-12-28",
+     "price": 124.61000061035156,
+     "price_date": "2026-12-29",
      "ticker": "WMT",
      "currency": "USD",
      "source": {
@@ -1159,21 +1159,21 @@
      },
      "shares_method": "xbrl",
      "shares_adjustment": null,
-     "value_usd": 984503376917.4915
+     "value_usd": 986720538822.8304
     }
    ],
    "holdings": [],
-   "price_date": "2026-12-28",
+   "price_date": "2026-12-29",
    "flags": [
     {
      "level": "warning",
      "text": "No founder holdings on record: treated as 0%"
     }
    ],
-   "others_value_usd": 984503376917.4915,
+   "others_value_usd": 986720538822.8304,
    "founders_pct": 0.0,
    "others_pct": 1.0,
-   "change_1d_usd": -3008996812.5128174,
+   "change_1d_usd": 2217161905.3389893,
    "rank": 10
   },
   {
@@ -1199,14 +1199,14 @@
     "title": "Cisco: company history (founders)",
     "url": "https://en.wikipedia.org/wiki/Cisco"
    },
-   "equity_value_usd": 521191637893.40295,
+   "equity_value_usd": 532033370399.40295,
    "founders_value_usd": 0.0,
    "classes": [
     {
      "key": "common",
      "label": "Common stock",
-     "price": 132.1999969482422,
-     "price_date": "2026-12-28",
+     "price": 134.9499969482422,
+     "price_date": "2026-12-29",
      "ticker": "CSCO",
      "currency": "USD",
      "source": {
@@ -1221,21 +1221,21 @@
      },
      "shares_method": "xbrl",
      "shares_adjustment": null,
-     "value_usd": 521191637893.40295
+     "value_usd": 532033370399.40295
     }
    ],
    "holdings": [],
-   "price_date": "2026-12-28",
+   "price_date": "2026-12-29",
    "flags": [
     {
      "level": "warning",
      "text": "No founder holdings on record: treated as 0%"
     }
    ],
-   "others_value_usd": 521191637893.40295,
+   "others_value_usd": 532033370399.40295,
    "founders_pct": 0.0,
    "others_pct": 1.0,
-   "change_1d_usd": -4060716816.9611816,
+   "change_1d_usd": 10841732506.0,
    "rank": 11
   },
   {
@@ -1261,14 +1261,14 @@
     "title": "Costco: company history (founders)",
     "url": "https://en.wikipedia.org/wiki/Costco"
    },
-   "equity_value_usd": 467328699865.12646,
+   "equity_value_usd": 468992849500.12646,
    "founders_value_usd": 0.0,
    "classes": [
     {
      "key": "common",
      "label": "Common stock",
-     "price": 1053.0799560546875,
-     "price_date": "2026-12-28",
+     "price": 1056.8299560546875,
+     "price_date": "2026-12-29",
      "ticker": "COST",
      "currency": "USD",
      "source": {
@@ -1283,21 +1283,21 @@
      },
      "shares_method": "xbrl",
      "shares_adjustment": null,
-     "value_usd": 467328699865.12646
+     "value_usd": 468992849500.12646
     }
    ],
    "holdings": [],
-   "price_date": "2026-12-28",
+   "price_date": "2026-12-29",
    "flags": [
     {
      "level": "warning",
      "text": "No founder holdings on record: treated as 0%"
     }
    ],
-   "others_value_usd": 467328699865.12646,
+   "others_value_usd": 468992849500.12646,
    "founders_pct": 0.0,
    "others_pct": 1.0,
-   "change_1d_usd": 563546505.628418,
+   "change_1d_usd": 1664149635.0,
    "rank": 12
   },
   {
@@ -1335,14 +1335,14 @@
     "title": "Palantir Technologies: company history (founders)",
     "url": "https://en.wikipedia.org/wiki/Palantir_Technologies"
    },
-   "equity_value_usd": 498124431113.00574,
-   "founders_value_usd": 35590833984.99573,
+   "equity_value_usd": 502242932663.1658,
+   "founders_value_usd": 35885099625.834045,
    "classes": [
     {
      "key": "class_a",
      "label": "Class A common stock",
-     "price": 206.82000732421875,
-     "price_date": "2026-12-28",
+     "price": 208.52999877929688,
+     "price_date": "2026-12-29",
      "ticker": "PLTR",
      "currency": "USD",
      "source": {
@@ -1357,13 +1357,13 @@
      },
      "shares_method": "xbrl",
      "shares_adjustment": null,
-     "value_usd": 477072815520.4345
+     "value_usd": 481017261942.9276
     },
     {
      "key": "class_b",
      "label": "Class B common stock (super-voting, converts 1:1 to Class A)",
-     "price": 206.82000732421875,
-     "price_date": "2026-12-28",
+     "price": 208.52999877929688,
+     "price_date": "2026-12-29",
      "ticker": null,
      "currency": "USD",
      "source": {
@@ -1379,7 +1379,7 @@
      },
      "shares_method": "xbrl",
      "shares_adjustment": null,
-     "value_usd": 21051615592.571228
+     "value_usd": 21225670720.23813
     }
    ],
    "holdings": [
@@ -1426,7 +1426,7 @@
      "note": "Held by PLTR Holdings LLC, STS Holdings II LLC, Rivendell 7 LLC and Rivendell 25 LLC. Rolled forward from 2026-04-06 with 3 later Form 4 transactions (+850,100 shares).",
      "estimate": false,
      "class_label": "Class A common stock",
-     "value_usd": 14419833404.57666
+     "value_usd": 14539056840.570557
     },
     {
      "founder": "Peter Thiel",
@@ -1442,7 +1442,7 @@
      "note": "STS Holdings II LLC and Rivendell 25 LLC. Excludes 335,000 Class F shares (votes only).",
      "estimate": false,
      "class_label": "Class B common stock (super-voting, converts 1:1 to Class A)",
-     "value_usd": 6024345001.423096
+     "value_usd": 6074154391.762817
     },
     {
      "founder": "Alex Karp",
@@ -1816,7 +1816,7 @@
      "note": "Rolled forward from 2026-04-06 with 50 later Form 4 transactions (+0 shares).",
      "estimate": false,
      "class_label": "Class A common stock",
-     "value_usd": 1330319646.6712646
+     "value_usd": 1341318752.8881226
     },
     {
      "founder": "Alex Karp",
@@ -1931,7 +1931,7 @@
      "note": "Excludes 34,500,000 options, 975,000 RSUs and 335,000 Class F shares (votes only). Rolled forward from 2026-04-06 with 13 later Form 4 transactions (+1,483,083 shares).",
      "estimate": false,
      "class_label": "Class B common stock (super-voting, converts 1:1 to Class A)",
-     "value_usd": 10944103225.888916
+     "value_usd": 11034589263.68518
     },
     {
      "founder": "Stephen Cohen",
@@ -1997,7 +1997,7 @@
      "note": "Rolled forward from 2026-04-06 with 6 later Form 4 transactions (+0 shares).",
      "estimate": false,
      "class_label": "Class A common stock",
-     "value_usd": 122437.4443359375
+     "value_usd": 123449.75927734375
     },
     {
      "founder": "Stephen Cohen",
@@ -2035,20 +2035,20 @@
      "note": "Excludes 21,841,568 options, 675,000 RSUs and 335,000 Class F shares (votes only). Rolled forward from 2026-04-06 with 2 later Form 4 transactions (+355,066 shares).",
      "estimate": false,
      "class_label": "Class B common stock (super-voting, converts 1:1 to Class A)",
-     "value_usd": 2872110268.991455
+     "value_usd": 2895856927.168091
     }
    ],
-   "price_date": "2026-12-28",
+   "price_date": "2026-12-29",
    "flags": [
     {
      "level": "warning",
      "text": "Joe Lonsdale: no ownership filings found and no baseline"
     }
    ],
-   "others_value_usd": 462533597128.01,
+   "others_value_usd": 466357833037.3317,
    "founders_pct": 0.07144968558452718,
    "others_pct": 0.9285503144154729,
-   "change_1d_usd": -2996776444.995056,
+   "change_1d_usd": 3824235909.3217163,
    "rank": 13
   },
   {
@@ -2074,14 +2074,14 @@
     "title": "The Walt Disney Company: company history (founders)",
     "url": "https://en.wikipedia.org/wiki/The_Walt_Disney_Company"
    },
-   "equity_value_usd": 462192838585.78577,
+   "equity_value_usd": 462876040028.0,
    "founders_value_usd": 0.0,
    "classes": [
     {
      "key": "common",
      "label": "Common stock",
-     "price": 135.3000030517578,
-     "price_date": "2026-12-28",
+     "price": 135.5,
+     "price_date": "2026-12-29",
      "ticker": "DIS",
      "currency": "USD",
      "source": {
@@ -2096,21 +2096,21 @@
      },
      "shares_method": "xbrl",
      "shares_adjustment": null,
-     "value_usd": 462192838585.78577
+     "value_usd": 462876040028.0
     }
    ],
    "holdings": [],
-   "price_date": "2026-12-28",
+   "price_date": "2026-12-29",
    "flags": [
     {
      "level": "warning",
      "text": "No founder holdings on record: treated as 0%"
     }
    ],
-   "others_value_usd": 462192838585.78577,
+   "others_value_usd": 462876040028.0,
    "founders_pct": 0.0,
    "others_pct": 1.0,
-   "change_1d_usd": -3313581725.9143066,
+   "change_1d_usd": 683201442.2142334,
    "rank": 14
   },
   {
@@ -2132,14 +2132,14 @@
     "title": "Palo Alto Networks: company history (founders)",
     "url": "https://en.wikipedia.org/wiki/Palo_Alto_Networks"
    },
-   "equity_value_usd": 410590297973.6328,
-   "founders_value_usd": 1572103740.7124023,
+   "equity_value_usd": 416829902984.61914,
+   "founders_value_usd": 1595994481.4989014,
    "classes": [
     {
      "key": "common",
      "label": "Common stock",
-     "price": 500.1099853515625,
-     "price_date": "2026-12-28",
+     "price": 507.7099914550781,
+     "price_date": "2026-12-29",
      "ticker": "PANW",
      "currency": "USD",
      "source": {
@@ -2154,7 +2154,7 @@
      },
      "shares_method": "xbrl",
      "shares_adjustment": null,
-     "value_usd": 410590297973.6328
+     "value_usd": 416829902984.61914
     }
    ],
    "holdings": [
@@ -2222,20 +2222,20 @@
      "note": "1,172,207 shares in older holdings were not re-reported recently and are not counted; check the latest proxy statement.",
      "estimate": false,
      "class_label": "Common stock",
-     "value_usd": 1572103740.7124023
+     "value_usd": 1595994481.4989014
     }
    ],
-   "price_date": "2026-12-28",
+   "price_date": "2026-12-29",
    "flags": [
     {
      "level": "warning",
      "text": "Nir Zuk (Common stock): 1,172,207 shares in older holdings were not re-reported recently and are not counted; check the latest proxy statement."
     }
    ],
-   "others_value_usd": 409018194232.9204,
+   "others_value_usd": 415233908503.12024,
    "founders_pct": 0.0038288867235079173,
    "others_pct": 0.9961711132764921,
-   "change_1d_usd": -687021410.479248,
+   "change_1d_usd": 6215714270.199829,
    "rank": 15
   },
   {
@@ -2269,14 +2269,14 @@
     "title": "The Home Depot: company history (founders)",
     "url": "https://en.wikipedia.org/wiki/The_Home_Depot"
    },
-   "equity_value_usd": 330837900312.03644,
+   "equity_value_usd": 329650453701.9437,
    "founders_value_usd": 0.0,
    "classes": [
     {
      "key": "common",
      "label": "Common stock",
-     "price": 331.54998779296875,
-     "price_date": "2026-12-28",
+     "price": 330.3599853515625,
+     "price_date": "2026-12-29",
      "ticker": "HD",
      "currency": "USD",
      "source": {
@@ -2291,21 +2291,21 @@
      },
      "shares_method": "xbrl",
      "shares_adjustment": null,
-     "value_usd": 330837900312.03644
+     "value_usd": 329650453701.9437
     }
    ],
    "holdings": [],
-   "price_date": "2026-12-28",
+   "price_date": "2026-12-29",
    "flags": [
     {
      "level": "warning",
      "text": "No founder holdings on record: treated as 0%"
     }
    ],
-   "others_value_usd": 330837900312.03644,
+   "others_value_usd": 329650453701.9437,
    "founders_pct": 0.0,
    "others_pct": 1.0,
-   "change_1d_usd": -848180500.3567505,
+   "change_1d_usd": -1187446610.0927124,
    "rank": 16
   },
   {
@@ -2406,14 +2406,14 @@
     "title": "Intel: company history (founders)",
     "url": "https://en.wikipedia.org/wiki/Intel"
    },
-   "equity_value_usd": 310608592700.95825,
+   "equity_value_usd": 305612500000.0,
    "founders_value_usd": 0.0,
    "classes": [
     {
      "key": "common",
      "label": "Common stock",
-     "price": 58.439998626708984,
-     "price_date": "2026-12-28",
+     "price": 57.5,
+     "price_date": "2026-12-29",
      "ticker": "INTC",
      "currency": "USD",
      "source": {
@@ -2428,21 +2428,21 @@
      },
      "shares_method": "xbrl",
      "shares_adjustment": null,
-     "value_usd": 310608592700.95825
+     "value_usd": 305612500000.0
     }
    ],
    "holdings": [],
-   "price_date": "2026-12-28",
+   "price_date": "2026-12-29",
    "flags": [
     {
      "level": "warning",
      "text": "No founder holdings on record: treated as 0%"
     }
    ],
-   "others_value_usd": 310608592700.95825,
+   "others_value_usd": 305612500000.0,
    "founders_pct": 0.0,
    "others_pct": 1.0,
-   "change_1d_usd": 7281544322.967529,
+   "change_1d_usd": -4996092700.958252,
    "rank": 18
   },
   {
@@ -2472,14 +2472,14 @@
     "title": "CrowdStrike: company history (founders)",
     "url": "https://en.wikipedia.org/wiki/CrowdStrike"
    },
-   "equity_value_usd": 267213064706.8276,
-   "founders_value_usd": 1881950683.2996826,
+   "equity_value_usd": 271180867602.93958,
+   "founders_value_usd": 1909895459.8012695,
    "classes": [
     {
      "key": "common",
      "label": "Class A common stock",
-     "price": 259.2799987792969,
-     "price_date": "2026-12-28",
+     "price": 263.1300048828125,
+     "price_date": "2026-12-29",
      "ticker": "CRWD",
      "currency": "USD",
      "source": {
@@ -2494,7 +2494,7 @@
      },
      "shares_method": "xbrl",
      "shares_adjustment": null,
-     "value_usd": 267213064706.8276
+     "value_usd": 271180867602.93958
     }
    ],
    "holdings": [
@@ -2527,20 +2527,20 @@
      "note": "",
      "estimate": false,
      "class_label": "Class A common stock",
-     "value_usd": 1881950683.2996826
+     "value_usd": 1909895459.8012695
     }
    ],
-   "price_date": "2026-12-28",
+   "price_date": "2026-12-29",
    "flags": [
     {
      "level": "warning",
      "text": "Security titles not matched to a share class (ignored): Class B common stock"
     }
    ],
-   "others_value_usd": 265331114023.52792,
+   "others_value_usd": 269270972143.1383,
    "founders_pct": 0.007042884244318151,
    "others_pct": 0.9929571157556818,
-   "change_1d_usd": -363225172.84402466,
+   "change_1d_usd": 3939858119.610382,
    "rank": 19
   },
   {
@@ -2566,14 +2566,14 @@
     "title": "Netflix: company history (founders)",
     "url": "https://en.wikipedia.org/wiki/Netflix"
    },
-   "equity_value_usd": 265268647068.0439,
-   "founders_value_usd": 1367163101.3070374,
+   "equity_value_usd": 258821716653.48514,
+   "founders_value_usd": 1333936387.64563,
    "classes": [
     {
      "key": "common",
      "label": "Common stock",
-     "price": 64.5999984741211,
-     "price_date": "2026-12-28",
+     "price": 63.029998779296875,
+     "price_date": "2026-12-29",
      "ticker": "NFLX",
      "currency": "USD",
      "source": {
@@ -2588,7 +2588,7 @@
      },
      "shares_method": "xbrl",
      "shares_adjustment": null,
-     "value_usd": 265268647068.0439
+     "value_usd": 258821716653.48514
     }
    ],
    "holdings": [
@@ -2621,15 +2621,15 @@
      "note": "",
      "estimate": false,
      "class_label": "Common stock",
-     "value_usd": 1367163101.3070374
+     "value_usd": 1333936387.64563
     }
    ],
-   "price_date": "2026-12-28",
+   "price_date": "2026-12-29",
    "flags": [],
-   "others_value_usd": 263901483966.73688,
-   "founders_pct": 0.0051538812310387636,
+   "others_value_usd": 257487780265.8395,
+   "founders_pct": 0.005153881231038763,
    "others_pct": 0.9948461187689612,
-   "change_1d_usd": -4044302036.2816467,
+   "change_1d_usd": -6413703700.897369,
    "rank": 20
   },
   {
@@ -2659,14 +2659,14 @@
     "title": "Arista Networks: company history (founders)",
     "url": "https://en.wikipedia.org/wiki/Arista_Networks"
    },
-   "equity_value_usd": 296507897085.62836,
-   "founders_value_usd": 41975516998.298096,
+   "equity_value_usd": 294018992943.4392,
+   "founders_value_usd": 41623172122.64905,
    "classes": [
     {
      "key": "common",
      "label": "Common stock",
-     "price": 234.69000244140625,
-     "price_date": "2026-12-28",
+     "price": 232.72000122070312,
+     "price_date": "2026-12-29",
      "ticker": "ANET",
      "currency": "USD",
      "source": {
@@ -2681,7 +2681,7 @@
      },
      "shares_method": "xbrl",
      "shares_adjustment": null,
-     "value_usd": 296507897085.62836
+     "value_usd": 294018992943.4392
     }
    ],
    "holdings": [
@@ -4044,15 +4044,15 @@
      "note": "Bechtolsheim Family Trust (183,228,048) plus 413,848 held directly; excludes 158,000 options. Rolled forward from 2026-04-02 with 191 later Form 4 transactions (-4,786,740 shares).",
      "estimate": false,
      "class_label": "Common stock",
-     "value_usd": 41975516998.298096
+     "value_usd": 41623172122.64905
     }
    ],
-   "price_date": "2026-12-28",
+   "price_date": "2026-12-29",
    "flags": [],
-   "others_value_usd": 254532380087.33026,
+   "others_value_usd": 252395820820.79016,
    "founders_pct": 0.14156626994044616,
    "others_pct": 0.8584337300595538,
-   "change_1d_usd": 162692006.17596436,
+   "change_1d_usd": -2136559266.5401,
    "rank": 21
   },
   {
@@ -4082,14 +4082,14 @@
     "title": "Oracle: company history (founders)",
     "url": "https://en.wikipedia.org/wiki/Oracle_Corporation"
    },
-   "equity_value_usd": 369544303495.7504,
-   "founders_value_usd": 136335529211.2366,
+   "equity_value_usd": 361852667926.58234,
+   "founders_value_usd": 133497863481.03125,
    "classes": [
     {
      "key": "common",
      "label": "Common stock",
-     "price": 117.70999908447266,
-     "price_date": "2026-12-28",
+     "price": 115.26000213623047,
+     "price_date": "2026-12-29",
      "ticker": "ORCL",
      "currency": "USD",
      "source": {
@@ -4104,7 +4104,7 @@
      },
      "shares_method": "xbrl",
      "shares_adjustment": null,
-     "value_usd": 369544303495.7504
+     "value_usd": 361852667926.58234
     }
    ],
    "holdings": [
@@ -4137,15 +4137,15 @@
      "note": "",
      "estimate": false,
      "class_label": "Common stock",
-     "value_usd": 136335529211.2366
+     "value_usd": 133497863481.03125
     }
    ],
-   "price_date": "2026-12-28",
+   "price_date": "2026-12-29",
    "flags": [],
-   "others_value_usd": 233208774284.51382,
-   "founders_pct": 0.3689287804508246,
-   "others_pct": 0.6310712195491754,
-   "change_1d_usd": -4616233755.222351,
+   "others_value_usd": 228354804445.5511,
+   "founders_pct": 0.36892878045082467,
+   "others_pct": 0.6310712195491753,
+   "change_1d_usd": -4853969838.962738,
    "rank": 22
   },
   {
@@ -4175,14 +4175,14 @@
     "title": "Shopify: company history (founders)",
     "url": "https://en.wikipedia.org/wiki/Shopify"
    },
-   "equity_value_usd": 225231418063.60864,
-   "founders_value_usd": 13837556488.147217,
+   "equity_value_usd": 228074620716.89856,
+   "founders_value_usd": 14012234504.475464,
    "classes": [
     {
      "key": "class_a",
      "label": "Class A subordinate voting shares",
-     "price": 175.07000732421875,
-     "price_date": "2026-12-28",
+     "price": 177.27999877929688,
+     "price_date": "2026-12-29",
      "ticker": "SHOP",
      "currency": "USD",
      "source": {
@@ -4197,13 +4197,13 @@
      },
      "shares_method": "xbrl",
      "shares_adjustment": null,
-     "value_usd": 211564563235.9629
+     "value_usd": 214235242720.67285
     },
     {
      "key": "class_b",
      "label": "Class B restricted voting shares (convert 1:1 to Class A)",
-     "price": 175.07000732421875,
-     "price_date": "2026-12-28",
+     "price": 177.27999877929688,
+     "price_date": "2026-12-29",
      "ticker": null,
      "currency": "USD",
      "source": {
@@ -4219,7 +4219,7 @@
      },
      "shares_method": "xbrl",
      "shares_adjustment": null,
-     "value_usd": 13666854827.645752
+     "value_usd": 13839377996.225708
     }
    ],
    "holdings": [
@@ -4237,7 +4237,7 @@
      "note": "Held by 7910240 Canada Inc. Excludes 258,000 shares held by Thistledown Foundation (charitable), options and RSUs.",
      "estimate": false,
      "class_label": "Class A subordinate voting shares",
-     "value_usd": 225840309.4482422
+     "value_usd": 228691198.42529297
     },
     {
      "founder": "Tobi L\u00fctke",
@@ -4253,15 +4253,15 @@
      "note": "66,130,362 via 7910240 Canada Inc. plus 11,619,770 held directly. Tobi L\u00fctke's Forms 4 on EDGAR relate to his Coinbase directorship, not Shopify.",
      "estimate": false,
      "class_label": "Class B restricted voting shares (convert 1:1 to Class A)",
-     "value_usd": 13611716178.698975
+     "value_usd": 13783543306.05017
     }
    ],
-   "price_date": "2026-12-28",
+   "price_date": "2026-12-29",
    "flags": [],
-   "others_value_usd": 211393861575.46143,
+   "others_value_usd": 214062386212.4231,
    "founders_pct": 0.061437061521493815,
    "others_pct": 0.9385629384785061,
-   "change_1d_usd": -5940808638.634644,
+   "change_1d_usd": 2668524636.96167,
    "rank": 23
   },
   {
@@ -4411,14 +4411,14 @@
     "title": "Charles Schwab: company history (founders)",
     "url": "https://en.wikipedia.org/wiki/Charles_Schwab_Corporation"
    },
-   "equity_value_usd": 164315928248.64252,
-   "founders_value_usd": 8925866160.48593,
+   "equity_value_usd": 163832648198.1855,
+   "founders_value_usd": 8899613726.565557,
    "classes": [
     {
      "key": "common",
      "label": "Common stock",
-     "price": 95.19999694824219,
-     "price_date": "2026-12-28",
+     "price": 94.91999816894531,
+     "price_date": "2026-12-29",
      "ticker": "SCHW",
      "currency": "USD",
      "source": {
@@ -4433,7 +4433,7 @@
      },
      "shares_method": "xbrl",
      "shares_adjustment": null,
-     "value_usd": 164315928248.64252
+     "value_usd": 163832648198.1855
     }
    ],
    "holdings": [
@@ -4515,20 +4515,20 @@
      "note": "117,216,445 shares in older holdings were not re-reported recently and are not counted; check the latest proxy statement.",
      "estimate": false,
      "class_label": "Common stock",
-     "value_usd": 8925866160.48593
+     "value_usd": 8899613726.565557
     }
    ],
-   "price_date": "2026-12-28",
+   "price_date": "2026-12-29",
    "flags": [
     {
      "level": "warning",
      "text": "Charles Schwab (Common stock): 117,216,445 shares in older holdings were not re-reported recently and are not counted; check the latest proxy statement."
     }
    ],
-   "others_value_usd": 155390062088.1566,
-   "founders_pct": 0.05432136893618327,
-   "others_pct": 0.9456786310638167,
-   "change_1d_usd": -554971000.8434448,
+   "others_value_usd": 154933034471.61993,
+   "founders_pct": 0.054321368936183285,
+   "others_pct": 0.9456786310638168,
+   "change_1d_usd": -457027616.5366516,
    "rank": 25
   },
   {
@@ -4558,14 +4558,14 @@
     "title": "AppLovin: company history (founders)",
     "url": "https://en.wikipedia.org/wiki/AppLovin"
    },
-   "equity_value_usd": 165349556511.1084,
-   "founders_value_usd": 15147057820.46045,
+   "equity_value_usd": 163653189488.8916,
+   "founders_value_usd": 14991659947.53955,
    "classes": [
     {
      "key": "class_a",
      "label": "Class A common stock",
-     "price": 499.05999755859375,
-     "price_date": "2026-12-28",
+     "price": 493.94000244140625,
+     "price_date": "2026-12-29",
      "ticker": "APP",
      "currency": "USD",
      "source": {
@@ -4580,13 +4580,13 @@
      },
      "shares_method": "xbrl",
      "shares_adjustment": null,
-     "value_usd": 150345816744.50684
+     "value_usd": 148803377255.49316
     },
     {
      "key": "class_b",
      "label": "Class B common stock (super-voting, converts 1:1 to Class A)",
-     "price": 499.05999755859375,
-     "price_date": "2026-12-28",
+     "price": 493.94000244140625,
+     "price_date": "2026-12-29",
      "ticker": null,
      "currency": "USD",
      "source": {
@@ -4602,7 +4602,7 @@
      },
      "shares_method": "xbrl",
      "shares_adjustment": null,
-     "value_usd": 15003739766.601562
+     "value_usd": 14849812233.398438
     }
    ],
    "holdings": [
@@ -5146,7 +5146,7 @@
      "note": "Excludes 5,059 RSUs. Rolled forward from 2026-03-31 with 74 later Form 4 transactions (-968 shares).",
      "estimate": false,
      "class_label": "Class A common stock",
-     "value_usd": 1204865081.2457886
+     "value_usd": 1192504035.7542114
     },
     {
      "founder": "Adam Foroughi",
@@ -5162,20 +5162,20 @@
      "note": "",
      "estimate": false,
      "class_label": "Class B common stock (super-voting, converts 1:1 to Class A)",
-     "value_usd": 13942192739.21466
+     "value_usd": 13799155911.78534
     }
    ],
-   "price_date": "2026-12-28",
+   "price_date": "2026-12-29",
    "flags": [
     {
      "level": "warning",
      "text": "Security titles not matched to a share class (ignored): Class F Common Stock"
     }
    ],
-   "others_value_usd": 150202498690.64795,
+   "others_value_usd": 148661529541.35205,
    "founders_pct": 0.09160628029530185,
    "others_pct": 0.9083937197046982,
-   "change_1d_usd": -1983396627.9719238,
+   "change_1d_usd": -1540969149.2958984,
    "rank": 26
   },
   {
@@ -5205,14 +5205,14 @@
     "title": "Cloudflare: company history (founders)",
     "url": "https://en.wikipedia.org/wiki/Cloudflare"
    },
-   "equity_value_usd": 141142040489.04327,
-   "founders_value_usd": 12880797789.595581,
+   "equity_value_usd": 142475260115.13382,
+   "founders_value_usd": 13002469067.361511,
    "classes": [
     {
      "key": "class_a",
      "label": "Class A common stock",
-     "price": 393.82000732421875,
-     "price_date": "2026-12-28",
+     "price": 397.5400085449219,
+     "price_date": "2026-12-29",
      "ticker": "NET",
      "currency": "USD",
      "source": {
@@ -5227,13 +5227,13 @@
      },
      "shares_method": "xbrl",
      "shares_adjustment": null,
-     "value_usd": 128028513190.83942
+     "value_usd": 129237863189.56265
     },
     {
      "key": "class_b",
      "label": "Class B common stock (super-voting, converts 1:1 to Class A)",
-     "price": 393.82000732421875,
-     "price_date": "2026-12-28",
+     "price": 397.5400085449219,
+     "price_date": "2026-12-29",
      "ticker": null,
      "currency": "USD",
      "source": {
@@ -5249,7 +5249,7 @@
      },
      "shares_method": "xbrl",
      "shares_adjustment": null,
-     "value_usd": 13113527298.203857
+     "value_usd": 13237396925.571167
     }
    ],
    "holdings": [
@@ -5289,7 +5289,7 @@
      "note": "",
      "estimate": false,
      "class_label": "Class A common stock",
-     "value_usd": 134380050.53918457
+     "value_usd": 135649396.79571533
     },
     {
      "founder": "Matthew Prince",
@@ -5481,7 +5481,7 @@
      "note": "Held through eight family trusts and GRATs; excludes 45,508 RSUs. Rolled forward from 2026-04-30 with 24 later Form 4 transactions (-748,636 shares).",
      "estimate": false,
      "class_label": "Class B common stock (super-voting, converts 1:1 to Class A)",
-     "value_usd": 9823712485.020264
+     "value_usd": 9916506710.190308
     },
     {
      "founder": "Michelle Zatlyn",
@@ -5883,15 +5883,15 @@
      "note": "Excludes 1,441,018 options. Rolled forward from 2026-04-30 with 54 later Form 4 transactions (-154,278 shares).",
      "estimate": false,
      "class_label": "Class B common stock (super-voting, converts 1:1 to Class A)",
-     "value_usd": 2922705254.036133
+     "value_usd": 2950312960.3754883
     }
    ],
-   "price_date": "2026-12-28",
+   "price_date": "2026-12-29",
    "flags": [],
-   "others_value_usd": 128261242699.4477,
+   "others_value_usd": 129472791047.77231,
    "founders_pct": 0.0912612411225237,
    "others_pct": 0.9087387588774763,
-   "change_1d_usd": -1009625280.1230774,
+   "change_1d_usd": 1211548348.3246155,
    "rank": 27
   },
   {
@@ -5917,14 +5917,14 @@
     "title": "Fortinet: company history (founders)",
     "url": "https://en.wikipedia.org/wiki/Fortinet"
    },
-   "equity_value_usd": 148991783444.64636,
-   "founders_value_usd": 23030384197.76184,
+   "equity_value_usd": 152826969189.52887,
+   "founders_value_usd": 23623207500.714233,
    "classes": [
     {
      "key": "common",
      "label": "Common stock",
-     "price": 202.7899932861328,
-     "price_date": "2026-12-28",
+     "price": 208.00999450683594,
+     "price_date": "2026-12-29",
      "ticker": "FTNT",
      "currency": "USD",
      "source": {
@@ -5939,7 +5939,7 @@
      },
      "shares_method": "xbrl",
      "shares_adjustment": null,
-     "value_usd": 148991783444.64636
+     "value_usd": 152826969189.52887
     }
    ],
    "holdings": [
@@ -6301,7 +6301,7 @@
      "note": "Direct, spouse and two GRATs. Excludes options, RSUs and 11,481,918 shares held by The Xie Foundation (charitable). Rolled forward from 2026-03-31 with 48 later Form 4 transactions (-1,591,092 shares).",
      "estimate": false,
      "class_label": "Common stock",
-     "value_usd": 11691481090.264435
+     "value_usd": 11992430582.76181
     },
     {
      "founder": "Michael Xie",
@@ -6605,77 +6605,131 @@
      "note": "Direct, family and children's trusts and two GRATs. Excludes options, RSUs and The Xie Foundation (charitable). Rolled forward from 2026-03-31 with 40 later Form 4 transactions (-11,864 shares).",
      "estimate": false,
      "class_label": "Common stock",
-     "value_usd": 11338903107.497406
+     "value_usd": 11630776917.952423
     }
    ],
-   "price_date": "2026-12-28",
+   "price_date": "2026-12-29",
    "flags": [],
-   "others_value_usd": 125961399246.88452,
-   "founders_pct": 0.15457486087692965,
+   "others_value_usd": 129203761688.81464,
+   "founders_pct": 0.15457486087692962,
    "others_pct": 0.8454251391230704,
-   "change_1d_usd": 403738564.09954834,
+   "change_1d_usd": 3242362441.9301147,
    "rank": 28
   },
   {
-   "slug": "uber",
-   "company": "Uber",
+   "slug": "salesforce",
+   "company": "Salesforce",
    "status": "public",
    "country": "US",
-   "sector": "Mobility & delivery",
-   "founded": 2009,
-   "description": "Ride-hailing, delivery and freight.",
-   "notes": "Neither co-founder is a current insider; Travis Kalanick reported selling his remaining shares in 2019. Garrett Camp's current stake is not reported and is treated as 0%.",
+   "sector": "Enterprise software",
+   "founded": 1999,
+   "description": "Customer-relationship-management software and AI agents.",
+   "notes": "Only Marc Benioff's holdings are reported; the other co-founders are treated as 0%.",
    "founders": [
     {
-     "name": "Travis Kalanick",
+     "name": "Marc Benioff",
      "deceased": false
     },
     {
-     "name": "Garrett Camp",
+     "name": "Parker Harris",
+     "deceased": false
+    },
+    {
+     "name": "Dave Moellenhoff",
+     "deceased": false
+    },
+    {
+     "name": "Frank Dominguez",
      "deceased": false
     }
    ],
    "founder_source": {
-    "title": "Uber: company history (founders)",
-    "url": "https://en.wikipedia.org/wiki/Uber"
+    "title": "Salesforce: company history (founders)",
+    "url": "https://en.wikipedia.org/wiki/Salesforce"
    },
-   "equity_value_usd": 124269917786.47568,
-   "founders_value_usd": 0.0,
+   "equity_value_usd": 124406834655.76172,
+   "founders_value_usd": 3444863698.9563904,
    "classes": [
     {
      "key": "common",
      "label": "Common stock",
-     "price": 60.86000061035156,
-     "price_date": "2026-12-28",
-     "ticker": "UBER",
+     "price": 156.2899932861328,
+     "price_date": "2026-12-29",
+     "ticker": "CRM",
      "currency": "USD",
      "source": {
-      "title": "Yahoo Finance daily close (UBER)",
-      "url": "https://finance.yahoo.com/quote/UBER/history"
+      "title": "Yahoo Finance daily close (CRM)",
+      "url": "https://finance.yahoo.com/quote/CRM/history"
      },
-     "shares": 2041898070,
-     "shares_as_of": "2026-10-30",
+     "shares": 796000000,
+     "shares_as_of": "2026-11-27",
      "shares_source": {
-      "title": "10-Q filed 2026-11-04 (cover page)",
-      "url": "https://www.sec.gov/Archives/edgar/data/1543151/000154315126000041/0001543151-26-000041-index.htm"
+      "title": "10-Q filed 2026-12-03 (cover page)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000260/0001108524-26-000260-index.htm"
      },
      "shares_method": "xbrl",
      "shares_adjustment": null,
-     "value_usd": 124269917786.47568
+     "value_usd": 124406834655.76172
     }
    ],
-   "holdings": [],
-   "price_date": "2026-12-28",
+   "holdings": [
+    {
+     "founder": "Marc Benioff",
+     "share_class": "common",
+     "shares": 22041486.0,
+     "as_of": "2026-04-22",
+     "method": "form4",
+     "source": {
+      "title": "SEC Form 4 filed 2026-04-23 (latest of 989 ownership filings)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1294693/000110852426000088/0001108524-26-000088-index.htm"
+     },
+     "detail": [
+      {
+       "holding": "By Marc Benioff Fund LLC",
+       "shares": 10000000.0,
+       "reported": "2026-04-22",
+       "filing": "https://www.sec.gov/Archives/edgar/data/1294693/000110852426000088/0001108524-26-000088-index.htm",
+       "excluded": null
+      },
+      {
+       "holding": "By Trust",
+       "shares": 107000.0,
+       "reported": "2026-04-22",
+       "filing": "https://www.sec.gov/Archives/edgar/data/1294693/000110852426000088/0001108524-26-000088-index.htm",
+       "excluded": null
+      },
+      {
+       "holding": "Direct",
+       "shares": 11934486.0,
+       "reported": "2026-04-22",
+       "filing": "https://www.sec.gov/Archives/edgar/data/1294693/000110852426000088/0001108524-26-000088-index.htm",
+       "excluded": null
+      },
+      {
+       "holding": "Marc Benioff Fund LLC",
+       "shares": 10000000.0,
+       "reported": "2023-06-09",
+       "filing": "https://www.sec.gov/Archives/edgar/data/1294693/000112760223018474/0001127602-23-018474-index.htm",
+       "excluded": "not re-reported within 180 days of the newest filing"
+      }
+     ],
+     "note": "10,000,000 shares in older holdings were not re-reported recently and are not counted; check the latest proxy statement.",
+     "estimate": false,
+     "class_label": "Common stock",
+     "value_usd": 3444863698.9563904
+    }
+   ],
+   "price_date": "2026-12-29",
    "flags": [
     {
      "level": "warning",
-     "text": "No founder holdings on record: treated as 0%"
+     "text": "Marc Benioff (Common stock): 10,000,000 shares in older holdings were not re-reported recently and are not counted; check the latest proxy statement."
     }
    ],
-   "others_value_usd": 124269917786.47568,
-   "founders_pct": 0.0,
-   "others_pct": 1.0,
-   "change_1d_usd": -1653932451.59729,
+   "others_value_usd": 120961970956.80533,
+   "founders_pct": 0.02769030904522613,
+   "others_pct": 0.9723096909547738,
+   "change_1d_usd": 201224962.15890503,
    "rank": 29
   },
   {
@@ -6766,119 +6820,65 @@
    "rank": 30
   },
   {
-   "slug": "salesforce",
-   "company": "Salesforce",
+   "slug": "uber",
+   "company": "Uber",
    "status": "public",
    "country": "US",
-   "sector": "Enterprise software",
-   "founded": 1999,
-   "description": "Customer-relationship-management software and AI agents.",
-   "notes": "Only Marc Benioff's holdings are reported; the other co-founders are treated as 0%.",
+   "sector": "Mobility & delivery",
+   "founded": 2009,
+   "description": "Ride-hailing, delivery and freight.",
+   "notes": "Neither co-founder is a current insider; Travis Kalanick reported selling his remaining shares in 2019. Garrett Camp's current stake is not reported and is treated as 0%.",
    "founders": [
     {
-     "name": "Marc Benioff",
+     "name": "Travis Kalanick",
      "deceased": false
     },
     {
-     "name": "Parker Harris",
-     "deceased": false
-    },
-    {
-     "name": "Dave Moellenhoff",
-     "deceased": false
-    },
-    {
-     "name": "Frank Dominguez",
+     "name": "Garrett Camp",
      "deceased": false
     }
    ],
    "founder_source": {
-    "title": "Salesforce: company history (founders)",
-    "url": "https://en.wikipedia.org/wiki/Salesforce"
+    "title": "Uber: company history (founders)",
+    "url": "https://en.wikipedia.org/wiki/Uber"
    },
-   "equity_value_usd": 124199879028.32031,
-   "founders_value_usd": 3439133033.673889,
+   "equity_value_usd": 120186121646.47568,
+   "founders_value_usd": 0.0,
    "classes": [
     {
      "key": "common",
      "label": "Common stock",
-     "price": 156.02999877929688,
-     "price_date": "2026-12-28",
-     "ticker": "CRM",
+     "price": 58.86000061035156,
+     "price_date": "2026-12-29",
+     "ticker": "UBER",
      "currency": "USD",
      "source": {
-      "title": "Yahoo Finance daily close (CRM)",
-      "url": "https://finance.yahoo.com/quote/CRM/history"
+      "title": "Yahoo Finance daily close (UBER)",
+      "url": "https://finance.yahoo.com/quote/UBER/history"
      },
-     "shares": 796000000,
-     "shares_as_of": "2026-11-27",
+     "shares": 2041898070,
+     "shares_as_of": "2026-10-30",
      "shares_source": {
-      "title": "10-Q filed 2026-12-03 (cover page)",
-      "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000260/0001108524-26-000260-index.htm"
+      "title": "10-Q filed 2026-11-04 (cover page)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1543151/000154315126000041/0001543151-26-000041-index.htm"
      },
      "shares_method": "xbrl",
      "shares_adjustment": null,
-     "value_usd": 124199879028.32031
+     "value_usd": 120186121646.47568
     }
    ],
-   "holdings": [
-    {
-     "founder": "Marc Benioff",
-     "share_class": "common",
-     "shares": 22041486.0,
-     "as_of": "2026-04-22",
-     "method": "form4",
-     "source": {
-      "title": "SEC Form 4 filed 2026-04-23 (latest of 989 ownership filings)",
-      "url": "https://www.sec.gov/Archives/edgar/data/1294693/000110852426000088/0001108524-26-000088-index.htm"
-     },
-     "detail": [
-      {
-       "holding": "By Marc Benioff Fund LLC",
-       "shares": 10000000.0,
-       "reported": "2026-04-22",
-       "filing": "https://www.sec.gov/Archives/edgar/data/1294693/000110852426000088/0001108524-26-000088-index.htm",
-       "excluded": null
-      },
-      {
-       "holding": "By Trust",
-       "shares": 107000.0,
-       "reported": "2026-04-22",
-       "filing": "https://www.sec.gov/Archives/edgar/data/1294693/000110852426000088/0001108524-26-000088-index.htm",
-       "excluded": null
-      },
-      {
-       "holding": "Direct",
-       "shares": 11934486.0,
-       "reported": "2026-04-22",
-       "filing": "https://www.sec.gov/Archives/edgar/data/1294693/000110852426000088/0001108524-26-000088-index.htm",
-       "excluded": null
-      },
-      {
-       "holding": "Marc Benioff Fund LLC",
-       "shares": 10000000.0,
-       "reported": "2023-06-09",
-       "filing": "https://www.sec.gov/Archives/edgar/data/1294693/000112760223018474/0001127602-23-018474-index.htm",
-       "excluded": "not re-reported within 180 days of the newest filing"
-      }
-     ],
-     "note": "10,000,000 shares in older holdings were not re-reported recently and are not counted; check the latest proxy statement.",
-     "estimate": false,
-     "class_label": "Common stock",
-     "value_usd": 3439133033.673889
-    }
-   ],
-   "price_date": "2026-12-28",
+   "holdings": [],
+   "price_date": "2026-12-29",
    "flags": [
     {
      "level": "warning",
-     "text": "Marc Benioff (Common stock): 10,000,000 shares in older holdings were not re-reported recently and are not counted; check the latest proxy statement."
+     "text": "No founder holdings on record: treated as 0%"
     }
    ],
-   "others_value_usd": 120760745994.64642,
-   "founders_pct": 0.02769030904522613,
-   "others_pct": 0.9723096909547738,
-   "change_1d_usd": -495332976.57321167,
+   "others_value_usd": 120186121646.47568,
+   "founders_pct": 0.0,
+   "others_pct": 1.0,
+   "change_1d_usd": -4083796140.0,
    "rank": 31
   },
   {
@@ -6900,14 +6900,14 @@
     "title": "Dell Technologies: company history (founders)",
     "url": "https://en.wikipedia.org/wiki/Dell_Technologies"
    },
-   "equity_value_usd": 222993806564.3506,
-   "founders_value_usd": 105237367534.33228,
+   "equity_value_usd": 222713209484.47412,
+   "founders_value_usd": 105104945479.75159,
    "classes": [
     {
      "key": "class_c",
      "label": "Class C common stock",
-     "price": 357.6300048828125,
-     "price_date": "2026-12-28",
+     "price": 357.17999267578125,
+     "price_date": "2026-12-29",
      "ticker": "DELL",
      "currency": "USD",
      "source": {
@@ -6922,13 +6922,13 @@
      },
      "shares_method": "xbrl",
      "shares_adjustment": null,
-     "value_usd": 109283130636.3501
+     "value_usd": 109145617725.97485
     },
     {
      "key": "class_a",
      "label": "Class A common stock (unlisted, converts 1:1 to Class C)",
-     "price": 357.6300048828125,
-     "price_date": "2026-12-28",
+     "price": 357.17999267578125,
+     "price_date": "2026-12-29",
      "ticker": null,
      "currency": "USD",
      "source": {
@@ -6944,13 +6944,13 @@
      },
      "shares_method": "xbrl",
      "shares_adjustment": null,
-     "value_usd": 98972080023.12073
+     "value_usd": 98847541691.44391
     },
     {
      "key": "class_b",
      "label": "Class B common stock (unlisted, converts 1:1 to Class C)",
-     "price": 357.6300048828125,
-     "price_date": "2026-12-28",
+     "price": 357.17999267578125,
+     "price_date": "2026-12-29",
      "ticker": null,
      "currency": "USD",
      "source": {
@@ -6966,7 +6966,7 @@
      },
      "shares_method": "xbrl",
      "shares_adjustment": null,
-     "value_usd": 14738595904.87976
+     "value_usd": 14720050067.055359
     }
    ],
    "holdings": [
@@ -6984,7 +6984,7 @@
      "note": "246,834,081 shown for Mr. Dell plus 29,890,896 held by the Susan Lieberman Dell Separate Property Trust (family holdings are counted, as for other founders).",
      "estimate": false,
      "class_label": "Class A common stock (unlisted, converts 1:1 to Class C)",
-     "value_usd": 98965154875.70618
+     "value_usd": 98840625258.06573
     },
     {
      "founder": "Michael Dell",
@@ -7000,20 +7000,20 @@
      "note": "18,840,608 shown, less 2,682,335 held by the Michael & Susan Dell Foundation (charitable), plus 1,380,000 held by the SLD Trust.",
      "estimate": false,
      "class_label": "Class C common stock",
-     "value_usd": 6272212658.626099
+     "value_usd": 6264320221.685852
     }
    ],
-   "price_date": "2026-12-28",
+   "price_date": "2026-12-29",
    "flags": [
     {
      "level": "warning",
      "text": "Security titles not matched to a share class (ignored): Series A Common Stock; Series C Common Stock"
     }
    ],
-   "others_value_usd": 117756439030.01831,
+   "others_value_usd": 117608264004.72253,
    "founders_pct": 0.47192955336166853,
    "others_pct": 0.5280704466383315,
-   "change_1d_usd": -3977563914.824646,
+   "change_1d_usd": -148175025.29577637,
    "rank": 32
   },
   {
@@ -7043,14 +7043,14 @@
     "title": "Snowflake: company history (founders)",
     "url": "https://en.wikipedia.org/wiki/Snowflake_Inc."
    },
-   "equity_value_usd": 107682821130.3711,
-   "founders_value_usd": 171114714.05810547,
+   "equity_value_usd": 108149442260.74219,
+   "founders_value_usd": 171856204.11621094,
    "classes": [
     {
      "key": "common",
      "label": "Common stock",
-     "price": 302.30999755859375,
-     "price_date": "2026-12-28",
+     "price": 303.6199951171875,
+     "price_date": "2026-12-29",
      "ticker": "SNOW",
      "currency": "USD",
      "source": {
@@ -7065,7 +7065,7 @@
      },
      "shares_method": "xbrl",
      "shares_adjustment": null,
-     "value_usd": 107682821130.3711
+     "value_usd": 108149442260.74219
     }
    ],
    "holdings": [
@@ -7098,20 +7098,20 @@
      "note": "",
      "estimate": false,
      "class_label": "Common stock",
-     "value_usd": 171114714.05810547
+     "value_usd": 171856204.11621094
     }
    ],
-   "price_date": "2026-12-28",
+   "price_date": "2026-12-29",
    "flags": [
     {
      "level": "warning",
      "text": "Security titles not matched to a share class (ignored): Class B Common Stock"
     }
    ],
-   "others_value_usd": 107511706416.31299,
+   "others_value_usd": 107977586056.62598,
    "founders_pct": 0.001589062324536777,
    "others_pct": 0.9984109376754632,
-   "change_1d_usd": 1372741937.8779297,
+   "change_1d_usd": 465879640.3129883,
    "rank": 33
   },
   {
@@ -7133,14 +7133,14 @@
     "title": "Regeneron Pharmaceuticals: company history (founders)",
     "url": "https://en.wikipedia.org/wiki/Regeneron"
    },
-   "equity_value_usd": 107585773360.0,
-   "founders_value_usd": 2369492320.0,
+   "equity_value_usd": 108418533676.11499,
+   "founders_value_usd": 2387833213.147949,
    "classes": [
     {
      "key": "common",
      "label": "Common stock",
-     "price": 1040.0,
-     "price_date": "2026-12-28",
+     "price": 1048.050048828125,
+     "price_date": "2026-12-29",
      "ticker": "REGN",
      "currency": "USD",
      "source": {
@@ -7155,13 +7155,13 @@
      },
      "shares_method": "xbrl",
      "shares_adjustment": null,
-     "value_usd": 105695941520.0
+     "value_usd": 106514073722.08716
     },
     {
      "key": "class_a",
      "label": "Class A stock (unlisted, converts 1:1 to common)",
-     "price": 1040.0,
-     "price_date": "2026-12-28",
+     "price": 1048.050048828125,
+     "price_date": "2026-12-29",
      "ticker": null,
      "currency": "USD",
      "source": {
@@ -7177,7 +7177,7 @@
      },
      "shares_method": "xbrl",
      "shares_adjustment": null,
-     "value_usd": 1889831840.0
+     "value_usd": 1904459954.027832
     }
    ],
    "holdings": [
@@ -7217,7 +7217,7 @@
      "note": "",
      "estimate": false,
      "class_label": "Class A stock (unlisted, converts 1:1 to common)",
-     "value_usd": 1794587600.0
+     "value_usd": 1808478482.5061035
     },
     {
      "founder": "Leonard Schleifer",
@@ -7276,20 +7276,20 @@
      "note": "158,452 shares in older holdings were not re-reported recently and are not counted; check the latest proxy statement.",
      "estimate": false,
      "class_label": "Common stock",
-     "value_usd": 574904720.0
+     "value_usd": 579354730.6418457
     }
    ],
-   "price_date": "2026-12-28",
+   "price_date": "2026-12-29",
    "flags": [
     {
      "level": "warning",
      "text": "Leonard Schleifer (Common stock): 158,452 shares in older holdings were not re-reported recently and are not counted; check the latest proxy statement."
     }
    ],
-   "others_value_usd": 105216281040.0,
+   "others_value_usd": 106030700462.96704,
    "founders_pct": 0.022024216083582744,
    "others_pct": 0.9779757839164173,
-   "change_1d_usd": -962122942.4934082,
+   "change_1d_usd": 814419422.967041,
    "rank": 34
   },
   {
@@ -7319,14 +7319,14 @@
     "title": "Airbnb: company history (founders)",
     "url": "https://en.wikipedia.org/wiki/Airbnb"
    },
-   "equity_value_usd": 108869647877.57013,
-   "founders_value_usd": 28095363489.60985,
+   "equity_value_usd": 108678686003.85974,
+   "founders_value_usd": 28046083057.835297,
    "classes": [
     {
      "key": "class_a",
      "label": "Class A common stock",
-     "price": 182.44000244140625,
-     "price_date": "2026-12-28",
+     "price": 182.1199951171875,
+     "price_date": "2026-12-29",
      "ticker": "ABNB",
      "currency": "USD",
      "source": {
@@ -7341,13 +7341,13 @@
      },
      "shares_method": "xbrl",
      "shares_adjustment": null,
-     "value_usd": 77460351059.85193
+     "value_usd": 77324482394.29614
     },
     {
      "key": "class_b",
      "label": "Class B common stock (super-voting, converts 1:1 to Class A)",
-     "price": 182.44000244140625,
-     "price_date": "2026-12-28",
+     "price": 182.1199951171875,
+     "price_date": "2026-12-29",
      "ticker": null,
      "currency": "USD",
      "source": {
@@ -7363,13 +7363,13 @@
      },
      "shares_method": "xbrl",
      "shares_adjustment": null,
-     "value_usd": 29730848795.257263
+     "value_usd": 29678699654.485474
     },
     {
      "key": "class_h",
      "label": "Class H common stock (host endowment, valued as Class A)",
-     "price": 182.44000244140625,
-     "price_date": "2026-12-28",
+     "price": 182.1199951171875,
+     "price_date": "2026-12-29",
      "ticker": null,
      "currency": "USD",
      "source": {
@@ -7385,7 +7385,7 @@
      },
      "shares_method": "xbrl",
      "shares_adjustment": null,
-     "value_usd": 1678448022.4609375
+     "value_usd": 1675503955.078125
     }
    ],
    "holdings": [
@@ -8104,7 +8104,7 @@
      "note": "Rolled forward from 2026-04-08 with 99 later Form 4 transactions (-1,454,962 shares).",
      "estimate": false,
      "class_label": "Class A common stock",
-     "value_usd": 502688614.8869629
+     "value_usd": 501806878.2260742
     },
     {
      "founder": "Brian Chesky",
@@ -8170,7 +8170,7 @@
      "note": "Revocable trust, legacy trusts and four GRATs. Rolled forward from 2026-04-08 with 6 later Form 4 transactions (-627,158 shares).",
      "estimate": false,
      "class_label": "Class B common stock (super-voting, converts 1:1 to Class A)",
-     "value_usd": 11286621925.517212
+     "value_usd": 11266824722.965576
     },
     {
      "founder": "Joe Gebbia",
@@ -8649,7 +8649,7 @@
      "note": "Excludes 19,135 options and 2,860 RSUs. Rolled forward from 2026-04-08 with 65 later Form 4 transactions (-169,922 shares).",
      "estimate": false,
      "class_label": "Class A common stock",
-     "value_usd": 16966.92022705078
+     "value_usd": 16937.159545898438
     },
     {
      "founder": "Joe Gebbia",
@@ -8694,7 +8694,7 @@
      "note": "The Sycamore Trust and five LLCs he owns. Rolled forward from 2026-04-08 with 3 later Form 4 transactions (-4,410,200 shares).",
      "estimate": false,
      "class_label": "Class B common stock (super-voting, converts 1:1 to Class A)",
-     "value_usd": 5502350336.832275
+     "value_usd": 5492698986.335449
     },
     {
      "founder": "Nathan Blecharczyk",
@@ -9621,7 +9621,7 @@
      "note": "Excludes 367,463 options and 5,577 RSUs. Rolled forward from 2026-04-08 with 129 later Form 4 transactions (+20,035 shares).",
      "estimate": false,
      "class_label": "Class A common stock",
-     "value_usd": 6218205.681811835
+     "value_usd": 6207298.691376349
     },
     {
      "founder": "Nathan Blecharczyk",
@@ -9841,15 +9841,15 @@
      "note": "Includes 15,062,165 shares in three family remainder/irrevocable trusts he does not control. Rolled forward from 2026-04-08 with 28 later Form 4 transactions (-1,932,300 shares).",
      "estimate": false,
      "class_label": "Class B common stock (super-voting, converts 1:1 to Class A)",
-     "value_usd": 10797467439.771362
+     "value_usd": 10778528234.457275
     }
    ],
-   "price_date": "2026-12-28",
+   "price_date": "2026-12-29",
    "flags": [],
-   "others_value_usd": 80774284387.96028,
+   "others_value_usd": 80632602946.02444,
    "founders_pct": 0.25806424506125547,
    "others_pct": 0.7419357549387445,
-   "change_1d_usd": -931117100.052536,
+   "change_1d_usd": -141681441.9358368,
    "rank": 35
   },
   {
@@ -9875,14 +9875,14 @@
     "title": "Adobe: company history (founders)",
     "url": "https://en.wikipedia.org/wiki/Adobe_Inc."
    },
-   "equity_value_usd": 80661700000.0,
+   "equity_value_usd": 79789889862.06055,
    "founders_value_usd": 0.0,
    "classes": [
     {
      "key": "common",
      "label": "Common stock",
-     "price": 207.25,
-     "price_date": "2026-12-28",
+     "price": 205.00999450683594,
+     "price_date": "2026-12-29",
      "ticker": "ADBE",
      "currency": "USD",
      "source": {
@@ -9897,21 +9897,21 @@
      },
      "shares_method": "xbrl",
      "shares_adjustment": null,
-     "value_usd": 80661700000.0
+     "value_usd": 79789889862.06055
     }
    ],
    "holdings": [],
-   "price_date": "2026-12-28",
+   "price_date": "2026-12-29",
    "flags": [
     {
      "level": "warning",
      "text": "No founder holdings on record: treated as 0%"
     }
    ],
-   "others_value_usd": 80661700000.0,
+   "others_value_usd": 79789889862.06055,
    "founders_pct": 0.0,
    "others_pct": 1.0,
-   "change_1d_usd": -797861187.7441406,
+   "change_1d_usd": -871810137.9394531,
    "rank": 36
   },
   {
@@ -9933,14 +9933,14 @@
     "title": "FedEx: company history (founders)",
     "url": "https://en.wikipedia.org/wiki/FedEx"
    },
-   "equity_value_usd": 73997625572.66483,
+   "equity_value_usd": 73817294643.84576,
    "founders_value_usd": 0.0,
    "classes": [
     {
      "key": "common",
      "label": "Common stock",
-     "price": 315.9599914550781,
-     "price_date": "2026-12-28",
+     "price": 315.19000244140625,
+     "price_date": "2026-12-29",
      "ticker": "FDX",
      "currency": "USD",
      "source": {
@@ -9955,21 +9955,21 @@
      },
      "shares_method": "xbrl",
      "shares_adjustment": null,
-     "value_usd": 73997625572.66483
+     "value_usd": 73817294643.84576
     }
    ],
    "holdings": [],
-   "price_date": "2026-12-28",
+   "price_date": "2026-12-29",
    "flags": [
     {
      "level": "warning",
      "text": "No founder holdings on record: treated as 0%"
     }
    ],
-   "others_value_usd": 73997625572.66483,
+   "others_value_usd": 73817294643.84576,
    "founders_pct": 0.0,
    "others_pct": 1.0,
-   "change_1d_usd": 1044527113.1648254,
+   "change_1d_usd": -180330928.81906128,
    "rank": 37
   },
   {
@@ -10003,14 +10003,14 @@
     "title": "DoorDash: company history (founders)",
     "url": "https://en.wikipedia.org/wiki/DoorDash"
    },
-   "equity_value_usd": 76391773250.01767,
-   "founders_value_usd": 2757337108.589508,
+   "equity_value_usd": 76042990854.7235,
+   "founders_value_usd": 2744747917.365738,
    "classes": [
     {
      "key": "class_a",
      "label": "Class A common stock",
-     "price": 175.22000122070312,
-     "price_date": "2026-12-28",
+     "price": 174.4199981689453,
+     "price_date": "2026-12-29",
      "ticker": "DASH",
      "currency": "USD",
      "source": {
@@ -10025,13 +10025,13 @@
      },
      "shares_method": "xbrl",
      "shares_adjustment": null,
-     "value_usd": 72190390989.64795
+     "value_usd": 71860790871.52808
     },
     {
      "key": "class_b",
      "label": "Class B common stock (super-voting, converts 1:1 to Class A)",
-     "price": 175.22000122070312,
-     "price_date": "2026-12-28",
+     "price": 174.4199981689453,
+     "price_date": "2026-12-29",
      "ticker": null,
      "currency": "USD",
      "source": {
@@ -10047,7 +10047,7 @@
      },
      "shares_method": "xbrl",
      "shares_adjustment": null,
-     "value_usd": 4201382260.3697205
+     "value_usd": 4182199983.1954193
     }
    ],
    "holdings": [
@@ -10087,7 +10087,7 @@
      "note": "",
      "estimate": false,
      "class_label": "Class A common stock",
-     "value_usd": 1692449.9917907715
+     "value_usd": 1684722.7623138428
     },
     {
      "founder": "Tony Xu",
@@ -10174,7 +10174,7 @@
      "note": "2,965,342 shares in older holdings were not re-reported recently and are not counted; check the latest proxy statement.",
      "estimate": false,
      "class_label": "Class B common stock (super-voting, converts 1:1 to Class A)",
-     "value_usd": 1148355267.0202332
+     "value_usd": 1143112214.2196503
     },
     {
      "founder": "Andy Fang",
@@ -10205,7 +10205,7 @@
      "note": "",
      "estimate": false,
      "class_label": "Class A common stock",
-     "value_usd": 10658457.45425415
+     "value_usd": 10609794.068618774
     },
     {
      "founder": "Andy Fang",
@@ -10278,7 +10278,7 @@
      "note": "16,310,922 shares in older holdings were not re-reported recently and are not counted; check the latest proxy statement.",
      "estimate": false,
      "class_label": "Class B common stock (super-voting, converts 1:1 to Class A)",
-     "value_usd": 1021337937.695343
+     "value_usd": 1016674808.7069855
     },
     {
      "founder": "Stanley Tang",
@@ -10302,7 +10302,7 @@
      "note": "",
      "estimate": false,
      "class_label": "Class A common stock",
-     "value_usd": 5913850.261199951
+     "value_usd": 5886849.358200073
     },
     {
      "founder": "Stanley Tang",
@@ -10347,10 +10347,10 @@
      "note": "8,548,704 shares in older holdings were not re-reported recently and are not counted; check the latest proxy statement.",
      "estimate": false,
      "class_label": "Class B common stock (super-voting, converts 1:1 to Class A)",
-     "value_usd": 569379146.166687
+     "value_usd": 566779528.2499695
     }
    ],
-   "price_date": "2026-12-28",
+   "price_date": "2026-12-29",
    "flags": [
     {
      "level": "warning",
@@ -10369,10 +10369,10 @@
      "text": "Security titles not matched to a share class (ignored): Common Stock"
     }
    ],
-   "others_value_usd": 73634436141.42816,
+   "others_value_usd": 73298242937.35776,
    "founders_pct": 0.03609468652553985,
    "others_pct": 0.9639053134744602,
-   "change_1d_usd": -890906540.2873535,
+   "change_1d_usd": -336193204.07040405,
    "rank": 38
   },
   {
@@ -10398,14 +10398,14 @@
     "title": "MercadoLibre: company history (founders)",
     "url": "https://en.wikipedia.org/wiki/Mercado_Libre"
    },
-   "equity_value_usd": 76835564410.37915,
-   "founders_value_usd": 5380550498.897461,
+   "equity_value_usd": 75724801934.33276,
+   "founders_value_usd": 5302767331.161133,
    "classes": [
     {
      "key": "common",
      "label": "Common stock",
-     "price": 1515.5899658203125,
-     "price_date": "2026-12-28",
+     "price": 1493.6800537109375,
+     "price_date": "2026-12-29",
      "ticker": "MELI",
      "currency": "USD",
      "source": {
@@ -10420,7 +10420,7 @@
      },
      "shares_method": "xbrl",
      "shares_adjustment": null,
-     "value_usd": 76835564410.37915
+     "value_usd": 75724801934.33276
     }
    ],
    "holdings": [
@@ -10438,20 +10438,20 @@
      "note": "Held by the Galperin Trust (7.0%). The proxy attributes only 35 shares to Marcos Galperin because the trustee controls the trust; he is reported to be its principal beneficiary, so the trust's stake is treated as his.",
      "estimate": true,
      "class_label": "Common stock",
-     "value_usd": 5380550498.897461
+     "value_usd": 5302767331.161133
     }
    ],
-   "price_date": "2026-12-28",
+   "price_date": "2026-12-29",
    "flags": [
     {
      "level": "warning",
      "text": "Marcos Galperin's Common stock holding is an estimate: Held by the Galperin Trust (7.0%). The proxy attributes only 35 shares to Marcos Galperin because the trustee controls the trust; he is reported to be its principal beneficiary, so the trust's stake is treated as his."
     }
    ],
-   "others_value_usd": 71455013911.48169,
+   "others_value_usd": 70422034603.17163,
    "founders_pct": 0.07002682338818926,
    "others_pct": 0.9299731766118108,
-   "change_1d_usd": -669958037.4016113,
+   "change_1d_usd": -1032979308.3100586,
    "rank": 39
   },
   {
@@ -10477,14 +10477,14 @@
     "title": "Intuit: company history (founders)",
     "url": "https://en.wikipedia.org/wiki/Intuit"
    },
-   "equity_value_usd": 73903082345.12329,
-   "founders_value_usd": 3248782746.9637756,
+   "equity_value_usd": 73356569361.41968,
+   "founders_value_usd": 3224758012.18808,
    "classes": [
     {
      "key": "common",
      "label": "Common stock",
-     "price": 279.9200134277344,
-     "price_date": "2026-12-28",
+     "price": 277.8500061035156,
+     "price_date": "2026-12-29",
      "ticker": "INTU",
      "currency": "USD",
      "source": {
@@ -10499,7 +10499,7 @@
      },
      "shares_method": "xbrl",
      "shares_adjustment": null,
-     "value_usd": 73903082345.12329
+     "value_usd": 73356569361.41968
     }
    ],
    "holdings": [
@@ -10546,15 +10546,15 @@
      "note": "",
      "estimate": false,
      "class_label": "Common stock",
-     "value_usd": 3248782746.9637756
+     "value_usd": 3224758012.18808
     }
    ],
-   "price_date": "2026-12-28",
+   "price_date": "2026-12-29",
    "flags": [],
-   "others_value_usd": 70654299598.15952,
+   "others_value_usd": 70131811349.2316,
    "founders_pct": 0.04396004393689752,
    "others_pct": 0.9560399560631024,
-   "change_1d_usd": -1133313446.6794434,
+   "change_1d_usd": -522488248.9279175,
    "rank": 40
   },
   {
@@ -10580,14 +10580,14 @@
     "title": "Datadog: company history (founders)",
     "url": "https://en.wikipedia.org/wiki/Datadog"
    },
-   "equity_value_usd": 70233605838.12424,
-   "founders_value_usd": 3323401076.9451904,
+   "equity_value_usd": 70417735552.8083,
+   "founders_value_usd": 3322369562.593979,
    "classes": [
     {
      "key": "class_a",
      "label": "Class A common stock",
-     "price": 194.52999877929688,
-     "price_date": "2026-12-28",
+     "price": 195.0399932861328,
+     "price_date": "2026-12-29",
      "ticker": "DDOG",
      "currency": "USD",
      "source": {
@@ -10602,13 +10602,13 @@
      },
      "shares_method": "xbrl",
      "shares_adjustment": null,
-     "value_usd": 65616336717.73825
+     "value_usd": 65788361451.68538
     },
     {
      "key": "class_b",
      "label": "Class B common stock (super-voting, converts 1:1 to Class A)",
-     "price": 194.52999877929688,
-     "price_date": "2026-12-28",
+     "price": 195.0399932861328,
+     "price_date": "2026-12-29",
      "ticker": null,
      "currency": "USD",
      "source": {
@@ -10624,7 +10624,7 @@
      },
      "shares_method": "xbrl",
      "shares_adjustment": null,
-     "value_usd": 4617269120.385986
+     "value_usd": 4629374101.122925
     }
    ],
    "holdings": [
@@ -11413,7 +11413,7 @@
      "note": "Rolled forward from 2026-03-31 with 109 later Form 4 transactions (-16,629 shares).",
      "estimate": false,
      "class_label": "Class A common stock",
-     "value_usd": 52883369.228149414
+     "value_usd": 53022012.25482178
     },
     {
      "founder": "Olivier Pomel",
@@ -11591,13 +11591,13 @@
      "note": "Excludes 1,264,751 options exercisable within 60 days. Rolled forward from 2026-03-31 with 22 later Form 4 transactions (-391,231 shares).",
      "estimate": false,
      "class_label": "Class B common stock (super-voting, converts 1:1 to Class A)",
-     "value_usd": 1673616279.0178223
+     "value_usd": 1678003957.5980225
     },
     {
      "founder": "Alexis L\u00ea-Qu\u00f4c",
      "share_class": "class_a",
      "shares": 82829.0,
-     "as_of": "2026-12-14",
+     "as_of": "2026-12-28",
      "method": "baseline+form4",
      "source": {
       "title": "Datadog 2026 proxy statement (DEF 14A), beneficial ownership table",
@@ -13059,18 +13059,53 @@
        "reported": "2026-12-14",
        "filing": "https://www.sec.gov/Archives/edgar/data/1783984/000156155026000363/0001561550-26-000363-index.htm",
        "excluded": null
+      },
+      {
+       "holding": "Acquired (C): Direct",
+       "shares": 49961.0,
+       "reported": "2026-12-28",
+       "filing": "https://www.sec.gov/Archives/edgar/data/1783984/000178398426000004/0001783984-26-000004-index.htm",
+       "excluded": null
+      },
+      {
+       "holding": "Disposed (S): Direct",
+       "shares": -3521.0,
+       "reported": "2026-12-28",
+       "filing": "https://www.sec.gov/Archives/edgar/data/1783984/000178398426000004/0001783984-26-000004-index.htm",
+       "excluded": null
+      },
+      {
+       "holding": "Disposed (S): Direct",
+       "shares": -16968.0,
+       "reported": "2026-12-28",
+       "filing": "https://www.sec.gov/Archives/edgar/data/1783984/000178398426000004/0001783984-26-000004-index.htm",
+       "excluded": null
+      },
+      {
+       "holding": "Disposed (S): Direct",
+       "shares": -26215.0,
+       "reported": "2026-12-28",
+       "filing": "https://www.sec.gov/Archives/edgar/data/1783984/000178398426000004/0001783984-26-000004-index.htm",
+       "excluded": null
+      },
+      {
+       "holding": "Disposed (S): Direct",
+       "shares": -3257.0,
+       "reported": "2026-12-28",
+       "filing": "https://www.sec.gov/Archives/edgar/data/1783984/000178398426000004/0001783984-26-000004-index.htm",
+       "excluded": null
       }
      ],
-     "note": "Rolled forward from 2026-03-31 with 207 later Form 4 transactions (-25,856 shares).",
+     "note": "Rolled forward from 2026-03-31 with 212 later Form 4 transactions (-25,856 shares).",
      "estimate": false,
      "class_label": "Class A common stock",
-     "value_usd": 16112725.26889038
+     "value_usd": 16154967.603897095
     },
     {
      "founder": "Alexis L\u00ea-Qu\u00f4c",
      "share_class": "class_b",
-     "shares": 8126195.0,
-     "as_of": "2026-12-14",
+     "shares": 8076234.0,
+     "as_of": "2026-12-28",
      "method": "baseline+form4",
      "source": {
       "title": "Datadog 2026 proxy statement (DEF 14A), beneficial ownership table",
@@ -13272,25 +13307,32 @@
        "reported": "2026-12-14",
        "filing": "https://www.sec.gov/Archives/edgar/data/1783984/000156155026000363/0001561550-26-000363-index.htm",
        "excluded": null
+      },
+      {
+       "holding": "Disposed (C): Direct",
+       "shares": -49961.0,
+       "reported": "2026-12-28",
+       "filing": "https://www.sec.gov/Archives/edgar/data/1783984/000178398426000004/0001783984-26-000004-index.htm",
+       "excluded": null
       }
      ],
-     "note": "Direct plus revocable trust; excludes 243,750 options. Rolled forward from 2026-03-31 with 27 later Form 4 transactions (-686,374 shares).",
+     "note": "Direct plus revocable trust; excludes 243,750 options. Rolled forward from 2026-03-31 with 28 later Form 4 transactions (-736,335 shares).",
      "estimate": false,
      "class_label": "Class B common stock (super-voting, converts 1:1 to Class A)",
-     "value_usd": 1580788703.4303284
+     "value_usd": 1575188625.1372375
     }
    ],
-   "price_date": "2026-12-28",
+   "price_date": "2026-12-29",
    "flags": [
     {
      "level": "warning",
      "text": "Security titles not matched to a share class (ignored): Common A Common Stock; Common Stock"
     }
    ],
-   "others_value_usd": 66910204761.17905,
-   "founders_pct": 0.04731924322104477,
-   "others_pct": 0.9526807567789553,
-   "change_1d_usd": -791105105.1773834,
+   "others_value_usd": 67095365990.214325,
+   "founders_pct": 0.04718086340766294,
+   "others_pct": 0.9528191365923371,
+   "change_1d_usd": 185161229.03527832,
    "rank": 41
   },
   {
@@ -13316,14 +13358,14 @@
     "title": "Robinhood: company history (founders)",
     "url": "https://en.wikipedia.org/wiki/Robinhood_Markets"
    },
-   "equity_value_usd": 66483272629.75877,
-   "founders_value_usd": 7899006556.352921,
+   "equity_value_usd": 64898406058.58187,
+   "founders_value_usd": 7710705485.399513,
    "classes": [
     {
      "key": "class_a",
      "label": "Class A common stock",
-     "price": 73.83000183105469,
-     "price_date": "2026-12-28",
+     "price": 72.06999969482422,
+     "price_date": "2026-12-29",
      "ticker": "HOOD",
      "currency": "USD",
      "source": {
@@ -13338,13 +13380,13 @@
      },
      "shares_method": "xbrl",
      "shares_adjustment": null,
-     "value_usd": 58578580351.13484
+     "value_usd": 57182150390.43586
     },
     {
      "key": "class_b",
      "label": "Class B common stock (super-voting, converts 1:1 to Class A)",
-     "price": 73.83000183105469,
-     "price_date": "2026-12-28",
+     "price": 72.06999969482422,
+     "price_date": "2026-12-29",
      "ticker": null,
      "currency": "USD",
      "source": {
@@ -13360,7 +13402,7 @@
      },
      "shares_method": "xbrl",
      "shares_adjustment": null,
-     "value_usd": 7904692278.623932
+     "value_usd": 7716255668.146011
     }
    ],
    "holdings": [
@@ -13526,7 +13568,7 @@
      "note": "Rolled forward from 2026-04-08 with 20 later Form 4 transactions (+0 shares).",
      "estimate": false,
      "class_label": "Class A common stock",
-     "value_usd": 509943.8226470947
+     "value_usd": 497787.4878921509
     },
     {
      "founder": "Vlad Tenev",
@@ -13585,7 +13627,7 @@
      "note": "48,669,572 held directly plus 9,213,556 in the Tenev 2017 Irrevocable Trust, Butterfly Management LLC and Surfboard Management LLC (Tenev-related entities that Baiju Bhatt votes under the founders' voting agreement but has no economic interest in). Rolled forward from 2026-04-08 with 5 later Form 4 transactions (-2,250,000 shares).",
      "estimate": false,
      "class_label": "Class B common stock (super-voting, converts 1:1 to Class A)",
-     "value_usd": 4107393942.1073
+     "value_usd": 4009479517.9821167
     },
     {
      "founder": "Baiju Bhatt",
@@ -13994,7 +14036,7 @@
      "note": "Excludes 801 RSUs. Rolled forward from 2026-04-08 with 55 later Form 4 transactions (+1,858 shares).",
      "estimate": false,
      "class_label": "Class A common stock",
-     "value_usd": 342275.88848876953
+     "value_usd": 334116.5185852051
     },
     {
      "founder": "Baiju Bhatt",
@@ -14109,20 +14151,20 @@
      "note": "Bhatt Living Trust, Bhatt Family LLC and three GRATs. Excludes Tenev-related shares he votes but has no economic interest in. Rolled forward from 2026-04-08 with 13 later Form 4 transactions (-518,048 shares).",
      "estimate": false,
      "class_label": "Class B common stock (super-voting, converts 1:1 to Class A)",
-     "value_usd": 3790760394.534485
+     "value_usd": 3700394063.410919
     }
    ],
-   "price_date": "2026-12-28",
+   "price_date": "2026-12-29",
    "flags": [
     {
      "level": "warning",
      "text": "Security titles not matched to a share class (ignored): Common Stock"
     }
    ],
-   "others_value_usd": 58584266073.40585,
+   "others_value_usd": 57187700573.18236,
    "founders_pct": 0.11881193936318386,
    "others_pct": 0.8811880606368161,
-   "change_1d_usd": -2229739137.9588623,
+   "change_1d_usd": -1396565500.2234955,
    "rank": 42
   },
   {
@@ -14148,14 +14190,14 @@
     "title": "Roblox: company history (founders)",
     "url": "https://en.wikipedia.org/wiki/Roblox_Corporation"
    },
-   "equity_value_usd": 56169185953.64218,
-   "founders_value_usd": 3704973465.677948,
+   "equity_value_usd": 56527042627.64218,
+   "founders_value_usd": 3728578035.677948,
    "classes": [
     {
      "key": "class_a",
      "label": "Class A common stock",
-     "price": 78.4800033569336,
-     "price_date": "2026-12-28",
+     "price": 78.9800033569336,
+     "price_date": "2026-12-29",
      "ticker": "RBLX",
      "currency": "USD",
      "source": {
@@ -14170,13 +14212,13 @@
      },
      "shares_method": "xbrl",
      "shares_adjustment": null,
-     "value_usd": 52686011653.211555
+     "value_usd": 53021676850.711555
     },
     {
      "key": "class_b",
      "label": "Class B common stock (super-voting, converts 1:1 to Class A)",
-     "price": 78.4800033569336,
-     "price_date": "2026-12-28",
+     "price": 78.9800033569336,
+     "price_date": "2026-12-29",
      "ticker": null,
      "currency": "USD",
      "source": {
@@ -14192,7 +14234,7 @@
      },
      "shares_method": "xbrl",
      "shares_adjustment": null,
-     "value_usd": 3483174300.430626
+     "value_usd": 3505365776.930626
     }
    ],
    "holdings": [
@@ -14407,7 +14449,7 @@
      "note": "Excludes 20,664 RSUs vesting within 60 days. Rolled forward from 2026-02-13 with 27 later Form 4 transactions (+1,639,639 shares).",
      "estimate": false,
      "class_label": "Class A common stock",
-     "value_usd": 221799165.24732208
+     "value_usd": 223212258.74732208
     },
     {
      "founder": "David Baszucki",
@@ -14438,15 +14480,15 @@
      "note": "Rolled forward from 2026-02-13 with 1 later Form 4 transactions (-2,687,511 shares).",
      "estimate": false,
      "class_label": "Class B common stock (super-voting, converts 1:1 to Class A)",
-     "value_usd": 3483174300.430626
+     "value_usd": 3505365776.930626
     }
    ],
-   "price_date": "2026-12-28",
+   "price_date": "2026-12-29",
    "flags": [],
-   "others_value_usd": 52464212487.96423,
+   "others_value_usd": 52798464591.96423,
    "founders_pct": 0.06596096067220476,
    "others_pct": 0.9340390393277952,
-   "change_1d_usd": 581600497.0616455,
+   "change_1d_usd": 334252104.0,
    "rank": 43
   },
   {
@@ -14472,14 +14514,14 @@
     "title": "Nike: company history (founders)",
     "url": "https://en.wikipedia.org/wiki/Nike,_Inc."
    },
-   "equity_value_usd": 50040052409.24873,
-   "founders_value_usd": 1375797328.4589615,
+   "equity_value_usd": 49639018345.49831,
+   "founders_value_usd": 1364771328.945282,
    "classes": [
     {
      "key": "class_b",
      "label": "Class B common stock",
-     "price": 33.689998626708984,
-     "price_date": "2026-12-28",
+     "price": 33.41999816894531,
+     "price_date": "2026-12-29",
      "ticker": "NKE",
      "currency": "USD",
      "source": {
@@ -14494,13 +14536,13 @@
      },
      "shares_method": "xbrl",
      "shares_adjustment": null,
-     "value_usd": 40560099430.796005
+     "value_usd": 40235040188.89467
     },
     {
      "key": "class_a",
      "label": "Class A common stock (unlisted, converts 1:1 to Class B)",
-     "price": 33.689998626708984,
-     "price_date": "2026-12-28",
+     "price": 33.41999816894531,
+     "price_date": "2026-12-29",
      "ticker": null,
      "currency": "USD",
      "source": {
@@ -14516,7 +14558,7 @@
      },
      "shares_method": "xbrl",
      "shares_adjustment": null,
-     "value_usd": 9479952978.452728
+     "value_usd": 9403978156.603638
     }
    ],
    "holdings": [
@@ -14570,7 +14612,7 @@
      "note": "",
      "estimate": false,
      "class_label": "Class A common stock (unlisted, converts 1:1 to Class B)",
-     "value_usd": 943363051.0560951
+     "value_usd": 935802692.9081268
     },
     {
      "founder": "Phil Knight",
@@ -14601,15 +14643,15 @@
      "note": "",
      "estimate": false,
      "class_label": "Class B common stock",
-     "value_usd": 432434277.40286636
+     "value_usd": 428968636.03715515
     }
    ],
-   "price_date": "2026-12-28",
+   "price_date": "2026-12-29",
    "flags": [],
-   "others_value_usd": 48664255080.78977,
-   "founders_pct": 0.027493922612372754,
+   "others_value_usd": 48274247016.553024,
+   "founders_pct": 0.027493922612372757,
    "others_pct": 0.9725060773876273,
-   "change_1d_usd": 577785439.0662842,
+   "change_1d_usd": -390008064.23674774,
    "rank": 44
   },
   {
@@ -14635,14 +14677,14 @@
     "title": "Block: company history (founders)",
     "url": "https://en.wikipedia.org/wiki/Block,_Inc."
    },
-   "equity_value_usd": 45212200933.45642,
-   "founders_value_usd": 3631608813.1456375,
+   "equity_value_usd": 43912477711.02905,
+   "founders_value_usd": 3527210305.4029083,
    "classes": [
     {
      "key": "class_a",
      "label": "Class A common stock",
-     "price": 74.79000091552734,
-     "price_date": "2026-12-28",
+     "price": 72.63999938964844,
+     "price_date": "2026-12-29",
      "ticker": "XYZ",
      "currency": "USD",
      "source": {
@@ -14657,13 +14699,13 @@
      },
      "shares_method": "xbrl",
      "shares_adjustment": null,
-     "value_usd": 40726595838.54675
+     "value_usd": 39555821107.6355
     },
     {
      "key": "class_b",
      "label": "Class B common stock (super-voting, converts 1:1 to Class A)",
-     "price": 74.79000091552734,
-     "price_date": "2026-12-28",
+     "price": 72.63999938964844,
+     "price_date": "2026-12-29",
      "ticker": null,
      "currency": "USD",
      "source": {
@@ -14679,7 +14721,7 @@
      },
      "shares_method": "xbrl",
      "shares_adjustment": null,
-     "value_usd": 4485605094.909668
+     "value_usd": 4356656603.393555
     }
    ],
    "holdings": [
@@ -14719,7 +14761,7 @@
      "note": "1,000,000 shares in older holdings were not re-reported recently and are not counted; check the latest proxy statement.",
      "estimate": false,
      "class_label": "Class A common stock",
-     "value_usd": 53313678.20262909
+     "value_usd": 51781060.36491394
     },
     {
      "founder": "Jack Dorsey",
@@ -14792,10 +14834,10 @@
      "note": "211,498,836 shares in older holdings were not re-reported recently and are not counted; check the latest proxy statement.",
      "estimate": false,
      "class_label": "Class B common stock (super-voting, converts 1:1 to Class A)",
-     "value_usd": 3578295134.9430084
+     "value_usd": 3475429245.0379944
     }
    ],
-   "price_date": "2026-12-28",
+   "price_date": "2026-12-29",
    "flags": [
     {
      "level": "warning",
@@ -14822,10 +14864,10 @@
      "text": "Jack Dorsey's holdings were last reported 2025-05-30"
     }
    ],
-   "others_value_usd": 41580592120.31078,
+   "others_value_usd": 40385267405.626144,
    "founders_pct": 0.08032364578956597,
    "others_pct": 0.919676354210434,
-   "change_1d_usd": 244625776.49542236,
+   "change_1d_usd": -1195324714.684639,
    "rank": 45
   },
   {
@@ -14851,14 +14893,14 @@
     "title": "Workday: company history (founders)",
     "url": "https://en.wikipedia.org/wiki/Workday,_Inc."
    },
-   "equity_value_usd": 39591301452.63672,
-   "founders_value_usd": 7149834883.183197,
+   "equity_value_usd": 39917360290.52734,
+   "founders_value_usd": 7208718192.586639,
    "classes": [
     {
      "key": "class_a",
      "label": "Class A common stock",
-     "price": 166.35000610351562,
-     "price_date": "2026-12-28",
+     "price": 167.72000122070312,
+     "price_date": "2026-12-29",
      "ticker": "WDAY",
      "currency": "USD",
      "source": {
@@ -14873,13 +14915,13 @@
      },
      "shares_method": "xbrl",
      "shares_adjustment": null,
-     "value_usd": 32271901184.08203
+     "value_usd": 32537680236.816406
     },
     {
      "key": "class_b",
      "label": "Class B common stock (super-voting, converts 1:1 to Class A)",
-     "price": 166.35000610351562,
-     "price_date": "2026-12-28",
+     "price": 167.72000122070312,
+     "price_date": "2026-12-29",
      "ticker": null,
      "currency": "USD",
      "source": {
@@ -14895,7 +14937,7 @@
      },
      "shares_method": "xbrl",
      "shares_adjustment": null,
-     "value_usd": 7319400268.5546875
+     "value_usd": 7379680053.7109375
     }
    ],
    "holdings": [
@@ -16356,7 +16398,7 @@
      "note": "Duffield Trust. Excludes 2,346,000 shares held by the Dave and Cheryl Duffield Foundation (charitable). Rolled forward from 2026-04-17 with 205 later Form 4 transactions (+0 shares).",
      "estimate": false,
      "class_label": "Class A common stock",
-     "value_usd": 17474901.791168213
+     "value_usd": 17618818.408233643
     },
     {
      "founder": "Dave Duffield",
@@ -16569,7 +16611,7 @@
      "note": "Duffield Trust. The proxy's 45,660,277 figure also counts Aneel Bhusri's shares under their voting agreement; those are counted under Bhusri. Rolled forward from 2026-04-17 with 27 later Form 4 transactions (-3,204,951 shares).",
      "estimate": false,
      "class_label": "Class B common stock (super-voting, converts 1:1 to Class A)",
-     "value_usd": 5709778146.546356
+     "value_usd": 5756801698.659271
     },
     {
      "founder": "Aneel Bhusri",
@@ -16614,7 +16656,7 @@
      "note": "Rolled forward from 2026-04-17 with 3 later Form 4 transactions (-27,175 shares).",
      "estimate": false,
      "class_label": "Class A common stock",
-     "value_usd": 69916242.1652832
+     "value_usd": 70492045.63305664
     },
     {
      "founder": "Aneel Bhusri",
@@ -16630,15 +16672,15 @@
      "note": "Direct plus minor child. The proxy's 45,660,277 figure also counts Duffield Trust shares under their voting agreement; those are counted under Duffield.",
      "estimate": false,
      "class_label": "Class B common stock (super-voting, converts 1:1 to Class A)",
-     "value_usd": 1352665592.6803894
+     "value_usd": 1363805629.886078
     }
    ],
-   "price_date": "2026-12-28",
+   "price_date": "2026-12-29",
    "flags": [],
-   "others_value_usd": 32441466569.45352,
+   "others_value_usd": 32708642097.940704,
    "founders_pct": 0.18059105462184874,
    "others_pct": 0.8194089453781512,
-   "change_1d_usd": -134560837.37260437,
+   "change_1d_usd": 267175528.48718262,
    "rank": 46
   },
   {
@@ -16676,14 +16718,14 @@
     "title": "Cerebras Systems: company history (founders)",
     "url": "https://en.wikipedia.org/wiki/Cerebras_Systems"
    },
-   "equity_value_usd": 30266069727.787415,
-   "founders_value_usd": 2729824567.336899,
+   "equity_value_usd": 28907679958.963776,
+   "founders_value_usd": 2598026781.0453415,
    "classes": [
     {
      "key": "class_a",
      "label": "Class A common stock",
-     "price": 124.55000305175781,
-     "price_date": "2026-12-28",
+     "price": 118.95999908447266,
+     "price_date": "2026-12-29",
      "ticker": "CBRS",
      "currency": "USD",
      "source": {
@@ -16698,13 +16740,13 @@
      },
      "shares_method": "xbrl",
      "shares_adjustment": null,
-     "value_usd": 19938483612.93811
+     "value_usd": 19043612478.718567
     },
     {
      "key": "class_b",
      "label": "Class B common stock (super-voting, converts 1:1 to Class A)",
-     "price": 124.55000305175781,
-     "price_date": "2026-12-28",
+     "price": 118.95999908447266,
+     "price_date": "2026-12-29",
      "ticker": null,
      "currency": "USD",
      "source": {
@@ -16720,13 +16762,13 @@
      },
      "shares_method": "xbrl",
      "shares_adjustment": null,
-     "value_usd": 8619319551.592896
+     "value_usd": 8232470661.122131
     },
     {
      "key": "class_n",
      "label": "Class N common stock (non-voting, valued as Class A)",
-     "price": 124.55000305175781,
-     "price_date": "2026-12-28",
+     "price": 118.95999908447266,
+     "price_date": "2026-12-29",
      "ticker": null,
      "currency": "USD",
      "source": {
@@ -16742,7 +16784,7 @@
      },
      "shares_method": "xbrl",
      "shares_adjustment": null,
-     "value_usd": 1708266563.2564087
+     "value_usd": 1631596819.1230774
     }
    ],
    "holdings": [
@@ -16775,7 +16817,7 @@
      "note": "",
      "estimate": false,
      "class_label": "Class A common stock",
-     "value_usd": 2234177.9547424316
+     "value_usd": 2133904.4635772705
     },
     {
      "founder": "Andrew Feldman",
@@ -16806,70 +16848,70 @@
      "note": "",
      "estimate": false,
      "class_label": "Class B common stock (super-voting, converts 1:1 to Class A)",
-     "value_usd": 1738399194.5947266
+     "value_usd": 1660377049.621582
     },
     {
      "founder": "Sean Lie",
      "share_class": "class_a",
-     "shares": 208606.0,
-     "as_of": "2026-12-01",
+     "shares": 130606.0,
+     "as_of": "2026-12-28",
      "method": "form4",
      "source": {
-      "title": "SEC Form 4 filed 2026-12-02 (latest of 10 ownership filings)",
-      "url": "https://www.sec.gov/Archives/edgar/data/2132472/000162828026076865/0001628280-26-076865-index.htm"
+      "title": "SEC Form 4 filed 2026-12-29 (latest of 11 ownership filings)",
+      "url": "https://www.sec.gov/Archives/edgar/data/2132472/000162828026081434/0001628280-26-081434-index.htm"
      },
      "detail": [
       {
        "holding": "Direct",
-       "shares": 208606.0,
-       "reported": "2026-12-01",
-       "filing": "https://www.sec.gov/Archives/edgar/data/2132472/000162828026076865/0001628280-26-076865-index.htm",
+       "shares": 130606.0,
+       "reported": "2026-12-28",
+       "filing": "https://www.sec.gov/Archives/edgar/data/2132472/000162828026081434/0001628280-26-081434-index.htm",
        "excluded": null
       }
      ],
      "note": "",
      "estimate": false,
      "class_label": "Class A common stock",
-     "value_usd": 25981877.93661499
+     "value_usd": 15536889.640426636
     },
     {
      "founder": "Sean Lie",
      "share_class": "class_b",
      "shares": 7733515.0,
-     "as_of": "2026-12-01",
+     "as_of": "2026-12-28",
      "method": "form4",
      "source": {
-      "title": "SEC Form 4 filed 2026-12-02 (latest of 10 ownership filings)",
-      "url": "https://www.sec.gov/Archives/edgar/data/2132472/000162828026076865/0001628280-26-076865-index.htm"
+      "title": "SEC Form 4 filed 2026-12-29 (latest of 11 ownership filings)",
+      "url": "https://www.sec.gov/Archives/edgar/data/2132472/000162828026081434/0001628280-26-081434-index.htm"
      },
      "detail": [
       {
        "holding": "Direct",
        "shares": 7552915.0,
-       "reported": "2026-12-01",
-       "filing": "https://www.sec.gov/Archives/edgar/data/2132472/000162828026076865/0001628280-26-076865-index.htm",
+       "reported": "2026-12-28",
+       "filing": "https://www.sec.gov/Archives/edgar/data/2132472/000162828026081434/0001628280-26-081434-index.htm",
        "excluded": null
       },
       {
        "holding": "By Spouse",
        "shares": 180600.0,
-       "reported": "2026-12-01",
-       "filing": "https://www.sec.gov/Archives/edgar/data/2132472/000162828026076865/0001628280-26-076865-index.htm",
+       "reported": "2026-12-28",
+       "filing": "https://www.sec.gov/Archives/edgar/data/2132472/000162828026081434/0001628280-26-081434-index.htm",
        "excluded": null
       }
      ],
      "note": "",
      "estimate": false,
      "class_label": "Class B common stock (super-voting, converts 1:1 to Class A)",
-     "value_usd": 963209316.8508148
+     "value_usd": 919978937.3197556
     }
    ],
-   "price_date": "2026-12-28",
+   "price_date": "2026-12-29",
    "flags": [],
-   "others_value_usd": 27536245160.450516,
-   "founders_pct": 0.09019422052116118,
-   "others_pct": 0.9098057794788388,
-   "change_1d_usd": -1494539232.9390717,
+   "others_value_usd": 26309653177.918434,
+   "founders_pct": 0.08987323731041023,
+   "others_pct": 0.9101267626895898,
+   "change_1d_usd": -1226591982.5320816,
    "rank": 47
   },
   {
@@ -16891,14 +16933,14 @@
     "title": "Zoom Communications: company history (founders)",
     "url": "https://en.wikipedia.org/wiki/Zoom_Communications"
    },
-   "equity_value_usd": 25530025362.900696,
-   "founders_value_usd": 1819841376.8750305,
+   "equity_value_usd": 25518441602.17552,
+   "founders_value_usd": 1819015658.656273,
    "classes": [
     {
      "key": "class_a",
      "label": "Class A common stock",
-     "price": 88.16000366210938,
-     "price_date": "2026-12-28",
+     "price": 88.12000274658203,
+     "price_date": "2026-12-29",
      "ticker": "ZM",
      "currency": "USD",
      "source": {
@@ -16913,13 +16955,13 @@
      },
      "shares_method": "xbrl",
      "shares_adjustment": null,
-     "value_usd": 23019366252.689545
+     "value_usd": 23008921655.51716
     },
     {
      "key": "class_b",
      "label": "Class B common stock (super-voting, converts 1:1 to Class A)",
-     "price": 88.16000366210938,
-     "price_date": "2026-12-28",
+     "price": 88.12000274658203,
+     "price_date": "2026-12-29",
      "ticker": null,
      "currency": "USD",
      "source": {
@@ -16935,7 +16977,7 @@
      },
      "shares_method": "xbrl",
      "shares_adjustment": null,
-     "value_usd": 2510659110.211151
+     "value_usd": 2509519946.6583633
     }
    ],
    "holdings": [
@@ -16961,7 +17003,7 @@
      "note": "",
      "estimate": false,
      "class_label": "Class A common stock",
-     "value_usd": 2027503.7642211914
+     "value_usd": 2026583.8231658936
     },
     {
      "founder": "Eric Yuan",
@@ -16985,15 +17027,15 @@
      "note": "",
      "estimate": false,
      "class_label": "Class B common stock (super-voting, converts 1:1 to Class A)",
-     "value_usd": 1817813873.1108093
+     "value_usd": 1816989074.833107
     }
    ],
-   "price_date": "2026-12-28",
+   "price_date": "2026-12-29",
    "flags": [],
-   "others_value_usd": 23710183986.025665,
+   "others_value_usd": 23699425943.51925,
    "founders_pct": 0.07128239596344302,
    "others_pct": 0.928717604036557,
-   "change_1d_usd": -72614222.05980682,
+   "change_1d_usd": -10758042.50641632,
    "rank": 48
   },
   {
@@ -17019,14 +17061,14 @@
     "title": "Coinbase: company history (founders)",
     "url": "https://en.wikipedia.org/wiki/Coinbase"
    },
-   "equity_value_usd": 25967996522.236298,
-   "founders_value_usd": 2766506322.047882,
+   "equity_value_usd": 25523193899.196915,
+   "founders_value_usd": 2719119175.0399017,
    "classes": [
     {
      "key": "class_a",
      "label": "Class A common stock",
-     "price": 98.08000183105469,
-     "price_date": "2026-12-28",
+     "price": 96.4000015258789,
+     "price_date": "2026-12-29",
      "ticker": "COIN",
      "currency": "USD",
      "source": {
@@ -17041,13 +17083,13 @@
      },
      "shares_method": "xbrl",
      "shares_adjustment": null,
-     "value_usd": 21943392417.821
+     "value_usd": 21567526744.184166
     },
     {
      "key": "class_b",
      "label": "Class B common stock (super-voting, converts 1:1 to Class A)",
-     "price": 98.08000183105469,
-     "price_date": "2026-12-28",
+     "price": 96.4000015258789,
+     "price_date": "2026-12-29",
      "ticker": null,
      "currency": "USD",
      "source": {
@@ -17063,7 +17105,7 @@
      },
      "shares_method": "xbrl",
      "shares_adjustment": null,
-     "value_usd": 4024604104.4152985
+     "value_usd": 3955667155.0127487
     }
    ],
    "holdings": [
@@ -17081,7 +17123,7 @@
      "note": "Excludes 8,167,446 options.",
      "estimate": false,
      "class_label": "Class A common stock",
-     "value_usd": 51590.080963134766
+     "value_usd": 50706.400802612305
     },
     {
      "founder": "Brian Armstrong",
@@ -17097,7 +17139,7 @@
      "note": "The Brian Armstrong Living Trust. Excludes 2,958,393 shares in The Ehrsam 2014 Irrevocable Trust, for which he is only trustee; those belong economically to Fred Ehrsam's family.",
      "estimate": false,
      "class_label": "Class B common stock (super-voting, converts 1:1 to Class A)",
-     "value_usd": 2224574589.5305634
+     "value_usd": 2186470124.608803
     },
     {
      "founder": "Fred Ehrsam",
@@ -17170,7 +17212,7 @@
      "note": "8,206,436 shares in older holdings were not re-reported recently and are not counted; check the latest proxy statement.",
      "estimate": false,
      "class_label": "Class A common stock",
-     "value_usd": 1278080.5038604736
+     "value_usd": 1256188.419883728
     },
     {
      "founder": "Fred Ehrsam",
@@ -17236,10 +17278,10 @@
      "note": "25,828,347 shares in older holdings were not re-reported recently and are not counted; check the latest proxy statement.",
      "estimate": false,
      "class_label": "Class B common stock (super-voting, converts 1:1 to Class A)",
-     "value_usd": 540602061.9324951
+     "value_usd": 531342155.6104126
     }
    ],
-   "price_date": "2026-12-28",
+   "price_date": "2026-12-29",
    "flags": [
     {
      "level": "warning",
@@ -17250,10 +17292,10 @@
      "text": "Fred Ehrsam (Class B common stock (super-voting, converts 1:1 to Class A)): 25,828,347 shares in older holdings were not re-reported recently and are not counted; check the latest proxy statement."
     }
    ],
-   "others_value_usd": 23201490200.188416,
+   "others_value_usd": 22804074724.157013,
    "founders_pct": 0.1065352238351901,
    "others_pct": 0.8934647761648099,
-   "change_1d_usd": -861066563.9371948,
+   "change_1d_usd": -397415476.0314026,
    "rank": 49
   },
   {
@@ -17279,14 +17321,14 @@
     "title": "Atlassian: company history (founders)",
     "url": "https://en.wikipedia.org/wiki/Atlassian"
    },
-   "equity_value_usd": 32103698903.217712,
-   "founders_value_usd": 12105534364.567383,
+   "equity_value_usd": 32529331044.153137,
+   "founders_value_usd": 12266782515.883484,
    "classes": [
     {
      "key": "class_a",
      "label": "Class A common stock",
-     "price": 127.47000122070312,
-     "price_date": "2026-12-28",
+     "price": 129.16000366210938,
+     "price_date": "2026-12-29",
      "ticker": "TEAM",
      "currency": "USD",
      "source": {
@@ -17301,13 +17343,13 @@
      },
      "shares_method": "xbrl",
      "shares_adjustment": null,
-     "value_usd": 20104486629.318512
+     "value_usd": 20371032727.705536
     },
     {
      "key": "class_b",
      "label": "Class B common stock (super-voting, converts 1:1 to Class A)",
-     "price": 127.47000122070312,
-     "price_date": "2026-12-28",
+     "price": 129.16000366210938,
+     "price_date": "2026-12-29",
      "ticker": null,
      "currency": "USD",
      "source": {
@@ -17323,43 +17365,43 @@
      },
      "shares_method": "xbrl",
      "shares_adjustment": null,
-     "value_usd": 11999212273.8992
+     "value_usd": 12158298316.447601
     }
    ],
    "holdings": [
     {
      "founder": "Mike Cannon-Brookes",
      "share_class": "class_a",
-     "shares": 691340.0,
-     "as_of": "2026-12-24",
+     "shares": 704740.0,
+     "as_of": "2026-12-28",
      "method": "form4",
      "source": {
-      "title": "SEC Form 4 filed 2026-12-28 (latest of 887 ownership filings)",
-      "url": "https://www.sec.gov/Archives/edgar/data/1666120/000166612026000063/0001666120-26-000063-index.htm"
+      "title": "SEC Form 4 filed 2026-12-29 (latest of 888 ownership filings)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1666120/000166612026000064/0001666120-26-000064-index.htm"
      },
      "detail": [
       {
        "holding": "See Footnote: Shares are held by CBC Co Pty Limited as trustee for the Cannon-Brookes Head Trust.",
-       "shares": 691340.0,
-       "reported": "2026-12-24",
-       "filing": "https://www.sec.gov/Archives/edgar/data/1666120/000166612026000063/0001666120-26-000063-index.htm",
+       "shares": 704740.0,
+       "reported": "2026-12-28",
+       "filing": "https://www.sec.gov/Archives/edgar/data/1666120/000166612026000064/0001666120-26-000064-index.htm",
        "excluded": null
       }
      ],
      "note": "",
      "estimate": false,
      "class_label": "Class A common stock",
-     "value_usd": 88125110.6439209
+     "value_usd": 91024220.98083496
     },
     {
      "founder": "Mike Cannon-Brookes",
      "share_class": "class_b",
      "shares": 47066808.0,
-     "as_of": "2026-12-24",
+     "as_of": "2026-12-28",
      "method": "form4",
      "source": {
-      "title": "SEC Form 4 filed 2026-12-28 (latest of 887 ownership filings)",
-      "url": "https://www.sec.gov/Archives/edgar/data/1666120/000166612026000063/0001666120-26-000063-index.htm"
+      "title": "SEC Form 4 filed 2026-12-29 (latest of 888 ownership filings)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1666120/000166612026000064/0001666120-26-000064-index.htm"
      },
      "detail": [
       {
@@ -17380,41 +17422,41 @@
      "note": "48,630,468 shares in older holdings were not re-reported recently and are not counted; check the latest proxy statement.",
      "estimate": false,
      "class_label": "Class B common stock (super-voting, converts 1:1 to Class A)",
-     "value_usd": 5999606073.2146
+     "value_usd": 6079149093.643799
     },
     {
      "founder": "Scott Farquhar",
      "share_class": "class_a",
-     "shares": 142756.0,
-     "as_of": "2026-12-24",
+     "shares": 135182.0,
+     "as_of": "2026-12-28",
      "method": "form4",
      "source": {
-      "title": "SEC Form 4 filed 2026-12-28 (latest of 873 ownership filings)",
-      "url": "https://www.sec.gov/Archives/edgar/data/1666121/000166612126000048/0001666121-26-000048-index.htm"
+      "title": "SEC Form 4 filed 2026-12-29 (latest of 874 ownership filings)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1666121/000166612126000049/0001666121-26-000049-index.htm"
      },
      "detail": [
       {
        "holding": "See Footnote: Shares are held by Farquhar Investment Partnership No. 2.",
-       "shares": 142756.0,
-       "reported": "2026-12-24",
-       "filing": "https://www.sec.gov/Archives/edgar/data/1666121/000166612126000048/0001666121-26-000048-index.htm",
+       "shares": 135182.0,
+       "reported": "2026-12-28",
+       "filing": "https://www.sec.gov/Archives/edgar/data/1666121/000166612126000049/0001666121-26-000049-index.htm",
        "excluded": null
       }
      ],
      "note": "",
      "estimate": false,
      "class_label": "Class A common stock",
-     "value_usd": 18197107.494262695
+     "value_usd": 17460107.61505127
     },
     {
      "founder": "Scott Farquhar",
      "share_class": "class_b",
      "shares": 47066808.0,
-     "as_of": "2026-12-24",
+     "as_of": "2026-12-28",
      "method": "form4",
      "source": {
-      "title": "SEC Form 4 filed 2026-12-28 (latest of 873 ownership filings)",
-      "url": "https://www.sec.gov/Archives/edgar/data/1666121/000166612126000048/0001666121-26-000048-index.htm"
+      "title": "SEC Form 4 filed 2026-12-29 (latest of 874 ownership filings)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1666121/000166612126000049/0001666121-26-000049-index.htm"
      },
      "detail": [
       {
@@ -17435,10 +17477,10 @@
      "note": "48,630,468 shares in older holdings were not re-reported recently and are not counted; check the latest proxy statement.",
      "estimate": false,
      "class_label": "Class B common stock (super-voting, converts 1:1 to Class A)",
-     "value_usd": 5999606073.2146
+     "value_usd": 6079149093.643799
     }
    ],
-   "price_date": "2026-12-28",
+   "price_date": "2026-12-29",
    "flags": [
     {
      "level": "warning",
@@ -17449,10 +17491,10 @@
      "text": "Scott Farquhar (Class B common stock (super-voting, converts 1:1 to Class A)): 48,630,468 shares in older holdings were not re-reported recently and are not counted; check the latest proxy statement."
     }
    ],
-   "others_value_usd": 19998164538.65033,
-   "founders_pct": 0.377075999904611,
-   "others_pct": 0.622924000095389,
-   "change_1d_usd": -191329205.72235107,
+   "others_value_usd": 20262548528.269653,
+   "founders_pct": 0.37709913244860077,
+   "others_pct": 0.6229008675513993,
+   "change_1d_usd": 264383989.61932373,
    "rank": 50
   },
   {
@@ -17478,14 +17520,14 @@
     "title": "Figma: company history (founders)",
     "url": "https://en.wikipedia.org/wiki/Figma"
    },
-   "equity_value_usd": 7584582285.948685,
-   "founders_value_usd": 745030501.8115654,
+   "equity_value_usd": 7557800466.384541,
+   "founders_value_usd": 742399734.3260221,
    "classes": [
     {
      "key": "class_a",
      "label": "Class A common stock",
-     "price": 14.15999984741211,
-     "price_date": "2026-12-28",
+     "price": 14.109999656677246,
+     "price_date": "2026-12-29",
      "ticker": "FIG",
      "currency": "USD",
      "source": {
@@ -17500,13 +17542,13 @@
      },
      "shares_method": "xbrl",
      "shares_adjustment": null,
-     "value_usd": 6481571312.87471
+     "value_usd": 6458684320.968098
     },
     {
      "key": "class_b",
      "label": "Class B common stock (super-voting, converts 1:1 to Class A)",
-     "price": 14.15999984741211,
-     "price_date": "2026-12-28",
+     "price": 14.109999656677246,
+     "price_date": "2026-12-29",
      "ticker": null,
      "currency": "USD",
      "source": {
@@ -17522,7 +17564,7 @@
      },
      "shares_method": "xbrl",
      "shares_adjustment": null,
-     "value_usd": 1103010973.0739746
+     "value_usd": 1099116145.4164429
     }
    ],
    "holdings": [
@@ -17555,7 +17597,7 @@
      "note": "",
      "estimate": false,
      "class_label": "Class A common stock",
-     "value_usd": 2237.2799758911133
+     "value_usd": 2229.379945755005
     },
     {
      "founder": "Dylan Field",
@@ -17593,15 +17635,15 @@
      "note": "",
      "estimate": false,
      "class_label": "Class B common stock (super-voting, converts 1:1 to Class A)",
-     "value_usd": 745028264.5315895
+     "value_usd": 742397504.9460764
     }
    ],
-   "price_date": "2026-12-28",
+   "price_date": "2026-12-29",
    "flags": [],
-   "others_value_usd": 6839551784.137119,
+   "others_value_usd": 6815400732.058518,
    "founders_pct": 0.09822960233311998,
    "others_pct": 0.90177039766688,
-   "change_1d_usd": 14490446.989958763,
+   "change_1d_usd": -24151052.078600883,
    "rank": 51
   }
  ],
